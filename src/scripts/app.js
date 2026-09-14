@@ -236,8 +236,181 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     };
 
-    window.addEventListener('scroll', handleScroll, { passive: true });
+  /* ─── INTERACTIVE ESTIMATOR CONTROLLER ──────────────────────── */
+  const estimatorFeaturesContainer = document.getElementById('estimator-features');
+  const estimatorTypeBtns          = document.querySelectorAll('#estimator-types .estimator-type-btn');
+  const summaryTierName            = document.getElementById('summary-tier-name');
+  const summaryTimeline            = document.getElementById('summary-timeline');
+  const summaryTarget              = document.getElementById('summary-target');
+  const estimatorSubmitBtn         = document.getElementById('estimator-submit-btn');
+
+  const DOMAIN_FEATURES = {
+    web: [
+      { id: 'nextjs',     label: 'Next.js 15 & React Frontend' },
+      { id: 'auth',       label: 'User Auth & Role Control' },
+      { id: 'db',         label: 'PostgreSQL / Supabase Database' },
+      { id: 'payments',   label: 'Stripe / Multi-Currency Checkout' },
+      { id: 'cms',        label: 'Headless CMS Integration' },
+      { id: 'i18n',       label: 'Multi-Language (AR / EN / TR)' },
+      { id: 'cdn',        label: 'Cloudflare Edge Caching & WAF' },
+      { id: 'custom_api', label: 'Custom REST / GraphQL Backend' }
+    ],
+    mobile: [
+      { id: 'cross',      label: 'Unified iOS & Android Codebase' },
+      { id: 'offline',    label: 'Offline-First SQLite Cache' },
+      { id: 'push',       label: 'Push Notification Pipeline' },
+      { id: 'biometrics', label: 'FaceID & Biometric Auth' },
+      { id: 'inapp',      label: 'In-App Purchases & Subscriptions' },
+      { id: 'store',      label: 'App Store & Google Play Release' },
+      { id: 'maps',       label: 'Geolocation & Real-Time Tracking' }
+    ],
+    automation: [
+      { id: 'n8n_host',   label: 'Self-Hosted n8n Instance' },
+      { id: 'crm_sync',   label: 'HubSpot / Salesforce / Zoho Sync' },
+      { id: 'webhooks',   label: 'Custom Webhook Event Processors' },
+      { id: 'invoicing',  label: 'Automated Billing & Invoicing' },
+      { id: 'retries',    label: 'Error Alerting & Auto-Retry Logic' },
+      { id: 'sheets',     label: 'Real-time Google Sheets Sync' },
+      { id: 'erp',        label: 'Custom ERP / Inventory Orchestration' }
+    ],
+    ai: [
+      { id: 'rag',           label: 'Custom RAG (Company Knowledge Base)' },
+      { id: 'whatsapp',      label: 'Official WhatsApp Business Cloud API' },
+      { id: 'web_widget',    label: 'Embedded Web AI Agent' },
+      { id: 'lead_triage',   label: '24/7 Lead Qualification Bot' },
+      { id: 'calendar',      label: 'Autonomous Meeting Scheduling' },
+      { id: 'human_handoff', label: 'Instant Human Agent Escalation' },
+      { id: 'crm_log',       label: 'Automatic CRM Conversation Logging' }
+    ]
+  };
+
+  let currentDomain  = 'web';
+  const activeFeatures = new Set(['nextjs', 'auth', 'db', 'cdn']);
+
+  const updateEstimatorUI = () => {
+    if (!estimatorFeaturesContainer) return;
+
+    estimatorFeaturesContainer.innerHTML = '';
+    const features = DOMAIN_FEATURES[currentDomain] || [];
+
+    features.forEach(f => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `feature-toggle ${activeFeatures.has(f.id) ? 'active' : ''}`;
+      btn.textContent = f.label;
+      btn.addEventListener('click', () => {
+        if (activeFeatures.has(f.id)) {
+          activeFeatures.delete(f.id);
+        } else {
+          activeFeatures.add(f.id);
+        }
+        updateEstimatorUI();
+      });
+      estimatorFeaturesContainer.appendChild(btn);
+    });
+
+    const count = activeFeatures.size;
+    let tierName = 'Agile Fast-Track MVP';
+    let timeline = '2 – 3 Weeks';
+    let target   = 'Cloudflare Edge / Vercel';
+
+    if (currentDomain === 'mobile') {
+      target = 'Apple App Store & Google Play';
+      if (count > 4) {
+        tierName = 'Enterprise Mobile App';
+        timeline = '4 – 6 Weeks';
+      } else {
+        tierName = 'Production Mobile Launch';
+        timeline = '3 – 4 Weeks';
+      }
+    } else if (currentDomain === 'automation') {
+      target = 'Self-Hosted Docker / VPS';
+      if (count > 4) {
+        tierName = 'Enterprise Operations Engine';
+        timeline = '2 – 3 Weeks';
+      } else {
+        tierName = 'Targeted Automation Sprints';
+        timeline = '1 – 2 Weeks';
+      }
+    } else if (currentDomain === 'ai') {
+      target = 'Meta Cloud API + Pinecone';
+      if (count > 4) {
+        tierName = 'Autonomous Enterprise AI System';
+        timeline = '3 – 4 Weeks';
+      } else {
+        tierName = 'Intelligent AI Agent MVP';
+        timeline = '2 – 3 Weeks';
+      }
+    } else {
+      if (count > 5) {
+        tierName = 'Full-Scale Enterprise Platform';
+        timeline = '4 – 6 Weeks';
+      } else {
+        tierName = 'Agile Custom Web Platform';
+        timeline = '2 – 4 Weeks';
+      }
+    }
+
+    if (summaryTierName) summaryTierName.textContent = tierName;
+    if (summaryTimeline) summaryTimeline.textContent = timeline;
+    if (summaryTarget)   summaryTarget.textContent   = target;
+  };
+
+  estimatorTypeBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      estimatorTypeBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentDomain = btn.getAttribute('data-type');
+      activeFeatures.clear();
+      const defaults = (DOMAIN_FEATURES[currentDomain] || []).slice(0, 3).map(f => f.id);
+      defaults.forEach(id => activeFeatures.add(id));
+      updateEstimatorUI();
+    });
+  });
+
+  if (estimatorSubmitBtn) {
+    estimatorSubmitBtn.addEventListener('click', () => {
+      selectService(currentDomain);
+
+      const allFeatures = DOMAIN_FEATURES[currentDomain] || [];
+      const selectedLabels = allFeatures
+        .filter(f => activeFeatures.has(f.id))
+        .map(f => `• ${f.label}`)
+        .join('\n');
+
+      const tier = summaryTierName?.textContent || 'Custom Scope';
+      const time = summaryTimeline?.textContent || 'Agile Sprint';
+
+      const prepopulatedMsg = `Project Focus: ${currentDomain.toUpperCase()} (${tier})\nEstimated Timeline: ${time}\n\nSelected Capabilities:\n${selectedLabels}\n\nLet's schedule a brief discovery call to discuss architectural scope and formal estimate.`;
+
+      if (messageInput) {
+        messageInput.value = prepopulatedMsg;
+      }
+
+      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        document.getElementById('contact-name')?.focus();
+      }, 500);
+    });
   }
+
+  if (estimatorFeaturesContainer) {
+    updateEstimatorUI();
+  }
+
+  /* ─── FAQ ACCORDION CONTROLLER ──────────────────────────────── */
+  document.querySelectorAll('.faq-item .faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      if (item) {
+        const isOpen = item.classList.contains('is-open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('is-open'));
+        if (!isOpen) {
+          item.classList.add('is-open');
+        }
+      }
+    });
+  });
 
   /* Scroll to contact on any [data-open-contact] click */
   document.querySelectorAll('[data-open-contact]').forEach(btn => {

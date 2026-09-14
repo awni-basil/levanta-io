@@ -1,25 +1,41 @@
 export const en = {
   meta: {
-    title: "Levanta — The Architecture of Modern Commerce",
+    title: "Levanta — Sovereign Software, Mobile Apps & AI Systems",
     description: "We build the digital foundation your business runs on — full-stack web platforms, mobile apps, n8n workflow automation, and custom AI agents."
   },
   nav: {
     about: "About",
     services: "Services",
+    estimator: "Estimator",
+    protocol: "Protocol",
+    faq: "FAQ",
     contact: "Contact",
     cta: "Get in Touch"
   },
   hero: {
     eyebrow: "Istanbul · Amman · The Gulf",
-    title: "The Architecture of Modern Commerce.",
-    subtitle: "We engineer full-stack web platforms, mobile applications, autonomous n8n workflows, and custom AI agents that drive measurable revenue.",
+    title: "Engineering Software & AI Systems.",
+    subtitle: "We engineer full-stack web platforms, mobile applications, autonomous n8n workflows, and custom AI agents that eliminate manual operations and scale enterprise revenue.",
     cta: "Start a Conversation",
-    secondary: "Our Services"
+    secondary: "Calculate Project Scope"
   },
-  about: {
-    eyebrow: "Who We Are",
-    title: "Built for the region. Trusted by the enterprise.",
-    desc: "Levanta is a digital infrastructure firm operating across Istanbul, Amman, and the Gulf. We design and deliver systems that are built to last — no template solutions, no shortcuts."
+  metrics: {
+    ownership: {
+      label: "Sovereign Code",
+      sub: "Zero template lock-in. You own every line of code."
+    },
+    speed: {
+      label: "Edge Latency",
+      sub: "Global CDN delivery optimized for conversion."
+    },
+    automation: {
+      label: "Weekly Saved",
+      sub: "Eliminate repetitive operations via autonomous n8n."
+    },
+    ai: {
+      label: "AI Lead Pipeline",
+      sub: "Instant customer triage on WhatsApp & Web."
+    }
   },
   services: {
     eyebrow: "Core Capabilities",
@@ -49,6 +65,19 @@ export const en = {
       cta: "Inquire About AI Agents"
     }
   },
+  estimator: {
+    eyebrow: "Interactive Calculator",
+    title: "Estimate Your Project Scope",
+    desc: "Select your architecture focus and key capabilities below to model your deployment tier, timeline, and deliverables in real time."
+  },
+  protocol: {
+    eyebrow: "How We Deliver",
+    title: "The Engineering Protocol"
+  },
+  faq: {
+    eyebrow: "Clarity & Answers",
+    title: "Frequently Asked Questions"
+  },
   contact: {
     eyebrow: "Get in Touch",
     title: "Let's talk about your project.",
@@ -65,7 +94,7 @@ export const en = {
     }
   },
   footer: {
-    tagline: "The Architecture of Modern Commerce.",
+    tagline: "The Architecture of Modern Software & AI.",
     terms: "Terms & Conditions",
     privacy: "Privacy Policy"
   },

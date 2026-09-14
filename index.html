@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/main.css?v=2.1" />
+  <link rel="stylesheet" href="src/styles/main.css?v=2.2" />
   <style>
     .skip-link{position:absolute;top:-9999px;left:16px;background:#C9A96E;color:#080909;padding:8px 16px;font-weight:600;z-index:99999}
     .skip-link:focus{top:16px}
@@ -57,10 +57,11 @@
       </a>
 
       <nav class="nav-menu" aria-label="Primary Navigation">
-        <a href="#about"    class="nav-link" data-i18n="nav.about">About</a>
-        <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
-        <a href="#markets"  class="nav-link">Markets</a>
-        <a href="#contact"  class="nav-link" data-i18n="nav.contact">Contact</a>
+        <a href="#services"  class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="#estimator" class="nav-link" data-i18n="nav.estimator">Estimator</a>
+        <a href="#protocol"  class="nav-link" data-i18n="nav.protocol">Protocol</a>
+        <a href="#faq"       class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact"   class="nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
 
       <div class="nav-controls">
@@ -84,10 +85,11 @@
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <div class="mobile-drawer-inner">
       <nav aria-label="Mobile Navigation">
-        <a href="#about"    class="mobile-nav-link" data-i18n="nav.about">About</a>
-        <a href="#services" class="mobile-nav-link" data-i18n="nav.services">Services</a>
-        <a href="#markets"  class="mobile-nav-link">Markets</a>
-        <a href="#contact"  class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+        <a href="#services"  class="mobile-nav-link" data-i18n="nav.services">Services</a>
+        <a href="#estimator" class="mobile-nav-link" data-i18n="nav.estimator">Estimator</a>
+        <a href="#protocol"  class="mobile-nav-link" data-i18n="nav.protocol">Protocol</a>
+        <a href="#faq"       class="mobile-nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact"   class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
       <button type="button" class="btn btn-primary" data-open-contact data-i18n="nav.cta" style="margin-top:8px;">
         Get in Touch
@@ -108,22 +110,21 @@
         <span class="blob blob-3"></span>
       </div>
 
-      <!-- Subtle architectural grid -->
+      <!-- Smooth ambient lighting overlay -->
       <div class="hero-grid-overlay" aria-hidden="true"></div>
 
       <div class="container hero-layout">
         <div class="hero-content">
           <p class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow">Istanbul · Amman · The Gulf</p>
 
-          <!-- Split-text headline: each line clips-reveals on load -->
-          <h1 id="hero-title" class="hero-headline" aria-label="The Architecture of Modern Commerce.">
-            <span class="headline-row"><span class="headline-word">The</span> <span class="headline-word">Architecture</span></span>
-            <span class="headline-row"><span class="headline-word">of</span> <span class="headline-word">Modern</span></span>
-            <span class="headline-row"><span class="headline-word">Commerce.</span></span>
+          <!-- Split-text headline -->
+          <h1 id="hero-title" class="hero-headline" aria-label="Engineering Sovereign Software & AI Systems.">
+            <span class="headline-row"><span class="headline-word">Engineering</span> <span class="headline-word">Software</span></span>
+            <span class="headline-row"><span class="headline-word">&amp;</span> <span class="headline-word">AI</span> <span class="headline-word">Systems.</span></span>
           </h1>
 
           <p class="body-l hero-sub" data-i18n="hero.subtitle">
-            We build the digital foundation your business runs on — custom platforms, automation systems, and regional expertise across three markets.
+            We engineer full-stack web platforms, mobile applications, autonomous n8n workflows, and custom AI agents that eliminate manual operations and scale enterprise revenue.
           </p>
 
           <div class="hero-actions">
@@ -131,9 +132,9 @@
               Start a Conversation
             </button>
             <button type="button" class="btn-arrow" id="hero-secondary"
-              onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})"
+              onclick="document.getElementById('estimator').scrollIntoView({behavior:'smooth'})"
               data-i18n="hero.secondary">
-              Our Services <i class="arr">→</i>
+              Calculate Project Scope <i class="arr">→</i>
             </button>
           </div>
         </div>
@@ -147,6 +148,34 @@
             height="312"
             loading="eager"
           />
+        </div>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE METRICS STRIP ───────────────────────────────────── -->
+    <section class="metrics-strip" aria-label="Key Performance Indicators">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card reveal">
+            <span class="metric-value">100%</span>
+            <span class="metric-label" data-i18n="metrics.ownership.label">Sovereign Code</span>
+            <span class="metric-sub" data-i18n="metrics.ownership.sub">Zero template lock-in. You own every line of code.</span>
+          </div>
+          <div class="metric-card reveal">
+            <span class="metric-value">&lt; 0.8s</span>
+            <span class="metric-label" data-i18n="metrics.speed.label">Edge Latency</span>
+            <span class="metric-sub" data-i18n="metrics.speed.sub">Global CDN delivery optimized for conversion.</span>
+          </div>
+          <div class="metric-card reveal">
+            <span class="metric-value">20+ Hrs</span>
+            <span class="metric-label" data-i18n="metrics.automation.label">Weekly Saved</span>
+            <span class="metric-sub" data-i18n="metrics.automation.sub">Eliminate repetitive operations via autonomous n8n.</span>
+          </div>
+          <div class="metric-card reveal">
+            <span class="metric-value">24/7</span>
+            <span class="metric-label" data-i18n="metrics.ai.label">AI Lead Pipeline</span>
+            <span class="metric-sub" data-i18n="metrics.ai.sub">Instant customer triage on WhatsApp &amp; Web.</span>
+          </div>
         </div>
       </div>
     </section>
@@ -313,6 +342,182 @@
       </div>
     </section>
 
+    <!-- INTERACTIVE ESTIMATOR ────────────────────────────────────── -->
+    <section id="estimator" class="content-section" aria-labelledby="estimator-title">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="estimator.eyebrow">Interactive Calculator</span>
+          <h2 id="estimator-title" class="display-m" data-i18n="estimator.title">Estimate Your Project Scope</h2>
+          <p class="body-m" style="color:var(--text-2);margin-top:12px;max-width:580px;" data-i18n="estimator.desc">
+            Select your architecture focus and key capabilities below to model your deployment tier, timeline, and deliverables in real time.
+          </p>
+        </div>
+
+        <div class="estimator-card reveal">
+          <div class="estimator-controls">
+            <div class="estimator-step">
+              <span class="estimator-step-title">01. Choose Engineering Domain</span>
+              <div class="estimator-type-grid" id="estimator-types">
+                <button type="button" class="estimator-type-btn active" data-type="web">
+                  <span class="estimator-type-name">Full-Stack Web</span>
+                  <span class="estimator-type-desc">High-Speed SaaS &amp; Custom Platforms</span>
+                </button>
+                <button type="button" class="estimator-type-btn" data-type="mobile">
+                  <span class="estimator-type-name">Mobile Application</span>
+                  <span class="estimator-type-desc">iOS &amp; Android Cross-Platform</span>
+                </button>
+                <button type="button" class="estimator-type-btn" data-type="automation">
+                  <span class="estimator-type-name">n8n Automation</span>
+                  <span class="estimator-type-desc">Business Systems &amp; CRM Pipelines</span>
+                </button>
+                <button type="button" class="estimator-type-btn" data-type="ai">
+                  <span class="estimator-type-name">AI Chatbot &amp; Agent</span>
+                  <span class="estimator-type-desc">Custom RAG &amp; WhatsApp Automation</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="estimator-step">
+              <span class="estimator-step-title">02. Required Capabilities (Tap to toggle)</span>
+              <div class="estimator-features-grid" id="estimator-features">
+                <!-- Dynamically populated by app.js -->
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-summary-panel">
+            <div class="summary-tier-header">
+              <span class="eyebrow" style="margin-bottom:8px;">Architecture Model</span>
+              <h3 class="summary-tier-name" id="summary-tier-name">Agile Fast-Track MVP</h3>
+            </div>
+            <div class="summary-meta-list">
+              <div class="summary-meta-item">
+                <span>Estimated Timeline:</span>
+                <span class="summary-meta-value" id="summary-timeline">2 – 3 Weeks</span>
+              </div>
+              <div class="summary-meta-item">
+                <span>Code Ownership:</span>
+                <span class="summary-meta-value">100% Client-Owned</span>
+              </div>
+              <div class="summary-meta-item">
+                <span>Deployment Target:</span>
+                <span class="summary-meta-value" id="summary-target">Cloudflare Edge / Vercel</span>
+              </div>
+              <div class="summary-meta-item">
+                <span>Security Hardening:</span>
+                <span class="summary-meta-value">Enterprise Grade</span>
+              </div>
+            </div>
+            <button type="button" class="estimator-cta-btn" id="estimator-submit-btn">
+              Generate Proposal &amp; Discuss Scope →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-STAGE ENGINEERING PROTOCOL ───────────────────────────────── -->
+    <section id="protocol" class="content-section" aria-labelledby="protocol-title">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="protocol.eyebrow">How We Deliver</span>
+          <h2 id="protocol-title" class="display-m" data-i18n="protocol.title">The Engineering Protocol</h2>
+          <p class="body-m" style="color:var(--text-2);margin-top:12px;max-width:560px;">
+            A transparent milestone system engineered to eliminate delays, scope creep, and technical debt.
+          </p>
+        </div>
+
+        <div class="protocol-grid">
+          <div class="protocol-card reveal">
+            <span class="protocol-step">01</span>
+            <h3 class="protocol-title">Architectural Blueprint</h3>
+            <p class="protocol-desc">Days 1–3: Complete database schemas, wireframes, tech stack selection, and milestone agreement.</p>
+            <span class="protocol-badge">Phase 1 · Blueprint</span>
+          </div>
+          <div class="protocol-card reveal">
+            <span class="protocol-step">02</span>
+            <h3 class="protocol-title">Rapid Sprint Builds</h3>
+            <p class="protocol-desc">Weekly agile releases with staging preview URLs. You test features as they are built, with zero surprises.</p>
+            <span class="protocol-badge">Phase 2 · Active Build</span>
+          </div>
+          <div class="protocol-card reveal">
+            <span class="protocol-step">03</span>
+            <h3 class="protocol-title">Hardening &amp; Optimization</h3>
+            <p class="protocol-desc">Load testing, security audits, mobile touch tuning, and edge CDN cache configuration.</p>
+            <span class="protocol-badge">Phase 3 · Production Ready</span>
+          </div>
+          <div class="protocol-card reveal">
+            <span class="protocol-step">04</span>
+            <h3 class="protocol-title">Sovereign Handoff</h3>
+            <p class="protocol-desc">Full repository transfer, CI/CD pipeline automation, and operational documentation. You hold the keys.</p>
+            <span class="protocol-badge">Phase 4 · Complete Ownership</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT FAQ & OBJECTION BUSTER ─────────────────────────────── -->
+    <section id="faq" class="content-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="faq.eyebrow">Clarity &amp; Answers</span>
+          <h2 id="faq-title" class="display-m" data-i18n="faq.title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question">
+              <span>Why choose custom software over Shopify, WordPress, or Webflow?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Off-the-shelf templates lock you into recurring plugin fees, slow loading speeds, and severe architectural limits. With custom engineering, your platform loads in milliseconds, scales infinitely, has zero recurring app tax, and you own 100% of the intellectual property.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How does self-hosted n8n compare to Zapier or Make?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Zapier and Make charge steep per-task fees that explode as your business grows. We deploy and configure dedicated, self-hosted n8n instances on your own private cloud. You get unlimited workflow runs, multi-step logic, custom webhook transformations, and complete data privacy at a fraction of the cost.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Can your AI Chatbots integrate directly into WhatsApp Business?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. We connect AI agents directly to the official Meta WhatsApp Cloud API, Telegram, and your website. They are trained on your company's private documentation, product catalog, and knowledge base (via custom RAG) to qualify leads, book calls, and answer customer inquiries 24/7 without hallucination.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Who owns the code and intellectual property?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              You do — completely and unequivocally from Day 1. Every line of code, design asset, and automation workflow is transferred to your private repositories upon milestone completion.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>What is the typical turnaround timeline for a project?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Most MVPs, custom full-stack web platforms, and n8n/AI integrations are designed, built, hardened, and deployed within 2 to 4 weeks through our agile sprint protocol.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- MARKETS ────────────────────────────────────────────────────── -->
     <section id="markets" class="content-section markets-section" aria-labelledby="markets-title">
       <div class="container">
@@ -452,6 +657,6 @@
     </div>
   </aside>
 
-  <script type="module" src="src/scripts/app.js?v=2.1"></script>
+  <script type="module" src="src/scripts/app.js?v=2.2"></script>
 </body>
 </html>
