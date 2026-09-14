@@ -1,118 +1,174 @@
 export const en = {
   meta: {
-    title: "Levanta — Sovereign Software, Mobile Apps & AI Systems",
-    description: "We build the digital foundation your business runs on — full-stack web platforms, mobile apps, n8n workflow automation, and custom AI agents."
+    title: "Levanta — Custom Software, Mobile Apps & AI Systems",
+    description: "We build custom web platforms, mobile apps, business automation, and AI agents for companies in Istanbul, Amman, and the Gulf."
   },
   nav: {
     about: "About",
     services: "Services",
     work: "Work",
-    estimator: "Estimator",
-    protocol: "Protocol",
     faq: "FAQ",
     contact: "Contact",
-    cta: "Get in Touch"
+    cta: "Start a Project"
   },
   hero: {
     eyebrow: "Istanbul · Amman · The Gulf",
-    title: "Engineering Software & AI Systems.",
-    subtitle: "We engineer full-stack web platforms, mobile applications, autonomous n8n workflows, and custom AI agents that eliminate manual operations and scale enterprise revenue.",
+    title: "Custom Software & AI Solutions.",
+    subtitle: "We build web platforms, mobile apps, business automation, and AI assistants that handle your operations around the clock — so your team can focus on growth.",
     cta: "Start a Conversation",
-    secondary: "Calculate Project Scope"
+    secondary: "Estimate Your Project"
   },
   metrics: {
     ownership: {
-      label: "Sovereign Code",
-      sub: "Zero template lock-in. You own every line of code."
+      label: "Your Code, Forever",
+      sub: "No platform fees. No lock-in. Every line of code belongs to you."
     },
     speed: {
-      label: "Edge Latency",
-      sub: "Global CDN delivery optimized for conversion."
+      label: "Fast Loading",
+      sub: "Pages that load in under a second on every device."
     },
     automation: {
-      label: "Weekly Saved",
-      sub: "Eliminate repetitive operations via autonomous n8n."
+      label: "Hours Saved Weekly",
+      sub: "Automate the repetitive tasks that drain your team's time."
     },
     ai: {
-      label: "AI Lead Pipeline",
-      sub: "Instant customer triage on WhatsApp & Web."
+      label: "Always On",
+      sub: "AI assistants that handle customer inquiries day and night."
     }
   },
+  about: {
+    eyebrow: "About Levanta",
+    title: "Built for the Middle East.\nTrusted by growing businesses.",
+    desc: "Levanta is a software and AI development agency operating across Istanbul, Amman, and the Gulf. We build everything from scratch — no templates, no shortcuts, no platform lock-in. Just clean, fast, fully-owned software."
+  },
+  quote: {
+    text: "Every business deserves software built for exactly how they work — not adapted from a template someone else chose."
+  },
   services: {
-    eyebrow: "Core Capabilities",
-    title: "Services & Architecture",
+    eyebrow: "What We Build",
+    title: "Our Services",
     web: {
-      badge: "Platforms & SaaS",
-      title: "Full-Stack Web Development",
-      desc: "Custom high-performance web applications, bespoke client portals, and scalable cloud backends. Engineered for speed, conversion, and zero ongoing platform lock-in.",
+      badge: "Web Platforms",
+      title: "Custom Web Development",
+      desc: "High-performance websites, client portals, and web applications built from the ground up. Fast, scalable, and 100% yours — no Shopify fees, no WordPress headaches.",
       cta: "Inquire About Web"
     },
     mobile: {
       badge: "iOS & Android",
-      title: "Mobile Applications",
-      desc: "Native-speed cross-platform mobile apps engineered for high user retention, fluid UX, offline synchronization, and frictionless in-app checkout workflows.",
+      title: "Mobile Apps",
+      desc: "Cross-platform mobile apps for iOS and Android. Smooth, fast, and built for real-world use — with offline sync, push notifications, and in-app payments.",
       cta: "Inquire About Mobile"
     },
     automation: {
-      badge: "Autonomous Ops",
-      title: "n8n Workflow & Systems Automation",
-      desc: "Autonomous business orchestration. Eliminate 20+ hours of repetitive manual drudgery weekly by interconnecting your CRM, ERP, billing, and fulfillment pipelines.",
+      badge: "Business Automation",
+      title: "Workflow Automation",
+      desc: "We connect your tools — CRM, WhatsApp, email, invoicing, inventory — so they work together automatically. Save 20+ hours per week without hiring extra staff.",
       cta: "Inquire About Automation"
     },
     ai: {
-      badge: "24/7 AI Pipeline",
-      title: "AI Chatbots & Autonomous Agents",
-      desc: "Autonomous conversational agents that capture and qualify leads 24/7, triage customer support, and query company knowledge bases with private custom RAG.",
-      cta: "Inquire About AI Agents"
+      badge: "AI Assistants",
+      title: "AI Chatbots & Agents",
+      desc: "Custom AI assistants trained on your business data. They answer customer questions, qualify leads, and book appointments on WhatsApp and your website — 24 hours a day, 7 days a week.",
+      cta: "Inquire About AI"
     }
   },
   estimator: {
     eyebrow: "Interactive Calculator",
-    title: "Estimate Your Project Scope",
-    desc: "Select your architecture focus and key capabilities below to model your deployment tier, timeline, and deliverables in real time."
+    title: "Estimate Your Project",
+    desc: "Choose your project type and required features below to see an estimated timeline and scope in real time."
   },
   protocol: {
-    eyebrow: "How We Deliver",
-    title: "The Engineering Protocol"
+    eyebrow: "How We Work",
+    title: "Our Process",
+    intro: "A clear, milestone-driven process that eliminates delays, surprises, and scope creep.",
+    phase1: {
+      title: "Planning & Scope",
+      desc: "Days 1–3: We map out exactly what we'll build — database design, screen layouts, technology choices, and a clear milestone plan.",
+      badge: "Phase 1 · Planning"
+    },
+    phase2: {
+      title: "Weekly Builds",
+      desc: "We build in weekly sprints and share a live preview every week. You can see and test your product as it takes shape.",
+      badge: "Phase 2 · Active Build"
+    },
+    phase3: {
+      title: "Testing & Launch",
+      desc: "Full performance and security testing before going live. Your product is optimized for speed on every device.",
+      badge: "Phase 3 · Production Ready"
+    },
+    phase4: {
+      title: "Full Handover",
+      desc: "We hand over the complete codebase, set up your hosting, and document everything. You own it all.",
+      badge: "Phase 4 · Complete Ownership"
+    }
   },
   faq: {
-    eyebrow: "Clarity & Answers",
-    title: "Frequently Asked Questions"
+    eyebrow: "FAQ",
+    title: "Questions We Get Asked",
+    q1q: "What's wrong with using Shopify or WordPress?",
+    q1a: "They work for generic sites, but they charge recurring monthly fees, load slowly, and limit what you can build. Custom software loads faster, does exactly what you need, and costs nothing per month to run. You keep 100% of the code.",
+    q2q: "What is n8n and why does it matter?",
+    q2a: "n8n is an automation tool that connects your apps — your CRM, WhatsApp, invoicing software, spreadsheets — so tasks happen automatically without anyone clicking buttons. We set it up on a private server you own, so you pay nothing per task, ever.",
+    q3q: "Can your AI work on WhatsApp?",
+    q3a: "Yes. We connect AI agents directly to WhatsApp Business, Telegram, and your website. The AI is trained on your products, pricing, and FAQs — so it answers customer questions and captures leads around the clock.",
+    q4q: "Who owns the code?",
+    q4a: "You do, from day one. Every file, every design, every automation workflow belongs to you. We transfer everything to your accounts upon project completion.",
+    q5q: "How long does a project take?",
+    q5a: "Most projects — websites, mobile apps, and AI integrations — are live within 2 to 4 weeks using our weekly sprint system."
+  },
+  markets: {
+    eyebrow: "Where We Work",
+    title: "Three cities. One team.",
+    istanbul: {
+      region: "Turkey · KVKK Compliant",
+      desc: "Levanta's founding base. Strategy, engineering, and client relationships anchored in Karaköy."
+    },
+    amman: {
+      region: "Jordan · MENA Operations",
+      desc: "Arabic-language delivery and regional coordination for clients across the Levant and Gulf."
+    },
+    gulf: {
+      region: "UAE · Saudi Arabia",
+      desc: "Enterprise projects across DIFC and KAFD. Gulf-compliant infrastructure from day one."
+    }
+  },
+  testimonials: {
+    eyebrow: "What Clients Say"
+  },
+  work: {
+    eyebrow: "Recent Work",
+    title: "Projects We've Delivered"
   },
   contact: {
-    eyebrow: "Get in Touch",
-    title: "Let's talk about your project.",
-    desc: "Reach out and an engineer will respond within one business day with a clear technical roadmap and estimate.",
+    eyebrow: "Start a Project",
+    title: "Tell us what you're building.",
+    desc: "Send us a message and an engineer will reply within one business day with a clear plan and a realistic estimate.",
     form: {
-      serviceLabel: "Select Project Focus",
+      serviceLabel: "Choose a Project Type",
       name: "Full Name",
-      email: "Email",
+      email: "Email Address",
       message: "Project Details",
+      namePlaceholder: "Your name",
+      emailPlaceholder: "your@email.com",
+      messagePlaceholder: "Tell us about your project, timeline, and goals...",
       submit: "Send Message",
       success: "Message received. We'll be in touch within one business day.",
       error: "Something went wrong. Please try again or email us directly.",
       rateLimit: "Please wait a moment before sending another message."
     }
   },
-  testimonials: {
-    eyebrow: "Client Results"
-  },
-  about: {
-    eyebrow: "Who We Are",
-    title: "Built for the region.\nTrusted by the enterprise.",
-    desc: "Levanta is a digital infrastructure firm operating across Istanbul, Amman, and the Gulf. We design and deliver systems that are built to last — no template solutions, no shortcuts."
-  },
-  work: {
-    eyebrow: "Selected Engagements",
-    title: "What We've Built"
+  sticky: {
+    text: "Available for New Projects",
+    cta: "Get a Quote"
   },
   footer: {
-    tagline: "The Architecture of Modern Software & AI.",
-    terms: "Terms & Conditions",
-    privacy: "Privacy Policy"
+    tagline: "Custom Software & AI for the Modern Middle East.",
+    markets: "Markets",
+    terms: "Terms",
+    privacy: "Privacy"
   },
   cookies: {
-    notice: "We use cookies to ensure our website works correctly. By continuing, you accept our use of essential cookies.",
+    notice: "We use essential cookies to keep this website running. By continuing, you agree.",
     accept: "Accept",
     decline: "Decline"
   }
