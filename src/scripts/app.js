@@ -11,7 +11,7 @@
 const FORM_ENDPOINT  = null; // e.g. 'https://formspree.io/f/YOUR_FORM_ID'
 const CONTACT_EMAIL  = 'hello@levanta-io.com';
 
-import { I18nRouter }       from './i18n-router.js';
+import { I18nRouter }       from './i18n-router.js?v=2.6';
 import { SecurityManager }  from './security.js';
 import { TelemetryObserver } from './telemetry.js';
 import { PrivacyManager }   from './analytics.js';
@@ -72,16 +72,22 @@ if (!CSS.supports('(animation-timeline: view()) and (animation-range: entry)')) 
    ══════════════════════════════════════════════════════════════════ */
 document.addEventListener('DOMContentLoaded', () => {
 
+  /* i18n — must always run, isolated from other module errors */
+  try {
+    const router = new I18nRouter();
+    router.init();
+  } catch (e) {
+    console.error('i18n init failed:', e);
+  }
+
   /* Core systems */
   try {
     const telemetry = new TelemetryObserver();
     telemetry.init();
     const privacy = new PrivacyManager();
     privacy.init();
-    const router = new I18nRouter();
-    router.init();
   } catch (e) {
-    // Modules may not exist yet — graceful degradation
+    // Analytics modules may not be available — graceful degradation
   }
 
   const security = new SecurityManager({ maxTokens: 3, refillRateSeconds: 60 });

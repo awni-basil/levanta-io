@@ -6,11 +6,11 @@
    1. TOKENS
    ════════════════════════════════════════════════════════════════ */
 :root {
-  --bg:      #080909;
-  --surface: #0E0F11;
-  --raised:  #141618;
-  --line:    #212326;
-  --line-lt: #2C2F33;
+  --bg:      #0A0806;
+  --surface: #121009;
+  --raised:  #1C1A14;
+  --line:    #26231C;
+  --line-lt: #302D25;
 
   --text-1: #EAE6DF;
   --text-2: #8E95A0;
@@ -60,9 +60,9 @@ body::before {
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  opacity: 0.028;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-  background-size: 180px 180px;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
 }
 
 /* High-DPI optimized smooth obsidian ambient base */
@@ -73,8 +73,9 @@ body::after {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 1100px 500px at 50% -5%, rgba(201,169,110,0.065), transparent 65%),
-    radial-gradient(ellipse 600px 400px at 85% 60%, rgba(201,169,110,0.025), transparent 70%);
+    radial-gradient(ellipse 1200px 560px at 50% -8%, rgba(201,169,110,0.12), transparent 65%),
+    radial-gradient(ellipse 700px 500px at 85% 55%, rgba(201,169,110,0.045), transparent 70%),
+    radial-gradient(ellipse 900px 400px at 10% 80%, rgba(150,110,60,0.03), transparent 70%);
 }
 
 [dir="rtl"] {

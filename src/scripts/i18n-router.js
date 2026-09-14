@@ -3,9 +3,9 @@
  * English, Arabic (RTL), Turkish
  */
 
-import { en } from './i18n/en.js';
-import { ar } from './i18n/ar.js';
-import { tr } from './i18n/tr.js';
+import { en } from './i18n/en.js?v=2.6';
+import { ar } from './i18n/ar.js?v=2.6';
+import { tr } from './i18n/tr.js?v=2.6';
 
 const DICTIONARIES = { en, ar, tr };
 const SUPPORTED_LANGUAGES = ['en', 'ar', 'tr'];
