@@ -5,13 +5,15 @@
   "main": "index.html",
   "scripts": {
     "start": "live-server --port=3000",
-    "dev": "live-server --port=3000"
+    "dev": "live-server --port=3000",
+    "deploy": "wrangler pages deploy . --project-name=levanta-io"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "live-server": "^1.2.2",
-    "serve": "^14.2.4"
+    "serve": "^14.2.4",
+    "wrangler": "^4.131.2"
   }
 }
