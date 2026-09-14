@@ -1,0 +1,16 @@
+{
+  "name": "levanta-io",
+  "version": "1.0.0",
+  "description": "Levanta.io website",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -p 3000",
+    "dev": "serve -p 3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
