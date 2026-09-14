@@ -9,17 +9,7 @@ import { TelemetryObserver } from './telemetry.js';
 import { PrivacyManager }   from './analytics.js';
 import { initCustomCursor } from './cursor.js';
 
-/* ══════════════════════════════════════════════════════════════════
-   PAGE INTRO LOADER
-   Dismiss after 1.8s so the headline animations have time to play
-   ══════════════════════════════════════════════════════════════════ */
-const intro = document.getElementById('page-intro');
-if (intro) {
-  setTimeout(() => {
-    intro.classList.add('dismissed');
-    intro.addEventListener('transitionend', () => intro.remove(), { once: true });
-  }, 1800);
-}
+
 
 /* ══════════════════════════════════════════════════════════════════
    CUSTOM CURSOR (desktop / pointer devices only)

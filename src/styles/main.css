@@ -82,19 +82,9 @@ input, select, textarea { font: inherit; color: inherit; }
    3. PAGE INTRO LOADER
    ════════════════════════════════════════════════════════════════ */
 .page-intro {
-  position: fixed;
-  inset: 0;
-  background: #040405;
-  z-index: 99990;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: opacity 0.9s var(--ease), visibility 0.9s var(--ease);
-}
-.page-intro.dismissed {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
 }
 
 .intro-inner {
@@ -632,7 +622,7 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: var(--
   gap: 80px;
 }
 .hero-content { display: flex; flex-direction: column; gap: 32px; }
-.hero-eyebrow { animation: fade-in-up 0.7s 1.3s var(--ease) both; }
+.hero-eyebrow { animation: fade-in-up 0.6s 0.1s var(--ease) both; }
 
 /* Split-text headline */
 .hero-headline {
@@ -651,13 +641,13 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: var(--
   display: inline-block;
   opacity: 0;
   transform: translateY(110%);
-  animation: word-slide-up 0.9s var(--ease) both;
+  animation: word-slide-up 0.75s var(--ease) both;
 }
-.headline-row:nth-child(1) .headline-word:nth-child(1) { animation-delay: 1.4s; }
-.headline-row:nth-child(1) .headline-word:nth-child(2) { animation-delay: 1.52s; }
-.headline-row:nth-child(2) .headline-word:nth-child(1) { animation-delay: 1.64s; }
-.headline-row:nth-child(2) .headline-word:nth-child(2) { animation-delay: 1.76s; }
-.headline-row:nth-child(3) .headline-word:nth-child(1) { animation-delay: 1.88s; }
+.headline-row:nth-child(1) .headline-word:nth-child(1) { animation-delay: 0.15s; }
+.headline-row:nth-child(1) .headline-word:nth-child(2) { animation-delay: 0.22s; }
+.headline-row:nth-child(2) .headline-word:nth-child(1) { animation-delay: 0.28s; }
+.headline-row:nth-child(2) .headline-word:nth-child(2) { animation-delay: 0.35s; }
+.headline-row:nth-child(2) .headline-word:nth-child(3) { animation-delay: 0.42s; }
 .headline-row:nth-child(1) .headline-word { margin-right: 0.25em; }
 .headline-row:nth-child(2) .headline-word { margin-right: 0.25em; }
 
@@ -667,14 +657,14 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: var(--
 
 .hero-sub {
   max-width: 480px;
-  animation: fade-in-up 0.7s 2.1s var(--ease) both;
+  animation: fade-in-up 0.6s 0.45s var(--ease) both;
 }
 .hero-actions {
   display: flex;
   align-items: center;
   gap: 40px;
   flex-wrap: wrap;
-  animation: fade-in-up 0.7s 2.3s var(--ease) both;
+  animation: fade-in-up 0.6s 0.55s var(--ease) both;
 }
 @keyframes fade-in-up {
   from { opacity: 0; transform: translateY(20px); }
