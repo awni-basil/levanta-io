@@ -51,31 +51,117 @@ export const tr = {
       badge: "Web Platformları",
       title: "Özel Web Siteniz",
       desc: "Tam olarak istediğiniz gibi yapılmış, hızlı yüklenen ve tamamen size ait web siteniz veya web uygulamanız. Herhangi bir platforma aylık ücret yok, yapabileceklerinizde sınır yok.",
-      cta: "Web Hizmetleri Hakkında Bilgi Alın"
+      cta: "Web Hizmetleri Hakkında Bilgi Alın",
+      tag1: "1 Saniyede Yüklenir",
+      tag2: "Aylık Ücret Yok",
+      tag3: "%100 Size Ait",
+      tag4: "Sizinle Büyür"
     },
     mobile: {
       badge: "iPhone ve Android",
       title: "Mobil Uygulamalar",
       desc: "Müşterilerinizin telefonlarına indirebileceği bir uygulama — iPhone veya Android. Tasarımdan uygulama mağazasına kadar her şeyi biz hallederiz, siz işinize odaklanırsınız.",
-      cta: "Mobil Uygulama Hakkında Bilgi Alın"
+      cta: "Mobil Uygulama Hakkında Bilgi Alın",
+      tag1: "iPhone ve Android",
+      tag2: "Çevrimdışı Çalışır",
+      tag3: "Anlık Bildirimler",
+      tag4: "Uygulama Mağazasına Hazır"
     },
     automation: {
       badge: "İş Otomasyonu",
       title: "İş Otomasyonu",
       desc: "WhatsApp, e-posta, müşteri listeniz ve faturalarınızın birbirleriyle konuşmasını sağlarız — böylece rutin işler kendiliğinden olur. Ekibiniz aynı şeyi tekrar tekrar yapmaktan kurtulur.",
-      cta: "Otomasyon Hakkında Bilgi Alın"
+      cta: "Otomasyon Hakkında Bilgi Alın",
+      tag1: "Haftada 20+ Saat Tasarruf",
+      tag2: "WhatsApp ve E-posta",
+      tag3: "Ekstra Personel Gerekmez",
+      tag4: "Otomatik Çalışır"
     },
     ai: {
       badge: "Yapay Zeka Asistanları",
       title: "Akıllı Asistan",
       desc: "WhatsApp ve web sitenizde müşterilerinizle konuşan akıllı bir asistan — sorularını yanıtlar, talepleri alır ve randevu ayarlar — gece gündüz, siz olmadığınızda bile.",
-      cta: "Yapay Zeka Hakkında Bilgi Alın"
+      cta: "Yapay Zeka Hakkında Bilgi Alın",
+      tag1: "Arapça ve İngilizce",
+      tag2: "WhatsApp'ta Çalışır",
+      tag3: "7/24 Aktif",
+      tag4: "İşinizi Öğrenir"
     }
   },
   estimator: {
     eyebrow: "İnteraktif Hesaplayıcı",
     title: "Projenizi Hesaplayın",
-    desc: "Proje türünü ve gerekli özellikleri seçin, tahmini süreyi ve kapsamı anında görün."
+    desc: "Proje türünü ve gerekli özellikleri seçin, tahmini süreyi ve kapsamı anında görün.",
+    step1: "01. Proje türünüz nedir?",
+    step2: "02. Hangi özelliklere ihtiyacınız var?",
+    types: {
+      web:        { name: "Web Sitesi veya Uygulama", desc: "Online mağaza, müşteri portalı veya özel web sitesi" },
+      mobile:     { name: "Mobil Uygulama",           desc: "Müşterileriniz için iPhone ve Android uygulaması" },
+      automation: { name: "İş Otomasyonu",             desc: "Araçlarınızı bağlayın, kendiliğinden çalışsın" },
+      ai:         { name: "Akıllı Asistan",             desc: "WhatsApp veya web sitenizde akıllı asistan" }
+    },
+    summary: {
+      label:         "Proje Özeti",
+      timeline:      "Tahmini Süre:",
+      ownership:     "Mülkiyet:",
+      hosting:       "Barındırma:",
+      security:      "Güvenlik:",
+      ownership_val: "%100 Sizin",
+      hosting_val:   "Tamamen Kurulmuş",
+      security_val:  "Dahili",
+      cta:           "Ücretsiz Teklif Alın →"
+    },
+    tiers: {
+      web:        { quick: "Özel Web Sitesi",          full: "Tam Web Platformu" },
+      mobile:     { quick: "Uygulama Lansmanı Hazır",  full: "Tam Özellikli Uygulama" },
+      automation: { quick: "Odaklı Otomasyon",         full: "Tam İş Otomasyonu" },
+      ai:         { quick: "Akıllı Asistan Lansmanı",  full: "Tam Yapay Zeka Sistemi" }
+    },
+    timelines: {
+      web:        { quick: "2 – 4 Hafta", full: "4 – 6 Hafta" },
+      mobile:     { quick: "3 – 4 Hafta", full: "4 – 6 Hafta" },
+      automation: { quick: "1 – 2 Hafta", full: "2 – 3 Hafta" },
+      ai:         { quick: "2 – 3 Hafta", full: "3 – 4 Hafta" }
+    },
+    features: {
+      web: {
+        nextjs:     "Müşteri Girişi ve Kullanıcı Hesapları",
+        auth:       "Çoklu Personel Rolleri ve İzinleri",
+        db:         "Büyük Miktarda Veri Depolama ve Arama",
+        payments:   "Çevrimiçi Ödeme Kabul Et",
+        cms:        "Kolay İçerik Yönetimi (Kodsuz Düzenleme)",
+        i18n:       "Arapça, İngilizce ve Türkçe",
+        cdn:        "Tüm Ülkelerde Hızlı Yükleme",
+        custom_api: "Diğer Hizmet ve Uygulamalarla Bağlantı"
+      },
+      mobile: {
+        cross:      "iPhone ve Android'de Çalışır",
+        offline:    "İnternetsiz Çalışır",
+        push:       "Müşterilere Bildirim Gönder",
+        biometrics: "Face ID ve Parmak İzi ile Giriş",
+        inapp:      "Uygulama İçinde Ödeme Kabul Et",
+        store:      "App Store ve Google Play'de Yayınlandı",
+        maps:       "Canlı Konum ve Teslimat Takibi"
+      },
+      automation: {
+        n8n_host:  "Otomasyon Kendi Sunucunuzda Çalışır",
+        crm_sync:  "Müşteri Veritabanınızla Senkronize",
+        webhooks:  "Bir Şey Olduğunda Eylemleri Tetikle",
+        invoicing: "Otomatik Faturalama ve Muhasebe",
+        retries:   "Bir Şeyler Ters Gittiğinde Uyarı",
+        sheets:    "Elektronik Tablolarınızı Otomatik Güncelle",
+        erp:       "Stok ve Depo Bağlantısı"
+      },
+      ai: {
+        rag:           "Kendi Ürün ve Bilgilerinizle Eğitildi",
+        whatsapp:      "WhatsApp'ta Yanıt Verir",
+        web_widget:    "Web Sitenizde Sohbet Penceresi",
+        lead_triage:   "7/24 Müşteri Bilgisi Toplar",
+        calendar:      "Randevuları Otomatik Ayarlar",
+        human_handoff: "Gerektiğinde Gerçek Kişiye Devreder",
+        crm_log:       "Her Konuşmayı Otomatik Kaydeder"
+      }
+    }
   },
   protocol: {
     eyebrow: "Nasıl Çalışıyoruz",
@@ -133,11 +219,60 @@ export const tr = {
     }
   },
   testimonials: {
-    eyebrow: "Müşterilerimiz Ne Diyor"
+    eyebrow: "Müşterilerimiz Ne Diyor",
+    t1: {
+      quote: "Levanta, e-ticaret altyapımızın tamamını yeniden inşa etti. Yeni platform bir saniyenin altında yükleniyor ve öncekinden üç kat daha fazla trafiği kaldırıyor — platform ücretleri olmadan.",
+      role: "Teknoloji Direktörü",
+      company: "İstanbul Perakende Grubu"
+    },
+    t2: {
+      quote: "WhatsApp yapay zeka ajanı potansiyel müşterileri gece boyunca nitelendiriyor, satış ekibimiz her sabaha sıcak bir müşteri listesiyle başlıyor. Lansmanın ardından ilk çeyrekte %40 daha fazla anlaşma kapattık.",
+      role: "Genel Müdür",
+      company: "Amman PropTech Firması"
+    },
+    t3: {
+      quote: "Levanta'nın n8n entegrasyonu operasyon ekibimizin günlük üç saatlik manuel veri girişini ortadan kaldırdı. Sistem arka planda sessizce çalışıyor ve teslimatın ardından hiç dokunmadık.",
+      role: "Operasyon Direktörü",
+      company: "Körfez Lojistik Şirketi"
+    }
   },
   work: {
     eyebrow: "Son Projeler",
-    title: "Teslim Ettiğimiz Projeler"
+    title: "Teslim Ettiğimiz Projeler",
+    c1: {
+      market:  "İstanbul",
+      service: "Web Platformu",
+      title:   "Çok Satıcılı Perakende Platformu",
+      desc:    "Türk perakende grubu için tüm online mağazayı sıfırdan yeniden inşa ettik. Yeni platform bir saniyenin altında yükleniyor, yoğun dönemlerde 3 kat daha fazla müşteriyi kaldırıyor ve aylık çalıştırma ücreti yok.",
+      tech1:   "1 Saniyede Yüklenir",
+      tech2:   "Platform Ücreti Yok",
+      tech3:   "3× Daha Fazla Kapasite",
+      tech4:   "Mobil Optimize"
+    },
+    c2: {
+      market:  "Körfez",
+      service: "İş Otomasyonu",
+      title:   "Satış Hattı Otomasyonu",
+      desc1:   "Bir Suudi gayrimenkul şirketine ",
+      strong:  "haftada 30 saatten fazla manuel çalışma",
+      desc2:   " tasarrufu sağladık; müşteri takibi, faturalama ve iletişim araçlarını tek düğmeye basmadan otomatik çalışacak şekilde bağladık.",
+      tech1:   "Haftada 30+ Saat Tasarruf",
+      tech2:   "Manuel Giriş Yok",
+      tech3:   "Sıfır Ekstra Personel",
+      tech4:   "Otomatik Çalışır"
+    },
+    c3: {
+      market:  "Amman",
+      service: "Akıllı Asistan",
+      title:   "WhatsApp Müşteri Destek Ajanı",
+      desc1:   "Ürdünlü bir lojistik şirketi için kendi belgeleri ve sık sorulan sorular üzerine eğitilmiş bir WhatsApp asistanı inşa ettik. ",
+      strong:  "Müşteri sorularının %92'sini",
+      desc2:   " Arapça ve İngilizce olarak 7/24 karşılıyor — personel gerekmeden.",
+      tech1:   "Arapça ve İngilizce",
+      tech2:   "7/24 Aktif",
+      tech3:   "%92 Otomatik Karşılanıyor",
+      tech4:   "WhatsApp'a Hazır"
+    }
   },
   contact: {
     chips: {

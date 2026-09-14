@@ -51,31 +51,117 @@ export const en = {
       badge: "Web Platforms",
       title: "Custom Web Development",
       desc: "Your own website or web app — built exactly the way you need it, loads fast, and belongs to you completely. No monthly fees to any platform, no limits on what it can do.",
-      cta: "Inquire About Web"
+      cta: "Inquire About Web",
+      tag1: "Loads Under 1 Second",
+      tag2: "No Monthly Fees",
+      tag3: "100% Yours",
+      tag4: "Grows With You"
     },
     mobile: {
       badge: "iOS & Android",
       title: "Mobile Apps",
       desc: "An app your customers can download on their phones — iPhone or Android. We handle everything from design to launch, so you can focus on your business.",
-      cta: "Inquire About Mobile"
+      cta: "Inquire About Mobile",
+      tag1: "iPhone & Android",
+      tag2: "Works Offline",
+      tag3: "Push Notifications",
+      tag4: "App Store Ready"
     },
     automation: {
       badge: "Business Automation",
       title: "Business Automation",
       desc: "We make your tools talk to each other — your WhatsApp, email, customer list, and invoices — so routine tasks happen on their own. Your team stops doing the same thing over and over.",
-      cta: "Inquire About Automation"
+      cta: "Inquire About Automation",
+      tag1: "20+ Hours Saved Weekly",
+      tag2: "WhatsApp & Email",
+      tag3: "No Extra Staff Needed",
+      tag4: "Runs Automatically"
     },
     ai: {
       badge: "AI Assistants",
       title: "AI Assistants",
       desc: "A smart assistant that talks to your customers on WhatsApp and your website — answering questions, taking inquiries, and booking appointments — day and night, even when you're not there.",
-      cta: "Inquire About AI"
+      cta: "Inquire About AI",
+      tag1: "Arabic & English",
+      tag2: "Works on WhatsApp",
+      tag3: "Available 24/7",
+      tag4: "Learns Your Business"
     }
   },
   estimator: {
     eyebrow: "Interactive Calculator",
     title: "Estimate Your Project",
-    desc: "Choose your project type and required features below to see an estimated timeline and scope in real time."
+    desc: "Choose your project type and required features below to see an estimated timeline and scope in real time.",
+    step1: "01. What type of project?",
+    step2: "02. What features do you need?",
+    types: {
+      web:        { name: "Website or Web App",   desc: "Online store, client portal, or custom website" },
+      mobile:     { name: "Mobile App",            desc: "iPhone & Android app for your customers" },
+      automation: { name: "Business Automation",   desc: "Connect your tools so they work on their own" },
+      ai:         { name: "AI Assistant",           desc: "Smart assistant on WhatsApp or your website" }
+    },
+    summary: {
+      label:         "Project Summary",
+      timeline:      "Estimated Timeline:",
+      ownership:     "Ownership:",
+      hosting:       "Hosting:",
+      security:      "Security:",
+      ownership_val: "100% Yours",
+      hosting_val:   "Fully Set Up",
+      security_val:  "Built In",
+      cta:           "Get a Free Estimate →"
+    },
+    tiers: {
+      web:        { quick: "Custom Website",        full: "Complete Web Platform" },
+      mobile:     { quick: "App Launch Ready",      full: "Full-Featured App" },
+      automation: { quick: "Focused Automation",    full: "Full Business Automation" },
+      ai:         { quick: "AI Assistant Launch",   full: "Full AI System" }
+    },
+    timelines: {
+      web:        { quick: "2 – 4 Weeks", full: "4 – 6 Weeks" },
+      mobile:     { quick: "3 – 4 Weeks", full: "4 – 6 Weeks" },
+      automation: { quick: "1 – 2 Weeks", full: "2 – 3 Weeks" },
+      ai:         { quick: "2 – 3 Weeks", full: "3 – 4 Weeks" }
+    },
+    features: {
+      web: {
+        nextjs:     "Customer Login & User Accounts",
+        auth:       "Multiple Staff Roles & Permissions",
+        db:         "Store & Search Large Amounts of Data",
+        payments:   "Accept Payments Online",
+        cms:        "Easy Content Management (Edit Without Coding)",
+        i18n:       "Arabic, English & Turkish",
+        cdn:        "Loads Fast in All Countries",
+        custom_api: "Connect to Other Services & Apps"
+      },
+      mobile: {
+        cross:      "Works on iPhone & Android",
+        offline:    "Works Without Internet",
+        push:       "Send Notifications to Customers",
+        biometrics: "Face ID & Fingerprint Login",
+        inapp:      "Accept Payments Inside the App",
+        store:      "Published on App Store & Google Play",
+        maps:       "Live Location & Delivery Tracking"
+      },
+      automation: {
+        n8n_host:  "Automation Runs on Your Own Server",
+        crm_sync:  "Sync with Your Customer Database",
+        webhooks:  "Trigger Actions When Something Happens",
+        invoicing: "Automatic Invoicing & Billing",
+        retries:   "Alerts When Something Goes Wrong",
+        sheets:    "Auto-Update Your Spreadsheets",
+        erp:       "Connect Inventory & Warehouse"
+      },
+      ai: {
+        rag:           "Trained on Your Own Products & Info",
+        whatsapp:      "Replies on WhatsApp",
+        web_widget:    "Chat Widget on Your Website",
+        lead_triage:   "Captures Customer Details 24/7",
+        calendar:      "Books Appointments Automatically",
+        human_handoff: "Passes to a Real Person When Needed",
+        crm_log:       "Saves Every Conversation Automatically"
+      }
+    }
   },
   protocol: {
     eyebrow: "How We Work",
@@ -133,11 +219,60 @@ export const en = {
     }
   },
   testimonials: {
-    eyebrow: "What Clients Say"
+    eyebrow: "What Clients Say",
+    t1: {
+      quote: "Levanta rebuilt our entire e-commerce backbone. The new platform loads in under a second and handles three times the traffic we were seeing before — without any platform fees eating into our margins.",
+      role: "Head of Technology",
+      company: "Istanbul Retail Group"
+    },
+    t2: {
+      quote: "The WhatsApp AI agent qualifies leads overnight so our sales team starts every morning with a warm pipeline. We closed 40% more deals in the first quarter after launch.",
+      role: "Chief Executive",
+      company: "Amman PropTech Firm"
+    },
+    t3: {
+      quote: "Their n8n integration eliminated three hours of daily manual data entry for our operations team. The system runs silently in the background and we haven't had to touch it since handover.",
+      role: "Operations Director",
+      company: "Gulf Logistics Company"
+    }
   },
   work: {
     eyebrow: "Recent Work",
-    title: "Projects We've Delivered"
+    title: "Projects We've Delivered",
+    c1: {
+      market:  "Istanbul",
+      service: "Web Platform",
+      title:   "Multi-Vendor Retail Platform",
+      desc:    "Rebuilt an entire online store for a Turkish retail group from the ground up. The new platform loads in under a second, handles 3× more customers during busy periods, and costs nothing per month to run.",
+      tech1:   "Loads Under 1s",
+      tech2:   "No Platform Fees",
+      tech3:   "3× More Capacity",
+      tech4:   "Mobile Optimized"
+    },
+    c2: {
+      market:  "The Gulf",
+      service: "Business Automation",
+      title:   "Sales Pipeline Automation",
+      desc1:   "Saved a Saudi property company ",
+      strong:  "30+ hours of manual work every week",
+      desc2:   " by connecting their customer tracking, billing, and communication tools to run automatically — without touching a single button.",
+      tech1:   "30+ Hours Saved Weekly",
+      tech2:   "No Manual Entry",
+      tech3:   "Zero Extra Staff",
+      tech4:   "Runs Automatically"
+    },
+    c3: {
+      market:  "Amman",
+      service: "AI Assistant",
+      title:   "WhatsApp Customer Support Agent",
+      desc1:   "Built a WhatsApp assistant for a Jordanian logistics company, trained on their own documents and FAQs. It handles ",
+      strong:  "92% of customer questions",
+      desc2:   " in Arabic and English around the clock — with no staff needed.",
+      tech1:   "Arabic & English",
+      tech2:   "Available 24/7",
+      tech3:   "92% Handled Automatically",
+      tech4:   "WhatsApp Ready"
+    }
   },
   contact: {
     chips: {

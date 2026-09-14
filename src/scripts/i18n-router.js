@@ -3,9 +3,9 @@
  * English, Arabic (RTL), Turkish
  */
 
-import { en } from './i18n/en.js?v=2.6';
-import { ar } from './i18n/ar.js?v=2.6';
-import { tr } from './i18n/tr.js?v=2.6';
+import { en } from './i18n/en.js?v=2.7';
+import { ar } from './i18n/ar.js?v=2.7';
+import { tr } from './i18n/tr.js?v=2.7';
 
 const DICTIONARIES = { en, ar, tr };
 const SUPPORTED_LANGUAGES = ['en', 'ar', 'tr'];
@@ -125,5 +125,9 @@ export class I18nRouter {
   resolveKey(path) {
     if (!path) return undefined;
     return path.split('.').reduce((obj, key) => (obj && obj[key] !== undefined) ? obj[key] : undefined, this.dict);
+  }
+
+  getCurrentDict() {
+    return this.dict;
   }
 }

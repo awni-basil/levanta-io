@@ -11,7 +11,7 @@
 const FORM_ENDPOINT  = null; // e.g. 'https://formspree.io/f/YOUR_FORM_ID'
 const CONTACT_EMAIL  = 'hello@levanta-io.com';
 
-import { I18nRouter }       from './i18n-router.js?v=2.6';
+import { I18nRouter }       from './i18n-router.js?v=2.7';
 import { SecurityManager }  from './security.js';
 import { TelemetryObserver } from './telemetry.js';
 import { PrivacyManager }   from './analytics.js';
@@ -73,12 +73,21 @@ if (!CSS.supports('(animation-timeline: view()) and (animation-range: entry)')) 
 document.addEventListener('DOMContentLoaded', () => {
 
   /* i18n — must always run, isolated from other module errors */
+  let currentI18nDict = null;
   try {
     const router = new I18nRouter();
     router.init();
+    currentI18nDict = router.getCurrentDict();
   } catch (e) {
     console.error('i18n init failed:', e);
   }
+
+  window.addEventListener('localechange', (e) => {
+    currentI18nDict = e.detail?.dict || null;
+    if (document.getElementById('estimator-features')) {
+      updateEstimatorUI();
+    }
+  });
 
   /* Core systems */
   try {
@@ -335,6 +344,11 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentDomain  = 'web';
   const activeFeatures = new Set(['nextjs', 'auth', 'db', 'cdn']);
 
+  const getDict = (path, fallback) => {
+    if (!currentI18nDict) return fallback;
+    return path.split('.').reduce((o, k) => (o && o[k] !== undefined ? o[k] : null), currentI18nDict) ?? fallback;
+  };
+
   const updateEstimatorUI = () => {
     if (!estimatorFeaturesContainer) return;
 
@@ -345,7 +359,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `feature-toggle ${activeFeatures.has(f.id) ? 'active' : ''}`;
-      btn.textContent = f.label;
+      btn.textContent = getDict(`estimator.features.${currentDomain}.${f.id}`, f.label);
       btn.addEventListener('click', () => {
         if (activeFeatures.has(f.id)) {
           activeFeatures.delete(f.id);
@@ -358,43 +372,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     const count = activeFeatures.size;
-    let tierName = 'Quick Launch';
-    let timeline = '2 – 3 Weeks';
-    let target   = 'Fully Set Up';
+    let tierKey = 'quick';
+    let timelineKey = 'quick';
 
     if (currentDomain === 'mobile') {
-      if (count > 4) {
-        tierName = 'Full-Featured App';
-        timeline = '4 – 6 Weeks';
-      } else {
-        tierName = 'App Launch Ready';
-        timeline = '3 – 4 Weeks';
-      }
+      if (count > 4) { tierKey = 'full'; timelineKey = 'full'; }
     } else if (currentDomain === 'automation') {
-      if (count > 4) {
-        tierName = 'Full Business Automation';
-        timeline = '2 – 3 Weeks';
-      } else {
-        tierName = 'Focused Automation';
-        timeline = '1 – 2 Weeks';
-      }
+      if (count > 4) { tierKey = 'full'; timelineKey = 'full'; }
     } else if (currentDomain === 'ai') {
-      if (count > 4) {
-        tierName = 'Full AI System';
-        timeline = '3 – 4 Weeks';
-      } else {
-        tierName = 'AI Assistant Launch';
-        timeline = '2 – 3 Weeks';
-      }
+      if (count > 4) { tierKey = 'full'; timelineKey = 'full'; }
     } else {
-      if (count > 5) {
-        tierName = 'Complete Web Platform';
-        timeline = '4 – 6 Weeks';
-      } else {
-        tierName = 'Custom Website';
-        timeline = '2 – 4 Weeks';
-      }
+      if (count > 5) { tierKey = 'full'; timelineKey = 'full'; }
     }
+
+    const tierName = getDict(`estimator.tiers.${currentDomain}.${tierKey}`,
+      tierKey === 'full' ? 'Full Package' : 'Quick Launch');
+    const timeline = getDict(`estimator.timelines.${currentDomain}.${timelineKey}`,
+      '2 – 4 Weeks');
+    const target   = getDict('estimator.summary.hosting_val', 'Fully Set Up');
 
     if (summaryTierName) summaryTierName.textContent = tierName;
     if (summaryTimeline) summaryTimeline.textContent = timeline;
