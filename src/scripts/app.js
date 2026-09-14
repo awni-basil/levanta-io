@@ -7,6 +7,7 @@ import { I18nRouter }       from './i18n-router.js';
 import { SecurityManager }  from './security.js';
 import { TelemetryObserver } from './telemetry.js';
 import { PrivacyManager }   from './analytics.js';
+import { initCustomCursor } from './cursor.js';
 
 /* ══════════════════════════════════════════════════════════════════
    PAGE INTRO LOADER
@@ -22,53 +23,9 @@ if (intro) {
 
 /* ══════════════════════════════════════════════════════════════════
    CUSTOM CURSOR (desktop / pointer devices only)
-   Dot: follows mouse exactly (no lag)
-   Ring: lerp-follows at ~15% per frame for silky lag effect
    ══════════════════════════════════════════════════════════════════ */
-if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-  const dot  = document.getElementById('cursor-dot');
-  const ring = document.getElementById('cursor-ring');
+initCustomCursor();
 
-  let mouseX = 0, mouseY = 0;
-  let ringX  = 0, ringY  = 0;
-  let rafId  = null;
-
-  document.addEventListener('mousemove', (e) => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-    if (dot) {
-      dot.style.left = mouseX + 'px';
-      dot.style.top  = mouseY + 'px';
-    }
-  });
-
-  // Ring lerp loop
-  function animateRing() {
-    ringX += (mouseX - ringX) * 0.13;
-    ringY += (mouseY - ringY) * 0.13;
-    if (ring) {
-      ring.style.left = ringX + 'px';
-      ring.style.top  = ringY + 'px';
-    }
-    rafId = requestAnimationFrame(animateRing);
-  }
-  animateRing();
-
-  // Hover state: expand ring when over interactive elements
-  const interactiveSelector = 'a, button, [role="button"], input, textarea, select, label, .service-row, .market-card, .marquee-item';
-  document.addEventListener('mouseover', (e) => {
-    if (e.target.closest(interactiveSelector)) {
-      document.body.classList.add('cursor-hover');
-    }
-  });
-  document.addEventListener('mouseout', (e) => {
-    if (!e.relatedTarget || !e.relatedTarget.closest(interactiveSelector)) {
-      document.body.classList.remove('cursor-hover');
-    }
-  });
-  document.addEventListener('mousedown', () => document.body.classList.add('cursor-press'));
-  document.addEventListener('mouseup',   () => document.body.classList.remove('cursor-press'));
-}
 
 /* ══════════════════════════════════════════════════════════════════
    SCROLL REVEAL FALLBACK
