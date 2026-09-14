@@ -97,6 +97,11 @@ export const tr = {
   testimonials: {
     eyebrow: "Müşteri Sonuçları"
   },
+  about: {
+    eyebrow: "Biz Kimiz",
+    title: "Bölge için inşa edildi.\nİşletmeler tarafından güvenildi.",
+    desc: "Levanta, İstanbul, Amman ve Körfez'de faaliyet gösteren bir dijital altyapı firmasıdır. Kalıcı sistemler tasarlar ve teslim ederiz — hazır şablon çözümler yok, kısa yollar yok."
+  },
   work: {
     eyebrow: "Seçili Projeler",
     title: "Neler İnşa Ettik"

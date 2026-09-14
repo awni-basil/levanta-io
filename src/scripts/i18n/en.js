@@ -97,6 +97,11 @@ export const en = {
   testimonials: {
     eyebrow: "Client Results"
   },
+  about: {
+    eyebrow: "Who We Are",
+    title: "Built for the region.\nTrusted by the enterprise.",
+    desc: "Levanta is a digital infrastructure firm operating across Istanbul, Amman, and the Gulf. We design and deliver systems that are built to last — no template solutions, no shortcuts."
+  },
   work: {
     eyebrow: "Selected Engagements",
     title: "What We've Built"
