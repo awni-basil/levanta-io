@@ -2,10 +2,37 @@
  * Levanta — Main Application
  */
 
-import { I18nRouter }     from './i18n-router.js';
+import { I18nRouter }      from './i18n-router.js';
 import { SecurityManager } from './security.js';
 import { TelemetryObserver } from './telemetry.js';
 import { PrivacyManager }  from './analytics.js';
+
+/* ── Scroll-reveal fallback (MWG: scroll-entry-exit-effects)
+   Native CSS scroll-driven animations handle Chrome/Edge 115+ and Safari 26+.
+   This IntersectionObserver fallback covers Firefox and older browsers.
+   We only run it when the native feature is unsupported. ── */
+if (!CSS.supports('(animation-timeline: view()) and (animation-range: entry)')) {
+  const REVEAL_THRESHOLD = Array.from({ length: 41 }, (_, i) => i / 40);
+
+  const io = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting && entry.intersectionRatio >= 0.08) {
+        const el = entry.target;
+        el.style.transition = 'opacity 0.65s ease-out, translate 0.65s ease-out';
+        el.style.opacity    = '1';
+        el.style.translate  = '0 0';
+        io.unobserve(el); // one-shot
+      }
+    }
+  }, { threshold: REVEAL_THRESHOLD });
+
+  // Initialise all reveal elements as hidden
+  document.querySelectorAll('.reveal, .reveal-fade').forEach((el) => {
+    el.style.opacity   = '0';
+    el.style.translate = el.classList.contains('reveal') ? '0 32px' : '0 0';
+    io.observe(el);
+  });
+}
 
 document.addEventListener('DOMContentLoaded', () => {
 
