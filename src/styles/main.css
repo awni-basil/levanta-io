@@ -1663,3 +1663,223 @@ body.intro-done .hero-actions {
   display: block;
 }
 
+
+/* ════════════════════════════════════════════════════════════════
+   27. TESTIMONIALS STRIP
+   ════════════════════════════════════════════════════════════════ */
+.testimonials-section {
+  padding-block: 80px 88px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.testimonials-section .eyebrow {
+  display: block;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 640px;
+    margin-inline: auto;
+  }
+}
+
+.testimonial-card {
+  position: relative;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 36px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transition: border-color var(--mid) var(--ease);
+}
+
+.testimonial-card::before {
+  content: '\201C';
+  font-family: var(--serif);
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--gold);
+  opacity: 0.18;
+  position: absolute;
+  top: 16px;
+  left: 24px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.testimonial-card:hover {
+  border-color: rgba(201, 169, 110, 0.3);
+}
+
+.testimonial-quote {
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--text-1);
+  padding-top: 24px;
+  flex-grow: 1;
+}
+
+.testimonial-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  flex-wrap: wrap;
+}
+
+.testimonial-role {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+}
+
+.testimonial-sep {
+  color: var(--text-3);
+  font-size: 0.75rem;
+}
+
+.testimonial-co {
+  font-size: 0.75rem;
+  color: var(--text-3);
+  letter-spacing: 0.04em;
+}
+
+/* ════════════════════════════════════════════════════════════════
+   28. SELECTED ENGAGEMENTS / CASE STUDIES
+   ════════════════════════════════════════════════════════════════ */
+.work-section {}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 56px;
+}
+
+@media (max-width: 960px) {
+  .work-grid {
+    grid-template-columns: 1fr;
+    max-width: 640px;
+  }
+}
+
+.work-card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: hidden;
+  transition: border-color var(--mid) var(--ease), transform var(--mid) var(--ease);
+}
+
+.work-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold-dk), var(--gold-lt));
+  transition: width var(--slow) var(--ease);
+}
+
+.work-card:hover {
+  border-color: rgba(201, 169, 110, 0.35);
+  transform: translateY(-3px);
+}
+
+.work-card:hover::after {
+  width: 100%;
+}
+
+.work-card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.work-market-tag {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--gold-lt);
+  background: rgba(201, 169, 110, 0.1);
+  border: 1px solid rgba(201, 169, 110, 0.22);
+  padding: 3px 9px;
+  border-radius: 9999px;
+}
+
+.work-service-tag {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-3);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line);
+  padding: 3px 9px;
+  border-radius: 9999px;
+}
+
+.work-card-title {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--text-1);
+  line-height: 1.2;
+}
+
+.work-card-desc {
+  font-size: 0.875rem;
+  color: var(--text-2);
+  line-height: 1.65;
+  flex-grow: 1;
+}
+
+.work-card-desc strong {
+  color: var(--text-1);
+  font-weight: 500;
+}
+
+.work-tech-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  margin-top: auto;
+}
+
+.work-tech-strip span {
+  font-size: 0.6875rem;
+  color: var(--text-3);
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line);
+  padding: 3px 9px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}

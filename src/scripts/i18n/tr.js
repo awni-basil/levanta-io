@@ -6,6 +6,7 @@ export const tr = {
   nav: {
     about: "Hakkımızda",
     services: "Hizmetler",
+    work: "Projeler",
     estimator: "Kapsam Hesaplayıcı",
     protocol: "Geliştirme Protokolü",
     faq: "SSS",
@@ -92,6 +93,13 @@ export const tr = {
       error: "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
       rateLimit: "Lütfen başka bir mesaj göndermeden önce bir süre bekleyin."
     }
+  },
+  testimonials: {
+    eyebrow: "Müşteri Sonuçları"
+  },
+  work: {
+    eyebrow: "Seçili Projeler",
+    title: "Neler İnşa Ettik"
   },
   footer: {
     tagline: "Yazılım ve Yapay Zeka Mimarisi.",
