@@ -6,6 +6,7 @@ export const en = {
   nav: {
     about: "About",
     services: "Services",
+    work: "Work",
     estimator: "Estimator",
     protocol: "Protocol",
     faq: "FAQ",
@@ -92,6 +93,13 @@ export const en = {
       error: "Something went wrong. Please try again or email us directly.",
       rateLimit: "Please wait a moment before sending another message."
     }
+  },
+  testimonials: {
+    eyebrow: "Client Results"
+  },
+  work: {
+    eyebrow: "Selected Engagements",
+    title: "What We've Built"
   },
   footer: {
     tagline: "The Architecture of Modern Software & AI.",
