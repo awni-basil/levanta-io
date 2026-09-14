@@ -3,6 +3,14 @@
  * Full premium interaction suite
  */
 
+/* ── CONFIG ─────────────────────────────────────────────────────────
+   Set FORM_ENDPOINT to your Formspree URL to enable live form delivery.
+   Get a free endpoint at https://formspree.io → Create Form → copy URL.
+   Leave null to use the mailto fallback below.
+   ───────────────────────────────────────────────────────────────── */
+const FORM_ENDPOINT  = null; // e.g. 'https://formspree.io/f/YOUR_FORM_ID'
+const CONTACT_EMAIL  = 'hello@levanta-io.com';
+
 import { I18nRouter }       from './i18n-router.js';
 import { SecurityManager }  from './security.js';
 import { TelemetryObserver } from './telemetry.js';
@@ -170,10 +178,35 @@ document.addEventListener('DOMContentLoaded', () => {
         contactSubmit.textContent = '—';
       }
 
-      await new Promise(r => setTimeout(r, 900));
-
-      showFeedback(contactFeedback, 'Message received. We\'ll be in touch within one business day.', 'success');
-      contactForm.reset();
+      try {
+        if (FORM_ENDPOINT) {
+          const payload = {
+            name:    document.getElementById('contact-name')?.value  || '',
+            email:   emailEl?.value                                  || '',
+            service: document.getElementById('selected-service-input')?.value || '',
+            message: document.getElementById('contact-message')?.value || ''
+          };
+          const res = await fetch(FORM_ENDPOINT, {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body:    JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error('send_failed');
+          showFeedback(contactFeedback, 'Message received. We\'ll be in touch within one business day.', 'success');
+          contactForm.reset();
+        } else {
+          // Fallback: open mail client with pre-filled message
+          const name    = document.getElementById('contact-name')?.value    || '';
+          const service = document.getElementById('selected-service-input')?.value || 'Project';
+          const message = document.getElementById('contact-message')?.value  || '';
+          const subject = encodeURIComponent(`${service} Inquiry — ${name}`);
+          const body    = encodeURIComponent(`Hi Levanta,\n\n${message}\n\nBest,\n${name}\n${emailEl?.value || ''}`);
+          window.open(`mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`, '_blank');
+          showFeedback(contactFeedback, 'Opening your mail client. We\'ll respond within one business day.', 'success');
+        }
+      } catch {
+        showFeedback(contactFeedback, `Something went wrong. Email us directly at ${CONTACT_EMAIL}`, 'error');
+      }
 
       if (contactSubmit) {
         contactSubmit.disabled = false;
@@ -240,6 +273,10 @@ document.addEventListener('DOMContentLoaded', () => {
         stickyBar.setAttribute('aria-hidden', 'true');
       }
     };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+  }
 
   /* ─── INTERACTIVE ESTIMATOR CONTROLLER ──────────────────────── */
   const estimatorFeaturesContainer = document.getElementById('estimator-features');
