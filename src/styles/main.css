@@ -513,8 +513,8 @@ body.cursor-press .cursor-ring { width: 28px; height: 28px; }
    ════════════════════════════════════════════════════════════════ */
 .hero-section {
   position: relative;
-  padding-top: clamp(100px, 16vw, 200px);
-  padding-bottom: clamp(80px, 10vw, 140px);
+  padding-top: clamp(56px, 7vw, 96px);
+  padding-bottom: clamp(56px, 7vw, 96px);
   overflow: hidden;
 }
 
@@ -656,8 +656,13 @@ body.cursor-press .cursor-ring { width: 28px; height: 28px; }
 
 @media (max-width: 900px) {
   .hero-layout { grid-template-columns: 1fr; gap: 0; }
-  .hero-visual { display: none; }
-  .hero-section { padding-top: 80px; padding-bottom: 80px; }
+  .hero-visual  { display: none; }
+  .hero-section { padding-top: 56px; padding-bottom: 56px; }
+  /* Disable expensive blur animations on mobile */
+  .blob-1, .blob-2, .blob-3 { display: none; }
+  .hero-grid-overlay { display: none; }
+  /* Headline slightly tighter on mobile */
+  .hero-headline { font-size: clamp(2.75rem, 11vw, 4.5rem); }
 }
 
 /* ════════════════════════════════════════════════════════════════
