@@ -9,7 +9,22 @@ import { TelemetryObserver } from './telemetry.js';
 import { PrivacyManager }   from './analytics.js';
 import { initCustomCursor } from './cursor.js';
 
-
+/* ══════════════════════════════════════════════════════════════════
+   PAGE INTRO LOADER (Safeguard Dismiss)
+   ══════════════════════════════════════════════════════════════════ */
+const intro = document.getElementById('page-intro');
+if (intro) {
+  const dismissIntro = () => {
+    document.body.classList.add('intro-done');
+    intro.classList.add('dismissed');
+    setTimeout(() => {
+      if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
+    }, 700);
+  };
+  setTimeout(dismissIntro, 1400);
+  intro.addEventListener('click', dismissIntro, { passive: true });
+  intro.addEventListener('touchstart', dismissIntro, { passive: true });
+}
 
 /* ══════════════════════════════════════════════════════════════════
    CUSTOM CURSOR (desktop / pointer devices only)
