@@ -140,6 +140,13 @@ export const tr = {
     title: "Teslim Ettiğimiz Projeler"
   },
   contact: {
+    chips: {
+      web: "Web Sitesi veya Uygulama",
+      mobile: "Mobil Uygulama",
+      automation: "İş Otomasyonu",
+      ai: "Akıllı Asistan",
+      full: "Tam Paket"
+    },
     eyebrow: "Proje Başlatın",
     title: "Ne inşa ettiğinizi anlatın.",
     desc: "Mesaj gönderin, bir mühendis bir iş günü içinde net bir plan ve gerçekçi bir teklifle size dönecektir.",

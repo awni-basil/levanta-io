@@ -4,7 +4,7 @@ export const en = {
     description: "We build custom web platforms, mobile apps, business automation, and AI agents for companies in Istanbul, Amman, and the Gulf."
   },
   nav: {
-    about: "About",
+    about: "About Us",
     services: "Services",
     work: "Work",
     faq: "FAQ",
@@ -140,6 +140,13 @@ export const en = {
     title: "Projects We've Delivered"
   },
   contact: {
+    chips: {
+      web: "Website or Web App",
+      mobile: "Mobile App",
+      automation: "Business Automation",
+      ai: "AI Assistant",
+      full: "Full Package"
+    },
     eyebrow: "Start a Project",
     title: "Tell us what you're building.",
     desc: "Send us a message and an engineer will reply within one business day with a clear plan and a realistic estimate.",
