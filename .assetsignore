@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Version control
+.git/
+.github/
+
+# Development and agent files
+.gemini/
+.agents/
+*.log
+
+# Project meta
+package.json
+package-lock.json
+README.md

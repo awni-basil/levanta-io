@@ -6,7 +6,8 @@
   "scripts": {
     "start": "live-server --port=3000",
     "dev": "live-server --port=3000",
-    "deploy": "wrangler pages deploy . --project-name=levanta-io"
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "keywords": [],
   "author": "",
