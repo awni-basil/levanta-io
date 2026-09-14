@@ -1,145 +1,135 @@
 /**
- * Main Application Orchestrator
- * Levanta Enterprise Architecture
+ * Levanta — Main Application
  */
 
-import { I18nRouter } from './i18n-router.js';
+import { I18nRouter }     from './i18n-router.js';
 import { SecurityManager } from './security.js';
 import { TelemetryObserver } from './telemetry.js';
-import { PrivacyManager } from './analytics.js';
+import { PrivacyManager }  from './analytics.js';
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Initialize Telemetry & Error Boundary
+
+  // Core systems
   const telemetry = new TelemetryObserver();
   telemetry.init();
 
-  // 2. Initialize Privacy & Consent
   const privacy = new PrivacyManager();
   privacy.init();
 
-  // 3. Initialize I18n Router & Locale Switching
   const router = new I18nRouter();
   router.init();
 
-  // 4. Initialize Security & Rate Limiting
   const security = new SecurityManager({ maxTokens: 3, refillRateSeconds: 60 });
 
-  // 5. Proposal Modal Controller
-  const modal = document.getElementById('proposal-modal');
-  const openModalBtns = document.querySelectorAll('[data-open-proposal]');
-  const closeModalBtns = document.querySelectorAll('[data-close-proposal]');
-  const proposalForm = document.getElementById('proposal-form');
-  const formFeedback = document.getElementById('proposal-form-feedback');
+  // ── MOBILE NAV ──────────────────────────────────────────────────────────
+  const mobileToggle = document.getElementById('mobile-nav-toggle');
+  const mobileDrawer = document.getElementById('mobile-drawer');
 
-  const openModal = () => {
-    if (!modal) return;
-    modal.classList.add('is-open');
-    modal.setAttribute('aria-hidden', 'false');
-    const firstInput = modal.querySelector('input:not([type="hidden"])');
-    if (firstInput) firstInput.focus();
-    privacy.logEvent('modal_opened', { target: 'proposal' });
-  };
+  if (mobileToggle && mobileDrawer) {
+    const openDrawer = () => {
+      mobileDrawer.classList.add('is-open');
+      mobileDrawer.removeAttribute('aria-hidden');
+      mobileToggle.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    };
+    const closeDrawer = () => {
+      mobileDrawer.classList.remove('is-open');
+      mobileDrawer.setAttribute('aria-hidden', 'true');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    };
 
-  const closeModal = () => {
-    if (!modal) return;
-    modal.classList.remove('is-open');
-    modal.setAttribute('aria-hidden', 'true');
-    if (formFeedback) {
-      formFeedback.innerHTML = '';
-    }
-  };
-
-  openModalBtns.forEach(btn => btn.addEventListener('click', (e) => {
-    e.preventDefault();
-    openModal();
-  }));
-
-  closeModalBtns.forEach(btn => btn.addEventListener('click', (e) => {
-    e.preventDefault();
-    closeModal();
-  }));
-
-  if (modal) {
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) closeModal();
+    mobileToggle.addEventListener('click', () => {
+      mobileDrawer.classList.contains('is-open') ? closeDrawer() : openDrawer();
     });
 
-    window.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal.classList.contains('is-open')) {
-        closeModal();
-      }
+    mobileDrawer.querySelectorAll('a').forEach(a => a.addEventListener('click', closeDrawer));
+
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeDrawer();
     });
   }
 
-  // 6. Proposal Form Submission Handler (Hygiene & Throttling)
-  if (proposalForm) {
-    proposalForm.addEventListener('submit', (e) => {
+  // ── ACTIVE NAV LINK ──────────────────────────────────────────────────────
+  const navLinks = document.querySelectorAll('.nav-link');
+  const sections = document.querySelectorAll('section[id]');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const activeLink = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+        if (activeLink) activeLink.classList.add('active');
+      }
+    });
+  }, { threshold: 0.4 });
+
+  sections.forEach(s => observer.observe(s));
+
+  // ── CONTACT FORM ─────────────────────────────────────────────────────────
+  const contactForm = document.getElementById('contact-form');
+  const contactFeedback = document.getElementById('contact-form-feedback');
+  const contactSubmit = document.getElementById('contact-submit');
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
-      // Check Bot Honeypot
-      if (security.isHoneypotTriggered(proposalForm)) {
-        console.warn('[Security Guard]: Automated submission intercepted by honeypot.');
-        // Fake success to keep bot trapped without taking real action
-        closeModal();
+      // Honeypot check
+      const hp = contactForm.querySelector('[name="website_url_hp"]');
+      if (hp && hp.value.trim()) return; // silent reject
+
+      // Rate limit check
+      const rl = security.tryConsume();
+      if (!rl.allowed) {
+        const msg = router.dict?.contact?.form?.rateLimit || 'Please wait before sending another message.';
+        showFeedback(contactFeedback, msg, 'error');
         return;
       }
 
-      // Check Token-Bucket Rate Limiter
-      const rateLimitCheck = security.tryConsume();
-      if (!rateLimitCheck.allowed) {
-        const dict = router.dict;
-        const msg = dict.proposalModal?.rateLimitMsg || 'Rate limit reached. Please wait before retrying.';
-        formFeedback.innerHTML = `
-          <div class="state-banner state-banner-attention" role="status" aria-live="assertive">
-            <span>■</span>
-            <span>${msg} (${rateLimitCheck.retryAfterSeconds}s)</span>
-          </div>
-        `;
+      // Validate
+      const emailEl = contactForm.querySelector('#contact-email');
+      if (emailEl && !security.validateEmail(emailEl.value)) {
+        showFeedback(contactFeedback, 'Please enter a valid email address.', 'error');
         return;
       }
 
-      // Validate & Sanitize Inputs
-      const companyInput = proposalForm.querySelector('#field-company');
-      const emailInput = proposalForm.querySelector('#field-email');
-      const scopeInput = proposalForm.querySelector('#field-scope');
-      const notesInput = proposalForm.querySelector('#field-notes');
+      // Loading state
+      contactSubmit.disabled = true;
+      const originalText = contactSubmit.textContent;
+      contactSubmit.textContent = '—';
 
-      const company = security.sanitizeString(companyInput ? companyInput.value : '');
-      const email = security.sanitizeString(emailInput ? emailInput.value : '');
-      const scope = security.sanitizeString(scopeInput ? scopeInput.value : '');
-      const notes = security.sanitizeString(notesInput ? notesInput.value : '');
+      // Simulate send (replace with real endpoint later)
+      await new Promise(r => setTimeout(r, 800));
 
-      if (!security.validateEmail(email)) {
-        formFeedback.innerHTML = `
-          <div class="state-banner state-banner-critical" role="status" aria-live="assertive">
-            <span>✕</span>
-            <span>Please provide a valid corporate email address.</span>
-          </div>
-        `;
-        return;
-      }
+      const successMsg = router.dict?.contact?.form?.success || 'Message received.';
+      showFeedback(contactFeedback, successMsg, 'success');
+      contactForm.reset();
+      privacy.logEvent('contact_submitted');
 
-      // Successful client-side processing
-      const dict = router.dict;
-      const successMsg = dict.proposalModal?.successMsg || 'Specification received.';
-      formFeedback.innerHTML = `
-        <div class="state-banner state-banner-verified" role="status" aria-live="polite">
-          <span>✓</span>
-          <span>${successMsg}</span>
-        </div>
-      `;
-
-      privacy.logEvent('proposal_submitted', { company, scope });
-      proposalForm.reset();
-
-      setTimeout(() => {
-        closeModal();
-      }, 2500);
+      contactSubmit.disabled = false;
+      contactSubmit.textContent = originalText;
     });
   }
 
-  // 7. Listen for Core Web Vitals telemetry events
-  window.addEventListener('cwv-metric', (e) => {
-    console.info(`[Core Web Vitals]: ${e.detail.metric} = ${e.detail.value} (Target: ${e.detail.target})`);
+  // Scroll any [data-open-contact] to #contact
+  document.querySelectorAll('[data-open-contact]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // ── CWV LOGGING ──────────────────────────────────────────────────────────
+  window.addEventListener('cwv-metric', e => {
+    console.info(`[CWV] ${e.detail.metric}: ${e.detail.value}`);
   });
 });
+
+function showFeedback(el, msg, type) {
+  if (!el) return;
+  el.innerHTML = `
+    <div class="notification notification--${type}" role="alert">
+      <span>${msg}</span>
+    </div>
+  `;
+}
