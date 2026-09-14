@@ -7,10 +7,10 @@
    ════════════════════════════════════════════════════════════════ */
 :root {
   --bg:      #0A0806;
-  --surface: #121009;
-  --raised:  #1C1A14;
-  --line:    #26231C;
-  --line-lt: #302D25;
+  --surface: #0F0D0A;
+  --raised:  #161410;
+  --line:    #201E18;
+  --line-lt: #2A2822;
 
   --text-1: #EAE6DF;
   --text-2: #8E95A0;
@@ -906,7 +906,7 @@ body.intro-done .hero-actions {
 }
 .service-card:hover {
   border-color: rgba(201, 169, 110, 0.4);
-  background: #101214;
+  background: var(--raised);
   transform: translateY(-2px);
 }
 

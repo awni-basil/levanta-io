@@ -178,5 +178,55 @@ export const en = {
     notice: "We use essential cookies to keep this website running. By continuing, you agree.",
     accept: "Accept",
     decline: "Decline"
+  },
+  about_page: {
+    hero: {
+      eyebrow: "About Levanta",
+      title: "We build software\nthat belongs to you.",
+      body: "Levanta is a software and AI development agency operating across Istanbul, Amman, and the Gulf. We build everything from scratch for businesses that want to own what they pay for — no templates, no shortcuts, no lock-in."
+    },
+    values: {
+      eyebrow: "Our Principles",
+      title: "Three things we\nnever compromise on.",
+      v1t: "You own it completely.",
+      v1b: "Everything we build belongs to you from day one. Every line of code, every design file, every automation workflow. When the project is done, we hand it all over to your accounts. No monthly fees, no dependency on us to keep things running.",
+      v2t: "Build it right the first time.",
+      v2b: "We don't cut corners to ship faster. Every project starts with proper planning, goes through clean development, and is tested before it goes live. A system built right lasts years. A system built fast breaks at the worst possible moment.",
+      v3t: "Plain language, always.",
+      v3b: "We explain what we're building in plain language. No jargon, no confusion. You should understand exactly what you're getting, why we made each decision, and what it means for your business — at every step."
+    },
+    blog: {
+      eyebrow: "Insights",
+      title: "From our team.",
+      subtitle: "What we've learned building software for growing businesses across the Middle East.",
+      a1tag: "Custom Software",
+      a1date: "September 2026",
+      a1title: "Why Your Website Is Working Against You",
+      a1intro: "Most businesses start with Shopify, WordPress, or Wix because it seems fast and affordable. For a while, it works. Then you grow, and the walls appear.",
+      a1p1: "You need a feature the platform doesn't support. You want to speed things up, but the theme is slowing you down. You're paying €200–400 a month in platform fees that keep climbing. You're locked in.",
+      a1p2: "Custom software is built exactly for your business — nothing more, nothing less. It loads faster because there's no bloated theme code. It does exactly what you need because we designed it that way. And it belongs to you completely — no monthly rent, no surprise price increases, no lock-in.",
+      a1p3: "The upfront cost is higher. But businesses that make the switch consistently find they save money within 18 months, and have a platform that can genuinely grow with them. For a Turkish retail group we work with, switching from a legacy platform to a custom-built store cut their monthly running costs by 60% and tripled their peak capacity — on the same team and budget.",
+      a1p4: "The right question isn't \"how much does custom software cost?\" It's \"how much is the current platform costing you every month, and what is it stopping you from doing?\"",
+      a2tag: "Automation",
+      a2date: "August 2026",
+      a2title: "How Businesses Get Back 20+ Hours Every Week",
+      a2intro: "Think about the tasks your team repeats every single day. Copying data from one system to another. Sending the same follow-up messages. Updating the same spreadsheets. These feel small. Together, they eat 20–40 hours a week.",
+      a2p1: "Business automation solves this by connecting your tools so they work together automatically. Your customer database, WhatsApp, email, invoicing, and inventory can all be linked so that an action in one system triggers the right action in the others — without anyone having to touch a button.",
+      a2p2: "For a Saudi property company we work with, connecting their customer tracking and billing tools eliminated over 30 hours of manual work per week. Their sales team stopped doing admin and started selling. Within six months, they were handling 40% more clients with the same headcount.",
+      a2p3: "The logic is simple: \"When a new enquiry comes in on WhatsApp, save the contact details, send a welcome message, and alert the sales team.\" We set up that logic, connect your specific apps, test everything until it runs perfectly, and then it keeps running — day and night, without anyone managing it.",
+      a2p4b: "The result isn't just saved time.",
+      a2p4r: "It's fewer mistakes, faster follow-ups, and a team that's focused on work that actually moves the business forward.",
+      a3tag: "AI",
+      a3date: "July 2026",
+      a3title: "What an AI Assistant Can Actually Do for Your Business",
+      a3intro: "You've probably seen a generic chatbot on a website — the kind that can only answer five questions before telling you to call customer service. What we build is completely different.",
+      a3p1: "A generic chatbot follows a script. It matches keywords to pre-written answers, and the moment someone asks something outside that script, it breaks down. An AI assistant, by contrast, understands language the way a person does. You can ask the same question ten different ways and it handles all of them.",
+      a3p2: "What makes our AI assistants especially effective is that they're trained on your business specifically. We feed in your product catalog, your pricing, your policies, your most common customer questions. The result is an assistant that answers as if it knows your business inside out — because it does.",
+      a3p3: "For a logistics company in Amman, we built an assistant that handles 92% of customer questions in Arabic and English, around the clock. Their support team now focuses only on the complex cases that genuinely need a human — roughly 8% of incoming messages. Everyone else gets an accurate, helpful answer in seconds, at 3 a.m. on a Friday if needed.",
+      a3p4: "These assistants work on WhatsApp, on your website, or both. They can answer questions, take enquiries, book appointments, and pass conversations to a human when the situation calls for it. For any business that deals with customers regularly, it's one of the highest-return investments you can make."
+    },
+    cta: {
+      eyebrow: "Work With Us"
+    }
   }
 };

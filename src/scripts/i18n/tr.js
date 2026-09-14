@@ -178,5 +178,55 @@ export const tr = {
     notice: "Web sitemizin doğru çalışması için temel çerezler kullanıyoruz. Gezintiye devam ederek kabul etmiş olursunuz.",
     accept: "Kabul Et",
     decline: "Reddet"
+  },
+  about_page: {
+    hero: {
+      eyebrow: "Levanta Hakkında",
+      title: "Size ait olan\nyazılımı inşa ediyoruz.",
+      body: "Levanta, İstanbul, Amman ve Körfez'de faaliyet gösteren bir yazılım ve yapay zeka geliştirme ajansıdır. Her şeyi sıfırdan inşa ediyoruz — şablonsuz, kısayolsuz, platform bağımlılığı olmadan."
+    },
+    values: {
+      eyebrow: "İlkelerimiz",
+      title: "Hiçbir zaman taviz\nvermediğimiz üç şey.",
+      v1t: "Tamamen size ait.",
+      v1b: "İnşa ettiğimiz her şey birinci günden itibaren size aittir. Her satır kod, her tasarım dosyası, her otomasyon akışı. Proje tamamlandığında her şeyi hesaplarınıza devrediyoruz. Aylık ücret yok, sistemlerin çalışması için bize bağımlılık yok.",
+      v2t: "İlk seferinde doğru yapın.",
+      v2b: "Daha hızlı göndermek için köşeleri kesmiyoruz. Her proje uygun planlamayla başlar, temiz geliştirmeden geçer ve yayına girmeden önce test edilir. Doğru yapılmış bir sistem yıllarca sürer. Hızlı yapılmış bir sistem en kötü anda bozulur.",
+      v3t: "Her zaman sade bir dil.",
+      v3b: "İnşa ettiğimiz şeyi sade bir dille açıklıyoruz. Teknik jargon yok, kafa karışıklığı yok. Ne alacağınızı, her kararı neden verdiğimizi ve bunun işiniz için ne anlama geldiğini — her adımda tam olarak anlamanız gerekir."
+    },
+    blog: {
+      eyebrow: "İçgörüler",
+      title: "Ekibimizden.",
+      subtitle: "Orta Doğu'da büyüyen işletmeler için yazılım geliştirirken öğrendiklerimiz.",
+      a1tag: "Özel Yazılım",
+      a1date: "Eylül 2026",
+      a1title: "Web Siteniz Neden Size Karşı Çalışıyor",
+      a1intro: "Çoğu işletme Shopify, WordPress veya Wix ile başlar çünkü hızlı ve uygun fiyatlı görünür. Bir süre çalışır. Sonra büyürsünüz ve duvarlar belirir.",
+      a1p1: "Platformun desteklemediği bir özelliğe ihtiyacınız var. İşleri hızlandırmak istiyorsunuz ama tema sizi yavaşlatıyor. Platform ücretlerinde sürekli artan aylık 200–400 Euro ödüyorsunuz. Kilitlendiniz.",
+      a1p2: "Özel yazılım tam olarak işiniz için yapılır — ne fazla ne az. Şişirilmiş tema kodu olmadığı için daha hızlı yüklenir. Tam olarak ihtiyacınız olanı yapar çünkü biz onu öyle tasarladık. Ve tamamen size aittir — aylık kira yok, sürpriz fiyat artışları yok, kilit yok.",
+      a1p3: "Ön maliyet daha yüksek. Ancak geçiş yapan işletmeler tutarlı olarak 18 ay içinde para tasarrufu sağladıklarını ve gerçekten onlarla büyüyebilen bir platforma sahip olduklarını görüyor. Birlikte çalıştığımız bir Türk perakende grubu için eski bir platformdan özel yapım bir mağazaya geçiş, aylık işletme maliyetlerini %60 düşürdü ve zirve kapasitelerini — aynı ekip ve bütçeyle — üç katına çıkardı.",
+      a1p4: "Doğru soru \"özel yazılım ne kadar tutar?\" değil, \"mevcut platform size her ay ne kadara mal oluyor ve sizi ne yapmaktan alıkoyuyor?\"",
+      a2tag: "Otomasyon",
+      a2date: "Ağustos 2026",
+      a2title: "İşletmeler Haftada 20 Saati Nasıl Geri Kazanıyor",
+      a2intro: "Ekibinizin her gün tekrarladığı görevleri düşünün. Bir sistemden diğerine veri kopyalamak. Aynı takip mesajlarını göndermek. Aynı elektronik tabloları güncellemek. Bunlar küçük görünür. Birlikte, haftada 20–40 saat yerler.",
+      a2p1: "İş otomasyonu, araçlarınızı birbirine bağlayarak otomatik olarak birlikte çalışmalarını sağlayarak bunu çözer. Müşteri veritabanınız, WhatsApp, e-posta, faturalandırma ve envanter, bir sistemdeki bir eylemin diğerlerinde doğru eylemi tetikleyeceği şekilde bağlanabilir — kimsenin bir düğmeye basması gerekmeden.",
+      a2p2: "Birlikte çalıştığımız bir Suudi gayrimenkul şirketi için müşteri takibi ve faturalandırma araçlarını bağlamak, haftada 30 saatin üzerinde manuel çalışmayı ortadan kaldırdı. Satış ekibi idari işleri bırakıp satış yapmaya başladı. Altı ay içinde aynı kadroya sahip olmalarına rağmen %40 daha fazla müşteriyle ilgileniyorlardı.",
+      a2p3: "Mantık basit: \"WhatsApp'ta yeni bir talep geldiğinde, iletişim bilgilerini kaydedin, hoş geldiniz mesajı gönderin ve satış ekibini uyarın.\" Biz bu mantığı kurar, özel uygulamalarınızı bağlar, her şey mükemmel çalışana kadar test ederiz ve sonra gece gündüz, kimse yönetmeden çalışmaya devam eder.",
+      a2p4b: "Sonuç sadece kazanılan zaman değil.",
+      a2p4r: "Daha az hata, daha hızlı takip ve gerçekten işi ileriye taşıyan işe odaklanan bir ekip.",
+      a3tag: "Yapay Zeka",
+      a3date: "Temmuz 2026",
+      a3title: "Bir Yapay Zeka Asistanı İşiniz İçin Gerçekte Ne Yapabilir",
+      a3intro: "Muhtemelen bir web sitesinde genel bir sohbet botunu gördünüz — müşteri hizmetlerini aramadan önce yalnızca beş soruya cevap verebilen türden. Bizim inşa ettiğimiz tamamen farklı.",
+      a3p1: "Genel bir sohbet botu bir senaryoyu takip eder. Anahtar kelimeleri önceden yazılmış cevaplarla eşleştirir ve biri senaryo dışı bir şey sorduğu anda çöker. Bir yapay zeka asistanı ise dili bir insanın anladığı şekilde anlar. Aynı soruyu on farklı şekilde sorabilirsiniz ve hepsini ele alır.",
+      a3p2: "Yapay zeka asistanlarımızı özellikle etkili kılan şey, özellikle işiniz üzerinde eğitilmiş olmalarıdır. Ürün kataloğunuzu, fiyatlandırmanızı, politikalarınızı, en yaygın müşteri sorularınızı besliyoruz. Sonuç, işinizi içten dışa bilerek cevap veren bir asistan — çünkü biliyor.",
+      a3p3: "Amman'daki bir lojistik şirketi için, 7/24 Arapça ve İngilizce olarak müşteri sorularının %92'sini ele alan bir asistan inşa ettik. Destek ekipleri artık yalnızca gerçekten insan gerektiren karmaşık vakalara — gelen mesajların yaklaşık %8'ine — odaklanıyor. Diğerleri saniyeler içinde doğru ve yardımcı bir cevap alıyor, Cuma sabahı saat 3'te bile.",
+      a3p4: "Bu asistanlar WhatsApp'ta, web sitenizde veya her ikisinde çalışır. Soru yanıtlayabilir, talep alabilir, randevu ayarlayabilir ve durum gerektirdiğinde konuşmaları bir insana devredebilir. Düzenli olarak müşterilerle ilgilenen herhangi bir işletme için yapabileceğiniz en yüksek getirili yatırımlardan biridir."
+    },
+    cta: {
+      eyebrow: "Bizimle Çalışın"
+    }
   }
 };
