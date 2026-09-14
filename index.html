@@ -211,53 +211,100 @@
     <section id="services" class="content-section services-section" aria-labelledby="services-title">
       <div class="container">
         <div class="services-header reveal">
-          <span class="eyebrow" data-i18n="services.eyebrow">What We Do</span>
-          <h2 id="services-title" class="display-m" data-i18n="services.title">Services</h2>
+          <span class="eyebrow" data-i18n="services.eyebrow">Core Capabilities</span>
+          <h2 id="services-title" class="display-m" data-i18n="services.title">Services &amp; Architecture</h2>
         </div>
 
-        <div class="services-list">
+        <div class="services-grid">
 
-          <div class="service-row reveal" id="service-web">
-            <div class="service-row-num">01</div>
-            <div class="service-row-content">
-              <h3 class="service-row-title" data-i18n="services.web.title">Web &amp; Platform Development</h3>
-              <p class="service-row-desc" data-i18n="services.web.desc">
-                Custom-built web platforms and digital experiences engineered from foundation to interface. Every codebase is client-owned with full architectural sovereignty.
-              </p>
+          <!-- 01: Full-Stack Web -->
+          <div class="service-card reveal" id="service-web">
+            <div class="service-card-top">
+              <span class="service-card-num">01</span>
+              <span class="service-card-badge" data-i18n="services.web.badge">Platforms &amp; SaaS</span>
             </div>
-            <div class="service-row-cta">
-              <button type="button" class="btn-arrow" data-open-contact>
-                Enquire <i class="arr">→</i>
+            <h3 class="service-card-title" data-i18n="services.web.title">Full-Stack Web Development</h3>
+            <p class="service-card-desc" data-i18n="services.web.desc">
+              Custom high-performance web applications, bespoke client portals, and scalable cloud backends. Engineered for speed, conversion, and zero ongoing platform lock-in.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Next.js &amp; React</span>
+              <span class="service-tag">Node / APIs</span>
+              <span class="service-tag">Cloud Infrastructure</span>
+              <span class="service-tag">Sub-Second Load</span>
+            </div>
+            <div class="service-card-action">
+              <button type="button" class="btn-service-inquire" data-select-service="web">
+                <span data-i18n="services.web.cta">Inquire About Web</span> <i class="arr">→</i>
               </button>
             </div>
           </div>
 
-          <div class="service-row reveal" id="service-crm">
-            <div class="service-row-num">02</div>
-            <div class="service-row-content">
-              <h3 class="service-row-title" data-i18n="services.crm.title">CRM &amp; Automation</h3>
-              <p class="service-row-desc" data-i18n="services.crm.desc">
-                Sales pipelines, lead management, and automated workflows tailored to your operations. Built to convert — not just to collect.
-              </p>
+          <!-- 02: Mobile Apps -->
+          <div class="service-card reveal" id="service-mobile">
+            <div class="service-card-top">
+              <span class="service-card-num">02</span>
+              <span class="service-card-badge" data-i18n="services.mobile.badge">iOS &amp; Android</span>
             </div>
-            <div class="service-row-cta">
-              <button type="button" class="btn-arrow" data-open-contact>
-                Enquire <i class="arr">→</i>
+            <h3 class="service-card-title" data-i18n="services.mobile.title">Mobile Applications</h3>
+            <p class="service-card-desc" data-i18n="services.mobile.desc">
+              Native-speed cross-platform mobile apps engineered for high user retention, fluid UX, offline synchronization, and frictionless in-app checkout workflows.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">iOS &amp; Android</span>
+              <span class="service-tag">React Native / Flutter</span>
+              <span class="service-tag">Push &amp; Biometrics</span>
+              <span class="service-tag">Store Deployment</span>
+            </div>
+            <div class="service-card-action">
+              <button type="button" class="btn-service-inquire" data-select-service="mobile">
+                <span data-i18n="services.mobile.cta">Inquire About Mobile</span> <i class="arr">→</i>
               </button>
             </div>
           </div>
 
-          <div class="service-row reveal" id="service-regional">
-            <div class="service-row-num">03</div>
-            <div class="service-row-content">
-              <h3 class="service-row-title" data-i18n="services.regional.title">Regional Execution</h3>
-              <p class="service-row-desc" data-i18n="services.regional.desc">
-                Native English, Arabic, and Turkish delivery — right-to-left, culturally fluent, and locally grounded across Istanbul, Amman, and the Gulf.
-              </p>
+          <!-- 03: n8n Automation -->
+          <div class="service-card reveal" id="service-automation">
+            <div class="service-card-top">
+              <span class="service-card-num">03</span>
+              <span class="service-card-badge" data-i18n="services.automation.badge">Autonomous Ops</span>
             </div>
-            <div class="service-row-cta">
-              <button type="button" class="btn-arrow" data-open-contact>
-                Enquire <i class="arr">→</i>
+            <h3 class="service-card-title" data-i18n="services.automation.title">n8n Workflow &amp; Systems Automation</h3>
+            <p class="service-card-desc" data-i18n="services.automation.desc">
+              Autonomous business orchestration. Eliminate 20+ hours of repetitive manual drudgery weekly by interconnecting your CRM, ERP, billing, and fulfillment pipelines.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">n8n Orchestration</span>
+              <span class="service-tag">CRM &amp; ERP Sync</span>
+              <span class="service-tag">Custom Webhooks</span>
+              <span class="service-tag">Zero Task Tax</span>
+            </div>
+            <div class="service-card-action">
+              <button type="button" class="btn-service-inquire" data-select-service="automation">
+                <span data-i18n="services.automation.cta">Inquire About Automation</span> <i class="arr">→</i>
+              </button>
+            </div>
+          </div>
+
+          <!-- 04: AI Chatbots & Agents -->
+          <div class="service-card reveal" id="service-ai">
+            <div class="service-card-top">
+              <span class="service-card-num">04</span>
+              <span class="service-card-badge" data-i18n="services.ai.badge">24/7 AI Pipeline</span>
+            </div>
+            <h3 class="service-card-title" data-i18n="services.ai.title">AI Chatbots &amp; Autonomous Agents</h3>
+            <p class="service-card-desc" data-i18n="services.ai.desc">
+              Autonomous conversational agents that capture and qualify leads 24/7, triage customer support, and query company knowledge bases with private custom RAG.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Custom LLMs &amp; RAG</span>
+              <span class="service-tag">WhatsApp &amp; Web</span>
+              <span class="service-tag">24/7 Lead Triage</span>
+              <span class="service-tag">Auto CRM Logging</span>
+            </div>
+            <div class="service-card-action">
+              <button type="button" class="btn-service-inquire" data-select-service="ai">
+                <span data-i18n="services.ai.cta">Inquire About AI Agents</span> <i class="arr">→</i>
               </button>
             </div>
           </div>
@@ -307,7 +354,7 @@
             Let's talk about<br>your project.
           </h2>
           <p class="body-m" data-i18n="contact.desc" style="color:var(--text-2);margin-top:16px;">
-            Reach out and an engineer will respond within one business day.
+            Reach out and an engineer will respond within one business day with a clear technical roadmap and estimate.
           </p>
         </div>
 
@@ -315,6 +362,20 @@
           <div aria-hidden="true" style="position:absolute;left:-9999px;visibility:hidden;">
             <input type="text" name="website_url_hp" tabindex="-1" autocomplete="off" />
           </div>
+
+          <!-- Service Selection Chips (Low-friction 1-tap choice) -->
+          <div class="service-selector-wrap">
+            <span class="service-selector-label" data-i18n="contact.form.serviceLabel">Select Project Focus</span>
+            <div class="service-chips" role="group" aria-label="Select Project Focus">
+              <button type="button" class="service-chip active" data-service-chip="web">Full-Stack Web</button>
+              <button type="button" class="service-chip" data-service-chip="mobile">Mobile App</button>
+              <button type="button" class="service-chip" data-service-chip="automation">n8n Automation</button>
+              <button type="button" class="service-chip" data-service-chip="ai">AI Chatbots</button>
+              <button type="button" class="service-chip" data-service-chip="full">Ecosystem</button>
+            </div>
+            <input type="hidden" id="selected-service-input" name="selected_service" value="Full-Stack Web" />
+          </div>
+
           <div class="form-row">
             <div class="form-group">
               <label for="contact-name"  class="form-label" data-i18n="contact.form.name">Full Name</label>
@@ -326,8 +387,8 @@
             </div>
           </div>
           <div class="form-group">
-            <label for="contact-message" class="form-label" data-i18n="contact.form.message">Message</label>
-            <textarea id="contact-message" name="message" class="form-textarea" required placeholder="Tell us about your project..."></textarea>
+            <label for="contact-message" class="form-label" data-i18n="contact.form.message">Project Details</label>
+            <textarea id="contact-message" name="message" class="form-textarea" required placeholder="Tell us about your project, timeline, and goals..."></textarea>
           </div>
           <div id="contact-form-feedback" role="status" aria-live="polite"></div>
           <div>
@@ -341,6 +402,17 @@
     </section>
 
   </main>
+
+  <!-- ══ MOBILE STICKY CONVERSION BAR ═════════════════════════════ -->
+  <div class="mobile-sticky-bar" id="mobile-sticky-bar" aria-hidden="true">
+    <div class="mobile-sticky-info">
+      <span class="mobile-sticky-dot" aria-hidden="true"></span>
+      <span class="mobile-sticky-text">Available for Projects</span>
+    </div>
+    <button type="button" class="mobile-sticky-btn" data-open-contact>
+      Start Project
+    </button>
+  </div>
 
   <!-- ══ FOOTER ════════════════════════════════════════════════════ -->
   <footer class="site-footer" role="contentinfo">

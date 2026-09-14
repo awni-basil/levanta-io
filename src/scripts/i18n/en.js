@@ -1,7 +1,7 @@
 export const en = {
   meta: {
     title: "Levanta — The Architecture of Modern Commerce",
-    description: "We build the digital foundation your business runs on — custom platforms, automation systems, and regional expertise across Istanbul, Amman, and the Gulf."
+    description: "We build the digital foundation your business runs on — full-stack web platforms, mobile apps, n8n workflow automation, and custom AI agents."
   },
   nav: {
     about: "About",
@@ -12,7 +12,7 @@ export const en = {
   hero: {
     eyebrow: "Istanbul · Amman · The Gulf",
     title: "The Architecture of Modern Commerce.",
-    subtitle: "We build the digital foundation your business runs on — custom platforms, automation systems, and regional expertise across three markets.",
+    subtitle: "We engineer full-stack web platforms, mobile applications, autonomous n8n workflows, and custom AI agents that drive measurable revenue.",
     cta: "Start a Conversation",
     secondary: "Our Services"
   },
@@ -22,29 +22,42 @@ export const en = {
     desc: "Levanta is a digital infrastructure firm operating across Istanbul, Amman, and the Gulf. We design and deliver systems that are built to last — no template solutions, no shortcuts."
   },
   services: {
-    eyebrow: "What We Do",
-    title: "Services",
+    eyebrow: "Core Capabilities",
+    title: "Services & Architecture",
     web: {
-      title: "Web & Platform Development",
-      desc: "Custom-built web platforms and digital experiences. You own every line of code."
+      badge: "Platforms & SaaS",
+      title: "Full-Stack Web Development",
+      desc: "Custom high-performance web applications, bespoke client portals, and scalable cloud backends. Engineered for speed, conversion, and zero ongoing platform lock-in.",
+      cta: "Inquire About Web"
     },
-    crm: {
-      title: "CRM & Automation",
-      desc: "Sales pipelines, lead management, and automated workflows tailored to your operations."
+    mobile: {
+      badge: "iOS & Android",
+      title: "Mobile Applications",
+      desc: "Native-speed cross-platform mobile apps engineered for high user retention, fluid UX, offline synchronization, and frictionless in-app checkout workflows.",
+      cta: "Inquire About Mobile"
     },
-    regional: {
-      title: "Regional Execution",
-      desc: "Native English, Arabic, and Turkish delivery — right-to-left, culturally fluent, and locally grounded."
+    automation: {
+      badge: "Autonomous Ops",
+      title: "n8n Workflow & Systems Automation",
+      desc: "Autonomous business orchestration. Eliminate 20+ hours of repetitive manual drudgery weekly by interconnecting your CRM, ERP, billing, and fulfillment pipelines.",
+      cta: "Inquire About Automation"
+    },
+    ai: {
+      badge: "24/7 AI Pipeline",
+      title: "AI Chatbots & Autonomous Agents",
+      desc: "Autonomous conversational agents that capture and qualify leads 24/7, triage customer support, and query company knowledge bases with private custom RAG.",
+      cta: "Inquire About AI Agents"
     }
   },
   contact: {
     eyebrow: "Get in Touch",
     title: "Let's talk about your project.",
-    desc: "Reach out and an engineer will respond within one business day.",
+    desc: "Reach out and an engineer will respond within one business day with a clear technical roadmap and estimate.",
     form: {
+      serviceLabel: "Select Project Focus",
       name: "Full Name",
       email: "Email",
-      message: "Message",
+      message: "Project Details",
       submit: "Send Message",
       success: "Message received. We'll be in touch within one business day.",
       error: "Something went wrong. Please try again or email us directly.",

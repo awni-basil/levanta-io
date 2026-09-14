@@ -177,6 +177,68 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ─── SERVICE SELECTOR & 1-TAP INQUIRE ─────────────────────── */
+  const serviceChips       = document.querySelectorAll('[data-service-chip]');
+  const serviceInput       = document.getElementById('selected-service-input');
+  const serviceInquireBtns = document.querySelectorAll('[data-select-service]');
+  const messageInput       = document.getElementById('contact-message');
+
+  const selectService = (key, autoFocus = false) => {
+    serviceChips.forEach(chip => {
+      const isMatch = chip.getAttribute('data-service-chip') === key;
+      chip.classList.toggle('active', isMatch);
+      if (isMatch && serviceInput) {
+        serviceInput.value = chip.textContent.trim();
+      }
+    });
+
+    if (autoFocus) {
+      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        if (messageInput) {
+          messageInput.focus();
+        }
+      }, 400);
+    }
+  };
+
+  serviceChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      selectService(chip.getAttribute('data-service-chip'));
+    });
+  });
+
+  serviceInquireBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const sKey = btn.getAttribute('data-select-service');
+      selectService(sKey, true);
+    });
+  });
+
+  /* ─── MOBILE STICKY CONVERSION BAR ─────────────────────────── */
+  const stickyBar      = document.getElementById('mobile-sticky-bar');
+  const heroSection    = document.querySelector('.hero-section');
+  const contactSection = document.getElementById('contact');
+
+  if (stickyBar && heroSection) {
+    const handleScroll = () => {
+      const heroBottom   = heroSection.getBoundingClientRect().bottom;
+      const contactTop   = contactSection ? contactSection.getBoundingClientRect().top : 99999;
+      const windowHeight = window.innerHeight;
+
+      // Show after scrolling past hero; hide once contact form is in view
+      if (heroBottom < 60 && contactTop > windowHeight * 0.75) {
+        stickyBar.classList.add('visible');
+        stickyBar.removeAttribute('aria-hidden');
+      } else {
+        stickyBar.classList.remove('visible');
+        stickyBar.setAttribute('aria-hidden', 'true');
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+  }
+
   /* Scroll to contact on any [data-open-contact] click */
   document.querySelectorAll('[data-open-contact]').forEach(btn => {
     btn.addEventListener('click', () => {
