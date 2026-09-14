@@ -1,0 +1,457 @@
+/**
+ * Interface Components (Section 09)
+ * "One primary action per view; the champagne fill is the scarcest element in the interface."
+ */
+
+/* ==========================================================================
+   Buttons (Height: 36px · Radius: 2px · Label: +0.08em)
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: 36px;
+  padding-inline: var(--space-4);
+  border-radius: var(--radius-action);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem; /* 13px */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--motion-duration) var(--motion-easing),
+              border-color var(--motion-duration) var(--motion-easing),
+              color var(--motion-duration) var(--motion-easing);
+}
+
+[dir="rtl"] .btn {
+  letter-spacing: 0; /* No tracking on Arabic text */
+}
+
+/* Primary Button: Champagne Fill (The Scarcest Element) */
+.btn-primary {
+  background-color: var(--lv-champagne);
+  color: var(--lv-obsidian);
+  border: 1px solid var(--lv-champagne);
+}
+
+.btn-primary:hover {
+  background-color: var(--lv-champ-mute);
+  border-color: var(--lv-champ-mute);
+}
+
+/* Secondary Button */
+.btn-secondary {
+  background-color: transparent;
+  color: var(--lv-bone);
+  border: 1px solid var(--lv-hairline);
+}
+
+.btn-secondary:hover {
+  background-color: var(--lv-graphite);
+  border-color: var(--lv-pewter);
+}
+
+/* Ghost Button */
+.btn-ghost {
+  background-color: transparent;
+  color: var(--lv-pewter);
+  border: 1px solid transparent;
+}
+
+.btn-ghost:hover {
+  color: var(--lv-bone);
+}
+
+/* Danger Button */
+.btn-danger {
+  background-color: rgba(206, 98, 92, 0.1);
+  color: var(--lv-carmine);
+  border: 1px solid var(--lv-carmine);
+}
+
+.btn-danger:hover {
+  background-color: rgba(206, 98, 92, 0.2);
+}
+
+/* ==========================================================================
+   Form Fields (Section 09: champagne edge, no glow)
+   ========================================================================== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.form-label {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem; /* 11px */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--lv-ash);
+}
+
+[dir="rtl"] .form-label {
+  letter-spacing: 0;
+}
+
+.form-input, .form-select, .form-textarea {
+  height: 36px;
+  padding-inline: var(--space-3);
+  background-color: var(--lv-graphite);
+  border: 1px solid var(--lv-hairline);
+  border-radius: var(--radius-action);
+  color: var(--lv-bone);
+  font-size: 0.875rem;
+  transition: border-color var(--motion-duration) var(--motion-easing);
+}
+
+.form-textarea {
+  height: auto;
+  min-height: 80px;
+  padding-block: var(--space-2);
+  resize: vertical;
+}
+
+.form-input::placeholder, .form-textarea::placeholder {
+  color: var(--lv-ash);
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--lv-champagne) !important;
+  outline: none !important;
+}
+
+/* Honeypot field (hidden from real users, traps automated bots) */
+.hp-field {
+  display: none !important;
+  visibility: hidden !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
+
+/* ==========================================================================
+   Record Card (Section 09)
+   ========================================================================== */
+.record-card {
+  background-color: var(--lv-graphite);
+  border: 1px solid var(--lv-hairline);
+  border-radius: var(--radius-card);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: border-color var(--motion-duration) var(--motion-easing);
+}
+
+.record-card:hover {
+  border-color: var(--lv-champ-mute);
+}
+
+.record-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lv-ash);
+}
+
+.record-card-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--lv-bone);
+  font-weight: 500;
+}
+
+.record-card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  padding-block-start: var(--space-3);
+  border-top: 1px solid var(--lv-hairline);
+}
+
+.record-card-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.record-card-label {
+  font-size: 0.75rem;
+  color: var(--lv-ash);
+}
+
+.record-card-value {
+  font-size: 0.875rem;
+  color: var(--lv-bone);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-inline: var(--space-2);
+  height: 22px;
+  font-size: 0.6875rem;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: var(--radius-action);
+}
+
+.badge-verified {
+  background-color: rgba(111, 169, 139, 0.15);
+  color: var(--lv-verdigris);
+  border: 1px solid var(--lv-verdigris);
+}
+
+.badge-attention {
+  background-color: rgba(210, 133, 74, 0.15);
+  color: var(--lv-rust);
+  border: 1px solid var(--lv-rust);
+}
+
+/* ==========================================================================
+   State Banners (Section 09: Icon plus label always)
+   ========================================================================== */
+.state-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-card);
+  font-size: 0.8125rem;
+  border: 1px solid;
+}
+
+.state-banner-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.state-banner-verified {
+  background-color: #0E1813;
+  border-color: var(--lv-cypress);
+  color: var(--lv-verdigris);
+}
+
+.state-banner-attention {
+  background-color: #1A130C;
+  border-color: #4A2B15;
+  color: var(--lv-rust);
+}
+
+.state-banner-critical {
+  background-color: #1A0E0D;
+  border-color: #4A1B1A;
+  color: var(--lv-carmine);
+}
+
+.state-banner-info {
+  background-color: #0D1520;
+  border-color: #1C2E47;
+  color: var(--lv-azurite);
+}
+
+/* ==========================================================================
+   Navigation Bar
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(10, 11, 13, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--lv-hairline);
+}
+
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.brand-anchor {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.brand-monogram-img {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--lv-hairline);
+  border-radius: var(--radius-action);
+}
+
+.brand-text-lockup {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.nav-link {
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lv-pewter);
+  transition: color var(--motion-duration) var(--motion-easing);
+}
+
+[dir="rtl"] .nav-link {
+  letter-spacing: 0;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: var(--lv-champagne);
+}
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/* Language Switcher */
+.lang-selector {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--lv-hairline);
+  border-radius: var(--radius-action);
+  background-color: var(--lv-graphite);
+}
+
+.lang-btn {
+  height: 28px;
+  padding-inline: var(--space-2);
+  border: none;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--lv-ash);
+  cursor: pointer;
+  transition: color var(--motion-duration) var(--motion-easing),
+              background-color var(--motion-duration) var(--motion-easing);
+}
+
+.lang-btn:hover {
+  color: var(--lv-bone);
+}
+
+.lang-btn.active {
+  color: var(--lv-obsidian);
+  background-color: var(--lv-champagne);
+}
+
+/* ==========================================================================
+   Proposal Modal & Dialog
+   ========================================================================== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(10, 11, 13, 0.85);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--motion-duration) var(--motion-easing);
+}
+
+.modal-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-dialog {
+  background-color: var(--lv-graphite);
+  border: 1px solid var(--lv-hairline);
+  border-radius: var(--radius-card);
+  width: 100%;
+  max-width: 540px;
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  transform: translateY(8px);
+  transition: transform var(--motion-duration) var(--motion-easing);
+}
+
+.modal-backdrop.is-open .modal-dialog {
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   Cookie & Privacy Banner
+   ========================================================================== */
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  inset-inline: 0;
+  background-color: var(--lv-graphite);
+  border-top: 1px solid var(--lv-hairline);
+  padding-block: var(--space-4);
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  border-top: 1px solid var(--lv-hairline);
+  background-color: var(--lv-obsidian);
+  padding-block: var(--space-16) var(--space-8);
+  margin-top: auto;
+}
+
+.footer-meta-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--space-8);
+  margin-bottom: var(--space-12);
+}
+
+.footer-bottom {
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--lv-hairline);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--lv-ash);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .nav-menu {
+    display: none;
+  }
+  .footer-meta-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--space-3);
+    align-items: flex-start;
+  }
+}

@@ -1,131 +1,497 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Levanta - Grow Faster with Smart Partnerships</title>
-  <meta name="description" content="Levanta powers next-generation partnership and creator marketing to scale your brand." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Metadata (Pillar 1) -->
+  <title>Levanta — The Architecture of Modern Commerce</title>
+  <meta name="description" content="Levanta builds the digital infrastructure that commerce runs on: web platforms, CRM automation, and cross-border operational systems for enterprises in Istanbul, Amman, and the Gulf." />
+  <meta name="keywords" content="digital infrastructure, systems engineering, cross-border commerce, CRM automation, enterprise web platforms, Istanbul, Amman, Gulf" />
+  <meta name="author" content="Levanta Brand Office" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Canonical & Multilingual Alternate Links (Pillar 1 & 2) -->
+  <link rel="canonical" href="https://levanta-io.com/" />
+  <link rel="alternate" hreflang="en" href="https://levanta-io.com/?lang=en" />
+  <link rel="alternate" hreflang="ar" href="https://levanta-io.com/?lang=ar" />
+  <link rel="alternate" hreflang="tr" href="https://levanta-io.com/?lang=tr" />
+  <link rel="alternate" hreflang="x-default" href="https://levanta-io.com/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Levanta" />
+  <meta property="og:url" content="https://levanta-io.com/" />
+  <meta property="og:title" content="Levanta — The Architecture of Modern Commerce" />
+  <meta property="og:description" content="Digital Infrastructure · Systems Engineering · Cross-Border Commerce for enterprises in Istanbul, Amman, and the Gulf." />
+  <meta property="og:image" content="https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_SA" />
+  <meta property="og:locale:alternate" content="tr_TR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@levanta.io" />
+  <meta name="twitter:creator" content="@levanta.io" />
+  <meta name="twitter:title" content="Levanta — The Architecture of Modern Commerce" />
+  <meta name="twitter:description" content="Digital Infrastructure · Systems Engineering · Cross-Border Commerce." />
+  <meta name="twitter:image" content="https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png" />
+
+  <!-- Brand Assets & Favicon (Section 10) -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/images/brand/favicon.svg" />
+
+  <!-- Web Fonts: Cormorant Garamond, Inter, IBM Plex Mono, IBM Plex Sans Arabic, Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Design System Stylesheet -->
+  <link rel="stylesheet" href="src/styles/main.css" />
+
+  <!-- Structured Data / JSON-LD (Pillar 1) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://levanta-io.com/#organization",
+        "name": "Levanta",
+        "url": "https://levanta-io.com/",
+        "logo": "https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png",
+        "description": "Digital Infrastructure · Systems Engineering · Cross-Border Commerce",
+        "slogan": "The Architecture of Modern Commerce.",
+        "sameAs": [
+          "https://twitter.com/levanta_io",
+          "https://linkedin.com/company/levanta-io",
+          "https://github.com/levanta-io"
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "Commercial Desk",
+            "areaServed": ["TR", "JO", "AE", "SA"],
+            "availableLanguage": ["English", "Arabic", "Turkish"],
+            "email": "faris@levanta-io.com"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://levanta-io.com/#website",
+        "url": "https://levanta-io.com/",
+        "name": "Levanta",
+        "publisher": { "@id": "https://levanta-io.com/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://levanta-io.com/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://levanta-io.com/"
+          }
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://levanta-io.com/#service",
+        "name": "Levanta Digital Infrastructure Engineering",
+        "provider": { "@id": "https://levanta-io.com/#organization" },
+        "serviceType": "Enterprise Systems Engineering and Cross-Border Commerce Infrastructure"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Accessibility Skip Link (Pillar 5) */
+    .skip-link {
+      position: absolute;
+      top: -999px;
+      left: 16px;
+      background: var(--lv-champagne);
+      color: var(--lv-obsidian);
+      padding: 8px 16px;
+      font-weight: 600;
+      z-index: 9999;
+      border-radius: var(--radius-action);
+    }
+    .skip-link:focus {
+      top: 16px;
+    }
+  </style>
 </head>
 <body>
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="#" class="brand-logo">
-        <span class="logo-mark">⚡</span> Levanta<span>.io</span>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" role="banner">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand-anchor" aria-label="Levanta Home">
+        <img src="assets/images/brand/levanta-logo-withnobackground.png" 
+             alt="Levanta Brand Mark" 
+             class="brand-monogram-img"
+             width="32" 
+             height="32" 
+             fetchpriority="high" />
+        <div class="brand-text-lockup">
+          <span class="brand-wordmark">LEVANTA</span>
+        </div>
       </a>
-      <nav class="nav-links" id="nav-links">
-        <a href="#features">Features</a>
-        <a href="#solutions">Solutions</a>
-        <a href="#analytics">Analytics</a>
-        <a href="#pricing">Pricing</a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="#engineering" class="nav-link" data-i18n="nav.engineering">Engineering</a>
+        <a href="#infrastructure" class="nav-link" data-i18n="nav.infrastructure">Infrastructure</a>
+        <a href="#markets" class="nav-link" data-i18n="nav.markets">Markets</a>
+        <a href="#standards" class="nav-link" data-i18n="nav.standards">Standards</a>
       </nav>
-      <div class="nav-actions">
-        <a href="#login" class="btn btn-secondary">Log In</a>
-        <a href="#get-started" class="btn btn-primary">Get Started</a>
+
+      <div class="nav-controls">
+        <!-- Multilingual Regional Switcher (Pillar 2) -->
+        <div class="lang-selector" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="ar" aria-pressed="false">العربية</button>
+          <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="false">TR</button>
+        </div>
+
+        <button type="button" class="btn btn-primary" data-open-proposal data-i18n="nav.requestProposal">
+          Request Proposal
+        </button>
       </div>
-      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-container">
-        <div class="hero-badge">
-          <span class="badge-dot"></span>
-          <span>Next-Gen Partnership Platform</span>
-        </div>
-        <h1 class="hero-title">
-          Scale your brand with <span class="gradient-text">high-impact</span> creator partnerships
-        </h1>
-        <p class="hero-subtitle">
-          Connect with top-tier creators, automate affiliate workflows, and drive verified revenue with precision tracking and transparent analytics.
-        </p>
-        <div class="hero-cta">
-          <a href="#get-started" class="btn btn-primary btn-large">Start Free Trial</a>
-          <a href="#demo" class="btn btn-outline btn-large">Book a Demo</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-number">10k+</span>
-            <span class="stat-label">Active Creators</span>
+  <!-- Main Content -->
+  <main id="main-content" role="main">
+    <!-- Hero Section (Strictly single H1) -->
+    <section class="section-padding surface-canvas" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="measure-editorial">
+          <p class="eyebrow" data-i18n="hero.eyebrow">
+            Digital Infrastructure · Systems Engineering · Cross-Border Commerce
+          </p>
+          <h1 id="hero-title" class="display-xl" style="margin-block: var(--space-4) var(--space-6);" data-i18n="hero.title">
+            The Architecture of Modern Commerce.
+          </h1>
+          <p class="body-l" style="margin-bottom: var(--space-8);" data-i18n="hero.subtitle">
+            Levanta builds the digital infrastructure that commerce runs on — custom web platforms, CRM automation, and cross-border operational systems for enterprises in Istanbul, Amman, and the Gulf.
+          </p>
+
+          <div class="flex-row" style="margin-bottom: var(--space-12);">
+            <button type="button" class="btn btn-primary" data-open-proposal data-i18n="hero.ctaPrimary">
+              Request Proposal
+            </button>
+            <a href="#infrastructure" class="btn btn-secondary" data-i18n="hero.ctaSecondary">
+              View Infrastructure
+            </a>
           </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">$150M+</span>
-            <span class="stat-label">Revenue Driven</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">4.2x</span>
-            <span class="stat-label">Average ROI</span>
+
+          <!-- Hero Verified Metrics (Section 07 & 09) -->
+          <div class="grid-12" style="border-top: 1px solid var(--lv-hairline); padding-top: var(--space-6);">
+            <div class="col-4 flex-col" style="gap: var(--space-1);">
+              <span class="mono" style="font-size: 1.5rem; color: var(--lv-champagne);" data-numeral data-i18n="hero.stats.latency.value">&lt; 42ms</span>
+              <span class="caption" data-i18n="hero.stats.latency.label">Routing Latency</span>
+            </div>
+            <div class="col-4 flex-col" style="gap: var(--space-1);">
+              <span class="mono" style="font-size: 1.5rem; color: var(--lv-champagne);" data-numeral data-i18n="hero.stats.markets.value">3 Hubs</span>
+              <span class="caption" data-i18n="hero.stats.markets.label">Native Markets</span>
+            </div>
+            <div class="col-4 flex-col" style="gap: var(--space-1);">
+              <span class="mono" style="font-size: 1.5rem; color: var(--lv-champagne);" data-numeral data-i18n="hero.stats.sla.value">99.98%</span>
+              <span class="caption" data-i18n="hero.stats.sla.label">System Reliability</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="features" id="features">
-      <div class="section-container">
-        <div class="section-header">
-          <span class="section-tag">Powerful Capabilities</span>
-          <h2 class="section-title">Built for modern commerce & creators</h2>
-          <p class="section-description">Everything you need to discover partners, track attribution, and scale performance.</p>
+    <!-- Positioning Pillars Section (Section 01) -->
+    <section id="engineering" class="section-padding surface-canvas" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="flex-col" style="margin-bottom: var(--space-12); max-width: 720px;">
+          <span class="eyebrow" data-i18n="pillars.eyebrow">Corporate Positioning</span>
+          <h2 id="pillars-title" class="display-m" style="margin-block: var(--space-2) var(--space-3);" data-i18n="pillars.title">
+            Engineered for enterprise scale.
+          </h2>
+          <p class="body-m" data-i18n="pillars.subtitle">
+            Every asset is custom-built. No template themes, no page builders, and no fragile plugin stacks holding a business-critical system together.
+          </p>
         </div>
 
-        <div class="features-grid">
-          <div class="feature-card">
-            <div class="feature-icon">🎯</div>
-            <h3>Smart Matchmaking</h3>
-            <p>Algorithmically discover creators and publishers who genuinely align with your audience and product category.</p>
+        <div class="grid-12">
+          <!-- Pillar 1 -->
+          <article class="col-4 surface-card" style="padding: var(--space-8);">
+            <span class="mono" style="color: var(--lv-champagne); font-size: 1.125rem;">01</span>
+            <h3 class="heading-3" style="margin-block: var(--space-3) var(--space-2);" data-i18n="pillars.items.0.title">
+              Engineered, Not Assembled
+            </h3>
+            <p class="body-s" data-i18n="pillars.items.0.desc">
+              Every asset is custom-built from the foundation. The client owns the code repository in full, with complete architectural sovereignty and zero vendor lock-in.
+            </p>
+          </article>
+
+          <!-- Pillar 2 -->
+          <article class="col-4 surface-card" style="padding: var(--space-8);">
+            <span class="mono" style="color: var(--lv-champagne); font-size: 1.125rem;">02</span>
+            <h3 class="heading-3" style="margin-block: var(--space-3) var(--space-2);" data-i18n="pillars.items.1.title">
+              Native in Three Markets
+            </h3>
+            <p class="body-s" data-i18n="pillars.items.1.desc">
+              Turkish, Arabic, and English operational execution by teams based in Istanbul, Amman, and Riyadh. Right-to-left is treated as a first-class engineering case, not a translation retrofit.
+            </p>
+          </article>
+
+          <!-- Pillar 3 -->
+          <article class="col-4 surface-card" style="padding: var(--space-8);">
+            <span class="mono" style="color: var(--lv-champagne); font-size: 1.125rem;">03</span>
+            <h3 class="heading-3" style="margin-block: var(--space-3) var(--space-2);" data-i18n="pillars.items.2.title">
+              Fixed Scope, Measured Outcome
+            </h3>
+            <p class="body-s" data-i18n="pillars.items.2.desc">
+              Defined deliverables contractually measured against clear commercial outcomes: routing latency, lead capture integrity, and automated pipeline conversion.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operational Systems & Ecosystem Showcase (Section 09) -->
+    <section id="infrastructure" class="section-padding surface-canvas" aria-labelledby="systems-title">
+      <div class="container">
+        <div class="flex-col" style="margin-bottom: var(--space-12);">
+          <span class="eyebrow" data-i18n="ecosystem.eyebrow">Operational Systems</span>
+          <h2 id="systems-title" class="display-m" style="margin-block: var(--space-2) var(--space-3);" data-i18n="ecosystem.title">
+            Production Infrastructure & CRM Pipelines
+          </h2>
+        </div>
+
+        <div class="grid-12">
+          <!-- Record Card Exemplar (Direct from Section 09) -->
+          <div class="col-6">
+            <div class="record-card">
+              <div class="record-card-meta">
+                <span data-i18n="ecosystem.leadCard.badge">LEAD · INBOUND</span>
+                <span class="badge badge-verified" data-i18n="ecosystem.leadCard.statusValue">QUALIFIED</span>
+              </div>
+              <h3 class="record-card-title" data-i18n="ecosystem.leadCard.title">Karaköy Textile A.Ş.</h3>
+              <div class="record-card-grid">
+                <div class="record-card-row">
+                  <span class="record-card-label" data-i18n="ecosystem.leadCard.sourceLabel">Source</span>
+                  <span class="record-card-value mono" data-i18n="ecosystem.leadCard.sourceValue">Organic / TR</span>
+                </div>
+                <div class="record-card-row">
+                  <span class="record-card-label" data-i18n="ecosystem.leadCard.ownerLabel">Owner</span>
+                  <span class="record-card-value mono" data-i18n="ecosystem.leadCard.ownerValue">F. Bukhari</span>
+                </div>
+              </div>
+              <div style="border-top: 1px solid var(--lv-hairline); padding-top: var(--space-3); display: flex; justify-content: space-between; align-items: center;">
+                <span class="caption">Commercial Valuation</span>
+                <span class="mono" style="font-size: 1.125rem; color: var(--lv-champagne);" data-i18n="ecosystem.leadCard.valuation">€ 48,000</span>
+              </div>
+            </div>
           </div>
-          <div class="feature-card">
-            <div class="feature-icon">📊</div>
-            <h3>Real-Time Attribution</h3>
-            <p>Accurate, cookie-less tracking and transparent revenue attribution down to every single sale and referral link.</p>
-          </div>
-          <div class="feature-card">
-            <div class="feature-icon">⚡</div>
-            <h3>Automated Payouts</h3>
-            <p>Streamline contracts, tax forms, and recurring global payouts with automated multi-currency processing.</p>
+
+          <!-- State Banners Stack (Direct from Section 09) -->
+          <div class="col-6 flex-col" style="gap: var(--space-3);">
+            <div class="state-banner state-banner-verified" role="status">
+              <div class="state-banner-content">
+                <span>✓</span>
+                <span data-i18n="ecosystem.banners.verified">Deployment verified — Edge propagated across 41 global POPs</span>
+              </div>
+              <span class="mono" style="font-size: 0.75rem;">41s</span>
+            </div>
+
+            <div class="state-banner state-banner-attention" role="status">
+              <div class="state-banner-content">
+                <span>■</span>
+                <span data-i18n="ecosystem.banners.security">Compliance verification — Cross-border data sovereignty certified</span>
+              </div>
+              <span class="mono" style="font-size: 0.75rem;">14d</span>
+            </div>
+
+            <div class="state-banner state-banner-info" role="status">
+              <div class="state-banner-content">
+                <span>■</span>
+                <span data-i18n="ecosystem.banners.active">Continuous sync — Enterprise pipeline active across regional hubs</span>
+              </div>
+              <span class="mono" style="font-size: 0.75rem;">Bitrix24</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="cta-banner" id="get-started">
-      <div class="cta-container">
-        <h2>Ready to supercharge your partnerships?</h2>
-        <p>Join hundreds of high-growth brands scaling on Levanta today.</p>
-        <form class="cta-form" id="signup-form">
-          <input type="email" placeholder="Enter your work email" required class="email-input" />
-          <button type="submit" class="btn btn-primary">Get Early Access</button>
-        </form>
-        <p class="form-feedback" id="form-feedback"></p>
+    <!-- Regional Markets Section (Section 01 & 10) -->
+    <section id="markets" class="section-padding surface-canvas" aria-labelledby="markets-title">
+      <div class="container">
+        <div class="grid-12">
+          <div class="col-6 flex-col">
+            <span class="eyebrow">Operating Jurisdiction</span>
+            <h2 id="markets-title" class="display-m" style="margin-block: var(--space-2) var(--space-3);">
+              Istanbul · Amman · The Gulf
+            </h2>
+            <p class="body-m" style="margin-bottom: var(--space-6);">
+              Commerce across the Eastern Mediterranean and the Gulf requires native structural fluency. We deploy localized infrastructure adhering to Turkish KVKK, regional Gulf data localization mandates, and international cross-border frameworks.
+            </p>
+            <div class="flex-row">
+              <span class="badge badge-verified">KVKK Compliant</span>
+              <span class="badge badge-verified">PDPL Compliant</span>
+              <span class="badge badge-verified">HSTS Edge TLS</span>
+            </div>
+          </div>
+
+          <div class="col-6 surface-card" style="padding: var(--space-8); display: flex; flex-direction: column; justify-content: center; gap: var(--space-4);">
+            <span class="eyebrow" style="color: var(--lv-ash);">Institutional Domain Registry</span>
+            <div class="flex-between">
+              <span class="mono" style="color: var(--lv-bone); font-size: 1.125rem;">levanta-io.com</span>
+              <span class="badge badge-verified">Cloudflare Edge</span>
+            </div>
+            <div class="flex-between">
+              <span class="mono" style="color: var(--lv-bone); font-size: 1.125rem;">github.com/levanta-io</span>
+              <span class="caption">Client Repositories</span>
+            </div>
+            <p class="caption" style="border-top: 1px solid var(--lv-hairline); padding-top: var(--space-3); color: var(--lv-ash);">
+              Client code delivered per-repository. No shared tenant bloat.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-brand">
-        <span class="logo-mark">⚡</span> Levanta<span>.io</span>
-        <p>The modern partnership infrastructure for high-growth brands.</p>
+  <!-- Proposal Commissioning Modal (Accessible Dialog & Hygiene Trap) -->
+  <div id="proposal-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="flex-between">
+        <h2 id="modal-title" class="heading-2" data-i18n="proposalModal.title">Commission an Infrastructure Assessment</h2>
+        <button type="button" class="btn-ghost" data-close-proposal aria-label="Close dialog">✕</button>
       </div>
+      <p class="body-s" data-i18n="proposalModal.subtitle">
+        Submit enterprise specifications. Our engineering directors in Istanbul or Amman will respond within one business day.
+      </p>
+
+      <form id="proposal-form" class="flex-col" style="gap: var(--space-4);" novalidate>
+        <!-- Transparent Honeypot Field (Pillar 4: Deflects Bots) -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="website_url_hp">Do not fill this field</label>
+          <input type="text" id="website_url_hp" name="website_url_hp" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="form-group">
+          <label for="field-company" class="form-label" data-i18n="proposalModal.fieldCompany">Company / Registered Entity</label>
+          <input type="text" id="field-company" name="company" class="form-input" required 
+                 placeholder="e.g., Al-Farooq Holdings Ltd." data-i18n-placeholder="proposalModal.fieldCompanyPlaceholder" />
+        </div>
+
+        <div class="form-group">
+          <label for="field-email" class="form-label" data-i18n="proposalModal.fieldEmail">Corporate Email Address</label>
+          <input type="email" id="field-email" name="email" class="form-input" required 
+                 placeholder="name@company.com" data-i18n-placeholder="proposalModal.fieldEmailPlaceholder" />
+        </div>
+
+        <div class="form-group">
+          <label for="field-scope" class="form-label" data-i18n="proposalModal.fieldScope">Primary Operational Scope</label>
+          <select id="field-scope" name="scope" class="form-select">
+            <option value="infrastructure">Cross-Border Digital Infrastructure</option>
+            <option value="crm">Enterprise CRM & Automation Engineering</option>
+            <option value="bilingual">Bilingual Regional Web Platform (RTL & LTR)</option>
+            <option value="commerce">High-Throughput Commerce Systems</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="field-notes" class="form-label" data-i18n="proposalModal.fieldNotes">Technical Requirements</label>
+          <textarea id="field-notes" name="notes" class="form-textarea" 
+                    placeholder="Provide architecture parameters, expected concurrency, or target deployment timeline..."
+                    data-i18n-placeholder="proposalModal.fieldNotesPlaceholder"></textarea>
+        </div>
+
+        <div id="proposal-form-feedback"></div>
+
+        <div class="flex-row" style="justify-content: flex-end; margin-top: var(--space-2);">
+          <button type="button" class="btn btn-secondary" data-close-proposal data-i18n="proposalModal.cancelBtn">
+            Close
+          </button>
+          <button type="submit" class="btn btn-primary" data-i18n="proposalModal.submitBtn">
+            Submit Specification
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Cookie & Telemetry Banner (Pillar 6) -->
+  <aside id="cookie-consent-banner" class="cookie-banner" role="region" aria-label="Telemetry and Privacy Notice" style="display: none;">
+    <div class="container flex-between" style="flex-wrap: wrap; gap: var(--space-4);">
+      <p class="caption" style="max-width: 780px;" data-i18n="cookies.notice">
+        Levanta utilizes essential telemetry and privacy-preserving performance observers to ensure system reliability across our regional edge network.
+      </p>
+      <div class="flex-row">
+        <button type="button" id="consent-decline-btn" class="btn btn-secondary" style="height: 32px; font-size: 0.75rem;" data-i18n="cookies.declineBtn">
+          Decline Non-Essential
+        </button>
+        <button type="button" id="consent-accept-btn" class="btn btn-primary" style="height: 32px; font-size: 0.75rem;" data-i18n="cookies.acceptBtn">
+          Acknowledge
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Site Footer (Section 10 & 14) -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-meta-grid">
+        <div class="flex-col" style="gap: var(--space-3);">
+          <div class="flex-row">
+            <img src="assets/images/brand/favicon.svg" alt="Levanta Monogram" width="24" height="24" />
+            <span class="brand-wordmark" style="font-size: 1.1rem;">LEVANTA</span>
+          </div>
+          <p class="body-s" data-i18n="footer.descriptor">
+            The Architecture of Modern Commerce.
+          </p>
+          <span class="caption" style="color: var(--lv-ash);" data-i18n="footer.domainNote">
+            Institutional Domain: levanta-io.com
+          </span>
+        </div>
+
+        <div class="flex-col" style="gap: var(--space-2);">
+          <span class="eyebrow" style="color: var(--lv-bone);" data-i18n="footer.locationsTitle">Operational Hubs</span>
+          <span class="caption">Istanbul (Karaköy)</span>
+          <span class="caption">Amman (Fifth Circle)</span>
+          <span class="caption">Riyadh (KAFD Desk)</span>
+          <span class="caption">Dubai (DIFC Desk)</span>
+        </div>
+
+        <div class="flex-col" style="gap: var(--space-2);">
+          <span class="eyebrow" style="color: var(--lv-bone);">Standards</span>
+          <span class="caption">Release 3.0 Standard</span>
+          <span class="caption">WCAG 2.2 AA Contrast</span>
+          <span class="caption">Edge Routing &lt; 42ms</span>
+          <span class="caption">KVKK & PDPL Sovereignty</span>
+        </div>
+
+        <div class="flex-col" style="gap: var(--space-2);">
+          <span class="eyebrow" style="color: var(--lv-bone);">Client Access</span>
+          <a href="#" class="caption" style="color: var(--lv-champagne);" data-open-proposal>Request Proposal</a>
+          <a href="https://github.com/levanta-io" class="caption" target="_blank" rel="noopener noreferrer">Code Repositories</a>
+          <span class="caption mono" style="font-size: 0.75rem;">TLS 1.3 · HSTS Verified</span>
+        </div>
+      </div>
+
       <div class="footer-bottom">
-        <p>&copy; 2026 Levanta.io. All rights reserved.</p>
+        <p data-i18n="footer.legal">© 2026 Levanta. All rights reserved. Release 3.0 Corporate Identity Standards.</p>
+        <p class="mono" style="font-size: 0.6875rem;">Build v3.0.4-edge · Istanbul / Amman / Gulf</p>
       </div>
     </div>
   </footer>
 
-  <script src="main.js"></script>
+  <!-- Application Controller Scripts -->
+  <script type="module" src="src/scripts/app.js"></script>
 </body>
 </html>
