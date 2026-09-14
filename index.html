@@ -7,81 +7,59 @@
   <meta name="description" content="Levanta builds the digital infrastructure that commerce runs on — custom platforms, CRM automation, and cross-border systems for enterprises in Istanbul, Amman, and the Gulf." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://levanta-io.com/" />
-  <link rel="alternate" hreflang="en" href="https://levanta-io.com/?lang=en" />
-  <link rel="alternate" hreflang="ar" href="https://levanta-io.com/?lang=ar" />
-  <link rel="alternate" hreflang="tr" href="https://levanta-io.com/?lang=tr" />
+  <link rel="alternate" hreflang="en"        href="https://levanta-io.com/?lang=en" />
+  <link rel="alternate" hreflang="ar"        href="https://levanta-io.com/?lang=ar" />
+  <link rel="alternate" hreflang="tr"        href="https://levanta-io.com/?lang=tr" />
   <link rel="alternate" hreflang="x-default" href="https://levanta-io.com/" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://levanta-io.com/" />
-  <meta property="og:title" content="Levanta — The Architecture of Modern Commerce" />
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://levanta-io.com/" />
+  <meta property="og:title"       content="Levanta — The Architecture of Modern Commerce" />
   <meta property="og:description" content="Digital infrastructure, CRM automation, and cross-border commerce systems for enterprises across Istanbul, Amman, and the Gulf." />
-  <meta property="og:image" content="https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image"       content="https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png" />
+  <meta name="twitter:card"  content="summary_large_image" />
   <meta name="twitter:title" content="Levanta — The Architecture of Modern Commerce" />
   <meta name="twitter:image" content="https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png" />
-
-  <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg" />
-  <link rel="apple-touch-icon" href="assets/images/brand/favicon.svg" />
-
+  <link rel="icon"            type="image/svg+xml" href="assets/images/brand/favicon.svg" />
+  <link rel="apple-touch-icon"                     href="assets/images/brand/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="src/styles/main.css" />
-
   <style>
-    .skip-link {
-      position: absolute; top: -9999px; left: 16px;
-      background: #C9A96E; color: #080909;
-      padding: 8px 16px; font-weight: 600; z-index: 9999;
-    }
-    .skip-link:focus { top: 16px; }
+    .skip-link{position:absolute;top:-9999px;left:16px;background:#C9A96E;color:#080909;padding:8px 16px;font-weight:600;z-index:99999}
+    .skip-link:focus{top:16px}
   </style>
-
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://levanta-io.com/#organization",
-        "name": "Levanta",
-        "url": "https://levanta-io.com/",
-        "logo": "https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "Business Enquiries",
-          "areaServed": ["TR", "JO", "AE", "SA"],
-          "availableLanguage": ["English", "Arabic", "Turkish"]
-        }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://levanta-io.com/#website",
-        "url": "https://levanta-io.com/",
-        "name": "Levanta",
-        "publisher": { "@id": "https://levanta-io.com/#organization" }
-      }
-    ]
-  }
+  {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://levanta-io.com/#organization","name":"Levanta","url":"https://levanta-io.com/","logo":"https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png"},{"@type":"WebSite","@id":"https://levanta-io.com/#website","url":"https://levanta-io.com/","name":"Levanta","publisher":{"@id":"https://levanta-io.com/#organization"}}]}
   </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ── HEADER ── -->
+  <!-- ══ PAGE INTRO LOADER ══════════════════════════════════════════ -->
+  <div id="page-intro" class="page-intro" aria-hidden="true">
+    <div class="intro-inner">
+      <span class="intro-wordmark">LEVANTA</span>
+      <span class="intro-line" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <!-- ══ CUSTOM CURSOR (desktop only) ═════════════════════════════ -->
+  <div id="cursor-dot"  class="cursor-dot"  aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ══ HEADER ════════════════════════════════════════════════════ -->
   <header class="site-header" role="banner">
     <div class="container nav-wrapper">
 
-      <!-- CSS wordmark — matches brand font exactly, no broken PNG -->
       <a href="index.html" class="brand-anchor" aria-label="Levanta Home">
-        <span class="brand-wordmark" data-i18n-aria="brand.name">LEVANTA</span>
+        <span class="brand-wordmark">LEVANTA</span>
       </a>
 
       <nav class="nav-menu" aria-label="Primary Navigation">
         <a href="#about"    class="nav-link" data-i18n="nav.about">About</a>
         <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="#markets"  class="nav-link">Markets</a>
         <a href="#contact"  class="nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
 
@@ -91,7 +69,7 @@
           <button type="button" class="lang-btn"        data-lang-btn="ar" aria-pressed="false">ع</button>
           <button type="button" class="lang-btn"        data-lang-btn="tr" aria-pressed="false">TR</button>
         </div>
-        <button type="button" class="btn btn-primary btn-sm" id="nav-cta" data-open-contact data-i18n="nav.cta">
+        <button type="button" class="btn btn-primary btn-sm js-magnetic" id="nav-cta" data-open-contact data-i18n="nav.cta">
           Get in Touch
         </button>
       </div>
@@ -102,37 +80,54 @@
     </div>
   </header>
 
-  <!-- ── MOBILE DRAWER ── -->
+  <!-- ══ MOBILE DRAWER ═════════════════════════════════════════════ -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <div class="mobile-drawer-inner">
       <nav aria-label="Mobile Navigation">
         <a href="#about"    class="mobile-nav-link" data-i18n="nav.about">About</a>
         <a href="#services" class="mobile-nav-link" data-i18n="nav.services">Services</a>
+        <a href="#markets"  class="mobile-nav-link">Markets</a>
         <a href="#contact"  class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
-      <button type="button" class="btn btn-primary" data-open-contact style="margin-top:8px;" data-i18n="nav.cta">
+      <button type="button" class="btn btn-primary" data-open-contact data-i18n="nav.cta" style="margin-top:8px;">
         Get in Touch
       </button>
     </div>
   </div>
 
-  <!-- ── MAIN ── -->
+  <!-- ══ MAIN ══════════════════════════════════════════════════════ -->
   <main id="main-content" role="main">
 
-    <!-- HERO ──────────────────────────────────────────────── -->
+    <!-- HERO ──────────────────────────────────────────────────────── -->
     <section class="hero-section" aria-labelledby="hero-title">
-      <div class="container hero-layout">
 
-        <div class="hero-content reveal">
-          <p class="eyebrow" data-i18n="hero.eyebrow">Istanbul · Amman · The Gulf</p>
-          <h1 id="hero-title" class="display-xl" data-i18n="hero.title">
-            The Architecture<br>of Modern Commerce.
+      <!-- Animated ambient glow blobs -->
+      <div class="hero-blobs" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+
+      <!-- Subtle architectural grid -->
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow">Istanbul · Amman · The Gulf</p>
+
+          <!-- Split-text headline: each line clips-reveals on load -->
+          <h1 id="hero-title" class="hero-headline" aria-label="The Architecture of Modern Commerce.">
+            <span class="headline-row"><span class="headline-word">The</span> <span class="headline-word">Architecture</span></span>
+            <span class="headline-row"><span class="headline-word">of</span> <span class="headline-word">Modern</span></span>
+            <span class="headline-row"><span class="headline-word">Commerce.</span></span>
           </h1>
+
           <p class="body-l hero-sub" data-i18n="hero.subtitle">
             We build the digital foundation your business runs on — custom platforms, automation systems, and regional expertise across three markets.
           </p>
+
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary btn-lg" id="hero-cta" data-open-contact data-i18n="hero.cta">
+            <button type="button" class="btn btn-primary btn-lg js-magnetic" id="hero-cta" data-open-contact data-i18n="hero.cta">
               Start a Conversation
             </button>
             <button type="button" class="btn-arrow" id="hero-secondary"
@@ -143,7 +138,6 @@
           </div>
         </div>
 
-        <!-- Faded watermark of the real logo -->
         <div class="hero-visual" aria-hidden="true">
           <img
             src="assets/images/brand/levanta-logo-withbackground.png"
@@ -154,101 +148,190 @@
             loading="eager"
           />
         </div>
-
       </div>
     </section>
 
-    <div class="rule-divider" aria-hidden="true"></div>
+    <!-- MARQUEE TICKER ─────────────────────────────────────────────── -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <!-- Duplicated for seamless loop -->
+        <span class="marquee-item">Digital Infrastructure</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Systems Engineering</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Cross-Border Commerce</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Istanbul</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Amman</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">The Gulf</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">CRM Automation</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Custom Platforms</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Regional Execution</span><span class="marquee-sep">·</span>
 
-    <!-- ABOUT ─────────────────────────────────────────────── -->
+        <span class="marquee-item">Digital Infrastructure</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Systems Engineering</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Cross-Border Commerce</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Istanbul</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Amman</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">The Gulf</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">CRM Automation</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Custom Platforms</span><span class="marquee-sep">·</span>
+        <span class="marquee-item">Regional Execution</span><span class="marquee-sep">·</span>
+      </div>
+    </div>
+
+    <!-- ABOUT / MANIFESTO ──────────────────────────────────────────── -->
     <section id="about" class="content-section" aria-labelledby="about-title">
       <div class="container">
-        <div class="section-lead reveal">
-          <span class="eyebrow" data-i18n="about.eyebrow">Who We Are</span>
-          <h2 id="about-title" class="display-m section-title" data-i18n="about.title">
-            Built for the region.<br>Trusted by the enterprise.
-          </h2>
-          <p class="body-l section-desc" data-i18n="about.desc">
-            Levanta is a digital infrastructure firm operating across Istanbul, Amman, and the Gulf. We design and deliver systems that are built to last — no template solutions, no shortcuts.
-          </p>
+        <div class="manifesto-layout reveal">
+          <div class="manifesto-meta">
+            <span class="eyebrow" data-i18n="about.eyebrow">Who We Are</span>
+            <div class="manifesto-rule"></div>
+          </div>
+          <div class="manifesto-body">
+            <h2 id="about-title" class="manifesto-headline" data-i18n="about.title">
+              Built for the region.<br>Trusted by the enterprise.
+            </h2>
+            <p class="body-l manifesto-desc" data-i18n="about.desc">
+              Levanta is a digital infrastructure firm operating across Istanbul, Amman, and the Gulf. We design and deliver systems that are built to last — no template solutions, no shortcuts.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES ───────────────────────────────────────────── -->
-    <section id="services" class="content-section content-section--alt" aria-labelledby="services-title">
+    <!-- MANIFESTO QUOTE ────────────────────────────────────────────── -->
+    <div class="quote-strip reveal-fade">
       <div class="container">
-        <div class="section-lead reveal">
+        <blockquote class="manifesto-quote">
+          <span class="quote-mark">&ldquo;</span>We build systems that outlast trends.
+          Infrastructure is not a product — it is a commitment.<span class="quote-mark">&rdquo;</span>
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- SERVICES ───────────────────────────────────────────────────── -->
+    <section id="services" class="content-section services-section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="services-header reveal">
           <span class="eyebrow" data-i18n="services.eyebrow">What We Do</span>
-          <h2 id="services-title" class="display-m section-title" data-i18n="services.title">Services</h2>
+          <h2 id="services-title" class="display-m" data-i18n="services.title">Services</h2>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card reveal" id="service-web">
-            <div class="service-num">01</div>
-            <h3 class="service-title" data-i18n="services.web.title">Web & Platform Development</h3>
-            <p class="service-desc" data-i18n="services.web.desc">
-              Custom-built web platforms and digital experiences. You own every line of code.
-            </p>
-          </article>
-          <article class="service-card reveal" id="service-crm">
-            <div class="service-num">02</div>
-            <h3 class="service-title" data-i18n="services.crm.title">CRM & Automation</h3>
-            <p class="service-desc" data-i18n="services.crm.desc">
-              Sales pipelines, lead management, and automated workflows tailored to your operations.
-            </p>
-          </article>
-          <article class="service-card reveal" id="service-regional">
-            <div class="service-num">03</div>
-            <h3 class="service-title" data-i18n="services.regional.title">Regional Execution</h3>
-            <p class="service-desc" data-i18n="services.regional.desc">
-              Native English, Arabic, and Turkish delivery — right-to-left, culturally fluent, locally grounded.
-            </p>
-          </article>
+        <div class="services-list">
+
+          <div class="service-row reveal" id="service-web">
+            <div class="service-row-num">01</div>
+            <div class="service-row-content">
+              <h3 class="service-row-title" data-i18n="services.web.title">Web &amp; Platform Development</h3>
+              <p class="service-row-desc" data-i18n="services.web.desc">
+                Custom-built web platforms and digital experiences engineered from foundation to interface. Every codebase is client-owned with full architectural sovereignty.
+              </p>
+            </div>
+            <div class="service-row-cta">
+              <button type="button" class="btn-arrow" data-open-contact>
+                Enquire <i class="arr">→</i>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row reveal" id="service-crm">
+            <div class="service-row-num">02</div>
+            <div class="service-row-content">
+              <h3 class="service-row-title" data-i18n="services.crm.title">CRM &amp; Automation</h3>
+              <p class="service-row-desc" data-i18n="services.crm.desc">
+                Sales pipelines, lead management, and automated workflows tailored to your operations. Built to convert — not just to collect.
+              </p>
+            </div>
+            <div class="service-row-cta">
+              <button type="button" class="btn-arrow" data-open-contact>
+                Enquire <i class="arr">→</i>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row reveal" id="service-regional">
+            <div class="service-row-num">03</div>
+            <div class="service-row-content">
+              <h3 class="service-row-title" data-i18n="services.regional.title">Regional Execution</h3>
+              <p class="service-row-desc" data-i18n="services.regional.desc">
+                Native English, Arabic, and Turkish delivery — right-to-left, culturally fluent, and locally grounded across Istanbul, Amman, and the Gulf.
+              </p>
+            </div>
+            <div class="service-row-cta">
+              <button type="button" class="btn-arrow" data-open-contact>
+                Enquire <i class="arr">→</i>
+              </button>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
 
-    <!-- CONTACT ────────────────────────────────────────────── -->
+    <!-- MARKETS ────────────────────────────────────────────────────── -->
+    <section id="markets" class="content-section markets-section" aria-labelledby="markets-title">
+      <div class="container">
+        <span class="eyebrow reveal">Where We Operate</span>
+        <h2 id="markets-title" class="display-m markets-headline reveal">
+          Three markets.<br>One infrastructure.
+        </h2>
+
+        <div class="markets-grid">
+          <div class="market-card reveal" id="market-istanbul">
+            <div class="market-num">01</div>
+            <h3 class="market-name">Istanbul</h3>
+            <p class="market-region caption">Turkey · KVKK jurisdiction</p>
+            <p class="market-desc body-s">Levanta's founding hub. Strategy, engineering, and client relationships anchored in Karaköy.</p>
+          </div>
+          <div class="market-card reveal" id="market-amman">
+            <div class="market-num">02</div>
+            <h3 class="market-name">Amman</h3>
+            <p class="market-region caption">Jordan · MENA operations</p>
+            <p class="market-desc body-s">Arabic-language delivery and cross-border coordination for clients across the Levant.</p>
+          </div>
+          <div class="market-card reveal" id="market-gulf">
+            <div class="market-num">03</div>
+            <h3 class="market-name">The Gulf</h3>
+            <p class="market-region caption">UAE · Saudi Arabia · PDPL</p>
+            <p class="market-desc body-s">Enterprise engagements across DIFC and KAFD. Gulf-compliant infrastructure from day one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT ────────────────────────────────────────────────────── -->
     <section id="contact" class="content-section contact-section" aria-labelledby="contact-title">
       <div class="container contact-layout">
 
         <div class="contact-lead reveal">
           <span class="eyebrow" data-i18n="contact.eyebrow">Get in Touch</span>
           <h2 id="contact-title" class="display-m section-title" data-i18n="contact.title">
-            Let's talk about your project.
+            Let's talk about<br>your project.
           </h2>
-          <p class="body-m" data-i18n="contact.desc" style="color:var(--text-2);">
+          <p class="body-m" data-i18n="contact.desc" style="color:var(--text-2);margin-top:16px;">
             Reach out and an engineer will respond within one business day.
           </p>
         </div>
 
         <form id="contact-form" class="contact-form reveal-fade" novalidate>
-          <!-- Honeypot — hidden from real users, traps bots -->
-          <div style="position:absolute;left:-9999px;visibility:hidden;" aria-hidden="true">
+          <div aria-hidden="true" style="position:absolute;left:-9999px;visibility:hidden;">
             <input type="text" name="website_url_hp" tabindex="-1" autocomplete="off" />
           </div>
-
           <div class="form-row">
             <div class="form-group">
-              <label for="contact-name" class="form-label" data-i18n="contact.form.name">Full Name</label>
-              <input type="text" id="contact-name" name="name" class="form-input" required placeholder="Your name" />
+              <label for="contact-name"  class="form-label" data-i18n="contact.form.name">Full Name</label>
+              <input type="text"  id="contact-name"  name="name"  class="form-input" required placeholder="Your name" />
             </div>
             <div class="form-group">
               <label for="contact-email" class="form-label" data-i18n="contact.form.email">Email</label>
               <input type="email" id="contact-email" name="email" class="form-input" required placeholder="your@email.com" />
             </div>
           </div>
-
           <div class="form-group">
             <label for="contact-message" class="form-label" data-i18n="contact.form.message">Message</label>
             <textarea id="contact-message" name="message" class="form-textarea" required placeholder="Tell us about your project..."></textarea>
           </div>
-
           <div id="contact-form-feedback" role="status" aria-live="polite"></div>
-
           <div>
-            <button type="submit" class="btn btn-primary btn-lg" id="contact-submit" data-i18n="contact.form.submit">
+            <button type="submit" class="btn btn-primary btn-lg js-magnetic" id="contact-submit" data-i18n="contact.form.submit">
               Send Message
             </button>
           </div>
@@ -259,40 +342,40 @@
 
   </main>
 
-  <!-- ── FOOTER ── -->
+  <!-- ══ FOOTER ════════════════════════════════════════════════════ -->
   <footer class="site-footer" role="contentinfo">
-    <div class="container footer-layout">
+    <!-- Large watermark wordmark behind footer content -->
+    <div class="footer-watermark" aria-hidden="true">LEVANTA</div>
 
+    <div class="container footer-layout">
       <div class="footer-brand">
         <span class="footer-brand-name">LEVANTA</span>
         <p class="footer-tagline" data-i18n="footer.tagline">The Architecture of Modern Commerce.</p>
       </div>
-
       <nav class="footer-nav" aria-label="Footer Navigation">
         <a href="#about"    class="footer-link" data-i18n="nav.about">About</a>
         <a href="#services" class="footer-link" data-i18n="nav.services">Services</a>
+        <a href="#markets"  class="footer-link">Markets</a>
         <a href="#contact"  class="footer-link" data-i18n="nav.contact">Contact</a>
         <a href="terms.html"   class="footer-link" data-i18n="footer.terms">Terms</a>
         <a href="privacy.html" class="footer-link" data-i18n="footer.privacy">Privacy</a>
       </nav>
-
       <div class="footer-legal">
         <p class="caption">© 2026 Levanta. All rights reserved.</p>
         <p class="caption" style="color:var(--text-3);">Istanbul · Amman · The Gulf</p>
       </div>
-
     </div>
   </footer>
 
-  <!-- ── COOKIE BANNER ── -->
+  <!-- ══ COOKIE BANNER ═════════════════════════════════════════════ -->
   <aside id="cookie-consent-banner" class="cookie-banner" role="region" aria-label="Privacy Notice" style="display:none;">
     <div class="container cookie-inner">
       <p class="cookie-text" data-i18n="cookies.notice">
-        We use essential cookies to ensure our website works correctly. By continuing, you accept their use.
+        We use essential cookies to ensure our website works correctly.
       </p>
       <div class="cookie-actions">
         <button type="button" id="consent-decline-btn" class="btn btn-secondary cookie-btn" data-i18n="cookies.decline">Decline</button>
-        <button type="button" id="consent-accept-btn"  class="btn btn-primary cookie-btn"  data-i18n="cookies.accept">Accept</button>
+        <button type="button" id="consent-accept-btn"  class="btn btn-primary  cookie-btn" data-i18n="cookies.accept">Accept</button>
       </div>
     </div>
   </aside>
