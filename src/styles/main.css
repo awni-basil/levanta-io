@@ -64,6 +64,11 @@ body {
   display: flex;
   flex-direction: column;
   overflow-x: hidden;
+  /* Subtle grain texture for premium depth */
+  background-image: url('/assets/images/grain.jpg');
+  background-repeat: repeat;
+  background-size: 256px 256px;
+  background-blend-mode: overlay;
 }
 
 [dir="rtl"] {
@@ -159,62 +164,161 @@ input, select, textarea { font: inherit; color: inherit; }
 @media (max-width: 640px)  { .container { padding-inline: var(--sp-6); } }
 
 /* ========================================================================
-   5. BUTTONS
+   5. BUTTONS — Premium Redesign
    ======================================================================== */
+
+/*
+  Design principles:
+  - Primary: filled champagne, obsidian text, sharp 0px radius — refined, not rounded
+  - The label sweeps with a subtle overlay on hover, never just a flat color change
+  - Ghost/text CTA: thin underline that draws in from left on hover
+  - No border-radius on hero CTAs — that's what makes them feel expensive vs. generic
+*/
+
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  position: relative;
   gap: var(--sp-2);
   height: 44px;
   padding-inline: var(--sp-6);
-  font-size: 0.8125rem;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
   font-weight: 500;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   white-space: nowrap;
   border: 1px solid transparent;
-  border-radius: var(--r-sm);
-  transition: background-color var(--dur) var(--ease),
-              border-color var(--dur) var(--ease),
-              color var(--dur) var(--ease),
-              transform var(--dur) var(--ease);
+  border-radius: 0;
+  cursor: pointer;
+  overflow: hidden;
+  transition: color 260ms var(--ease),
+              border-color 260ms var(--ease);
   min-width: 44px;
 }
 [dir="rtl"] .btn { letter-spacing: 0; }
 
-.btn-lg { height: 52px; padding-inline: var(--sp-8); font-size: 0.875rem; }
-
+/* Primary: Champagne filled. Obsidian text. Sweep-invert on hover. */
 .btn-primary {
   background-color: var(--lv-champagne);
   color: var(--lv-obsidian);
   border-color: var(--lv-champagne);
 }
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--lv-obsidian);
+  transform: translateX(-101%);
+  transition: transform 320ms var(--ease);
+  z-index: 0;
+}
+.btn-primary:hover::after {
+  transform: translateX(0);
+}
 .btn-primary:hover {
-  background-color: var(--lv-champagne-mute);
-  border-color: var(--lv-champagne-mute);
-  transform: translateY(-1px);
+  color: var(--lv-champagne);
+  border-color: var(--lv-champagne);
+}
+.btn-primary span,
+.btn-primary { 
+  position: relative;
+  z-index: 1;
 }
 
+/* Large variant */
+.btn-lg {
+  height: 52px;
+  padding-inline: 40px;
+  font-size: 0.6875rem;
+  letter-spacing: 0.2em;
+}
+
+/* Nav CTA — slightly smaller, same sweep */
+.btn-nav {
+  height: 38px;
+  padding-inline: var(--sp-6);
+  font-size: 0.625rem;
+  letter-spacing: 0.18em;
+}
+
+/* Secondary: thin outline. Fill sweeps in on hover. */
 .btn-secondary {
   background-color: transparent;
   color: var(--lv-bone);
-  border-color: var(--lv-hairline);
+  border: 1px solid rgba(237, 234, 228, 0.25);
+}
+.btn-secondary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(237, 234, 228, 0.06);
+  transform: translateX(-101%);
+  transition: transform 300ms var(--ease);
+  z-index: 0;
+}
+.btn-secondary:hover::after {
+  transform: translateX(0);
 }
 .btn-secondary:hover {
-  border-color: var(--lv-pewter);
-  transform: translateY(-1px);
+  border-color: rgba(237, 234, 228, 0.5);
+  color: var(--lv-bone);
 }
+.btn-secondary span { position: relative; z-index: 1; }
 
+/* Ghost / Text link style — underline draws in from left */
 .btn-ghost {
   background-color: transparent;
   color: var(--lv-pewter);
-  border-color: transparent;
+  border: none;
+  border-radius: 0;
+  padding-inline: 0;
+  height: auto;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  position: relative;
+  overflow: visible;
+}
+.btn-ghost::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--lv-champagne);
+  transition: width 280ms var(--ease);
 }
 .btn-ghost:hover {
-  color: var(--lv-bone);
-  border-color: var(--lv-hairline);
+  color: var(--lv-champagne);
 }
+.btn-ghost:hover::after {
+  width: 100%;
+}
+
+/* Arrow suffix that moves right on hover */
+.btn-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.6875rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--lv-pewter);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: color 260ms var(--ease);
+}
+.btn-arrow .arrow {
+  display: inline-block;
+  transition: transform 260ms var(--ease);
+  font-style: normal;
+}
+.btn-arrow:hover { color: var(--lv-champagne); }
+.btn-arrow:hover .arrow { transform: translateX(5px); }
 
 /* ========================================================================
    6. FORM
@@ -265,7 +369,17 @@ input, select, textarea { font: inherit; color: inherit; }
   height: 68px;
 }
 .brand-anchor { display: inline-flex; align-items: center; }
-.brand-logo-img { height: 28px; width: auto; }
+
+/* Logo: withbackground.png is the real logo (cream on black).
+   We crop to just the wordmark area and constrain the height.
+   object-position pushes to centre where the wordmark is. */
+.brand-logo-img {
+  height: 22px;
+  width: auto;
+  object-fit: cover;
+  /* Boost brightness slightly so it reads well against the slightly lighter nav */
+  filter: brightness(1.05);
+}
 
 .nav-menu {
   display: flex;
@@ -395,18 +509,26 @@ input, select, textarea { font: inherit; color: inherit; }
 .hero-content { display: flex; flex-direction: column; gap: var(--sp-6); }
 .hero-headline { max-width: 600px; }
 .hero-sub { max-width: 500px; }
-.hero-actions { display: flex; gap: var(--sp-4); flex-wrap: wrap; margin-top: var(--sp-2); }
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  flex-wrap: wrap;
+  margin-top: var(--sp-4);
+}
 
 .hero-visual {
   display: flex;
   align-items: center;
   justify-content: flex-end;
 }
+
+/* Use the background logo as a large atmospheric watermark */
 .hero-mark {
   width: 100%;
-  max-width: 420px;
-  opacity: 0.07;
-  filter: invert(1) brightness(2);
+  max-width: 500px;
+  opacity: 0.055;
+  /* No filter needed — already bone on obsidian */
 }
 
 @media (max-width: 860px) {

@@ -81,12 +81,13 @@
   <header class="site-header" role="banner">
     <div class="container nav-wrapper">
       <a href="index.html" class="brand-anchor" aria-label="Levanta Home">
+        <!-- Use the dark-background logo — cream wordmark on obsidian -->
         <img
-          src="assets/images/brand/levanta-logo-withnobackground.png"
+          src="assets/images/brand/levanta-logo-withbackground.png"
           alt="Levanta"
           class="brand-logo-img"
-          width="120"
-          height="36"
+          width="160"
+          height="48"
           fetchpriority="high"
         />
       </a>
@@ -103,7 +104,7 @@
           <button type="button" class="lang-btn" data-lang-btn="ar" aria-pressed="false">ع</button>
           <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="false">TR</button>
         </div>
-        <button type="button" class="btn btn-primary" id="nav-cta" data-open-contact data-i18n="nav.cta">
+        <button type="button" class="btn btn-primary btn-nav" id="nav-cta" data-open-contact data-i18n="nav.cta">
           Get in Touch
         </button>
       </div>
@@ -146,18 +147,19 @@
             <button type="button" class="btn btn-primary btn-lg" data-open-contact data-i18n="hero.cta">
               Start a Conversation
             </button>
-            <a href="#services" class="btn btn-ghost btn-lg" data-i18n="hero.secondary">
-              Our Services
-            </a>
+            <button type="button" class="btn-arrow" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" data-i18n="hero.secondary">
+              Our Services <i class="arrow">→</i>
+            </button>
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
+          <!-- Background logo used as oversized atmospheric watermark -->
           <img
-            src="assets/images/brand/levanta-logo-withnobackground.png"
+            src="assets/images/brand/levanta-logo-withbackground.png"
             alt=""
             class="hero-mark"
-            width="480"
-            height="480"
+            width="500"
+            height="300"
           />
         </div>
       </div>
