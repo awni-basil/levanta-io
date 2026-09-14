@@ -50,25 +50,25 @@ export const en = {
     web: {
       badge: "Web Platforms",
       title: "Custom Web Development",
-      desc: "High-performance websites, client portals, and web applications built from the ground up. Fast, scalable, and 100% yours — no Shopify fees, no WordPress headaches.",
+      desc: "Your own website or web app — built exactly the way you need it, loads fast, and belongs to you completely. No monthly fees to any platform, no limits on what it can do.",
       cta: "Inquire About Web"
     },
     mobile: {
       badge: "iOS & Android",
       title: "Mobile Apps",
-      desc: "Cross-platform mobile apps for iOS and Android. Smooth, fast, and built for real-world use — with offline sync, push notifications, and in-app payments.",
+      desc: "An app your customers can download on their phones — iPhone or Android. We handle everything from design to launch, so you can focus on your business.",
       cta: "Inquire About Mobile"
     },
     automation: {
       badge: "Business Automation",
-      title: "Workflow Automation",
-      desc: "We connect your tools — CRM, WhatsApp, email, invoicing, inventory — so they work together automatically. Save 20+ hours per week without hiring extra staff.",
+      title: "Business Automation",
+      desc: "We make your tools talk to each other — your WhatsApp, email, customer list, and invoices — so routine tasks happen on their own. Your team stops doing the same thing over and over.",
       cta: "Inquire About Automation"
     },
     ai: {
       badge: "AI Assistants",
-      title: "AI Chatbots & Agents",
-      desc: "Custom AI assistants trained on your business data. They answer customer questions, qualify leads, and book appointments on WhatsApp and your website — 24 hours a day, 7 days a week.",
+      title: "AI Assistants",
+      desc: "A smart assistant that talks to your customers on WhatsApp and your website — answering questions, taking inquiries, and booking appointments — day and night, even when you're not there.",
       cta: "Inquire About AI"
     }
   },

@@ -288,41 +288,41 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const DOMAIN_FEATURES = {
     web: [
-      { id: 'nextjs',     label: 'Next.js 15 & React Frontend' },
-      { id: 'auth',       label: 'User Auth & Role Control' },
-      { id: 'db',         label: 'PostgreSQL / Supabase Database' },
-      { id: 'payments',   label: 'Stripe / Multi-Currency Checkout' },
-      { id: 'cms',        label: 'Headless CMS Integration' },
-      { id: 'i18n',       label: 'Multi-Language (AR / EN / TR)' },
-      { id: 'cdn',        label: 'Cloudflare Edge Caching & WAF' },
-      { id: 'custom_api', label: 'Custom REST / GraphQL Backend' }
+      { id: 'nextjs',     label: 'Customer Login & User Accounts' },
+      { id: 'auth',       label: 'Multiple Staff Roles & Permissions' },
+      { id: 'db',         label: 'Store & Search Large Amounts of Data' },
+      { id: 'payments',   label: 'Accept Payments Online' },
+      { id: 'cms',        label: 'Easy Content Management (Edit Without Coding)' },
+      { id: 'i18n',       label: 'Arabic, English & Turkish' },
+      { id: 'cdn',        label: 'Loads Fast in All Countries' },
+      { id: 'custom_api', label: 'Connect to Other Services & Apps' }
     ],
     mobile: [
-      { id: 'cross',      label: 'Unified iOS & Android Codebase' },
-      { id: 'offline',    label: 'Offline-First SQLite Cache' },
-      { id: 'push',       label: 'Push Notification Pipeline' },
-      { id: 'biometrics', label: 'FaceID & Biometric Auth' },
-      { id: 'inapp',      label: 'In-App Purchases & Subscriptions' },
-      { id: 'store',      label: 'App Store & Google Play Release' },
-      { id: 'maps',       label: 'Geolocation & Real-Time Tracking' }
+      { id: 'cross',      label: 'Works on iPhone & Android' },
+      { id: 'offline',    label: 'Works Without Internet' },
+      { id: 'push',       label: 'Send Notifications to Customers' },
+      { id: 'biometrics', label: 'Face ID & Fingerprint Login' },
+      { id: 'inapp',      label: 'Accept Payments Inside the App' },
+      { id: 'store',      label: 'Published on App Store & Google Play' },
+      { id: 'maps',       label: 'Live Location & Delivery Tracking' }
     ],
     automation: [
-      { id: 'n8n_host',   label: 'Self-Hosted n8n Instance' },
-      { id: 'crm_sync',   label: 'HubSpot / Salesforce / Zoho Sync' },
-      { id: 'webhooks',   label: 'Custom Webhook Event Processors' },
-      { id: 'invoicing',  label: 'Automated Billing & Invoicing' },
-      { id: 'retries',    label: 'Error Alerting & Auto-Retry Logic' },
-      { id: 'sheets',     label: 'Real-time Google Sheets Sync' },
-      { id: 'erp',        label: 'Custom ERP / Inventory Orchestration' }
+      { id: 'n8n_host',   label: 'Automation Runs on Your Own Server' },
+      { id: 'crm_sync',   label: 'Sync with Your Customer Database' },
+      { id: 'webhooks',   label: 'Trigger Actions When Something Happens' },
+      { id: 'invoicing',  label: 'Automatic Invoicing & Billing' },
+      { id: 'retries',    label: 'Alerts When Something Goes Wrong' },
+      { id: 'sheets',     label: 'Auto-Update Your Spreadsheets' },
+      { id: 'erp',        label: 'Connect Inventory & Warehouse' }
     ],
     ai: [
-      { id: 'rag',           label: 'Custom RAG (Company Knowledge Base)' },
-      { id: 'whatsapp',      label: 'Official WhatsApp Business Cloud API' },
-      { id: 'web_widget',    label: 'Embedded Web AI Agent' },
-      { id: 'lead_triage',   label: '24/7 Lead Qualification Bot' },
-      { id: 'calendar',      label: 'Autonomous Meeting Scheduling' },
-      { id: 'human_handoff', label: 'Instant Human Agent Escalation' },
-      { id: 'crm_log',       label: 'Automatic CRM Conversation Logging' }
+      { id: 'rag',           label: 'Trained on Your Own Products & Info' },
+      { id: 'whatsapp',      label: 'Replies on WhatsApp' },
+      { id: 'web_widget',    label: 'Chat Widget on Your Website' },
+      { id: 'lead_triage',   label: 'Captures Customer Details 24/7' },
+      { id: 'calendar',      label: 'Books Appointments Automatically' },
+      { id: 'human_handoff', label: 'Passes to a Real Person When Needed' },
+      { id: 'crm_log',       label: 'Saves Every Conversation Automatically' }
     ]
   };
 
@@ -352,43 +352,40 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     const count = activeFeatures.size;
-    let tierName = 'Agile Fast-Track MVP';
+    let tierName = 'Quick Launch';
     let timeline = '2 – 3 Weeks';
-    let target   = 'Cloudflare Edge / Vercel';
+    let target   = 'Fully Set Up';
 
     if (currentDomain === 'mobile') {
-      target = 'Apple App Store & Google Play';
       if (count > 4) {
-        tierName = 'Enterprise Mobile App';
+        tierName = 'Full-Featured App';
         timeline = '4 – 6 Weeks';
       } else {
-        tierName = 'Production Mobile Launch';
+        tierName = 'App Launch Ready';
         timeline = '3 – 4 Weeks';
       }
     } else if (currentDomain === 'automation') {
-      target = 'Self-Hosted Docker / VPS';
       if (count > 4) {
-        tierName = 'Enterprise Operations Engine';
+        tierName = 'Full Business Automation';
         timeline = '2 – 3 Weeks';
       } else {
-        tierName = 'Targeted Automation Sprints';
+        tierName = 'Focused Automation';
         timeline = '1 – 2 Weeks';
       }
     } else if (currentDomain === 'ai') {
-      target = 'Meta Cloud API + Pinecone';
       if (count > 4) {
-        tierName = 'Autonomous Enterprise AI System';
+        tierName = 'Full AI System';
         timeline = '3 – 4 Weeks';
       } else {
-        tierName = 'Intelligent AI Agent MVP';
+        tierName = 'AI Assistant Launch';
         timeline = '2 – 3 Weeks';
       }
     } else {
       if (count > 5) {
-        tierName = 'Full-Scale Enterprise Platform';
+        tierName = 'Complete Web Platform';
         timeline = '4 – 6 Weeks';
       } else {
-        tierName = 'Agile Custom Web Platform';
+        tierName = 'Custom Website';
         timeline = '2 – 4 Weeks';
       }
     }

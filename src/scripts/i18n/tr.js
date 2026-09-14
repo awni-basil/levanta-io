@@ -49,26 +49,26 @@ export const tr = {
     title: "Hizmetlerimiz",
     web: {
       badge: "Web Platformları",
-      title: "Özel Web Geliştirme",
-      desc: "Sıfırdan inşa edilmiş yüksek performanslı web siteleri, müşteri portalları ve web uygulamaları. Hızlı, ölçeklenebilir ve tamamen size ait — Shopify ücreti yok, WordPress karmaşası yok.",
+      title: "Özel Web Siteniz",
+      desc: "Tam olarak istediğiniz gibi yapılmış, hızlı yüklenen ve tamamen size ait web siteniz veya web uygulamanız. Herhangi bir platforma aylık ücret yok, yapabileceklerinizde sınır yok.",
       cta: "Web Hizmetleri Hakkında Bilgi Alın"
     },
     mobile: {
-      badge: "iOS ve Android",
+      badge: "iPhone ve Android",
       title: "Mobil Uygulamalar",
-      desc: "iOS ve Android için çapraz platform mobil uygulamalar. Gerçek kullanım için tasarlanmış — çevrimdışı senkronizasyon, anlık bildirimler ve uygulama içi ödeme ile.",
+      desc: "Müşterilerinizin telefonlarına indirebileceği bir uygulama — iPhone veya Android. Tasarımdan uygulama mağazasına kadar her şeyi biz hallederiz, siz işinize odaklanırsınız.",
       cta: "Mobil Uygulama Hakkında Bilgi Alın"
     },
     automation: {
       badge: "İş Otomasyonu",
-      title: "İş Akışı Otomasyonu",
-      desc: "Araçlarınızı — CRM, WhatsApp, e-posta, faturalama, stok — otomatik çalışacak şekilde birbirine bağlıyoruz. Ek personel almadan haftada 20+ saat kazanın.",
+      title: "İş Otomasyonu",
+      desc: "WhatsApp, e-posta, müşteri listeniz ve faturalarınızın birbirleriyle konuşmasını sağlarız — böylece rutin işler kendiliğinden olur. Ekibiniz aynı şeyi tekrar tekrar yapmaktan kurtulur.",
       cta: "Otomasyon Hakkında Bilgi Alın"
     },
     ai: {
       badge: "Yapay Zeka Asistanları",
-      title: "Yapay Zeka Chatbotları ve Ajanları",
-      desc: "İşletme verilerinizle eğitilmiş özel yapay zeka asistanları. WhatsApp ve web siteniz üzerinden müşteri sorularını yanıtlar, satış fırsatlarını değerlendirir ve randevu alır — günde 24 saat, haftada 7 gün.",
+      title: "Akıllı Asistan",
+      desc: "WhatsApp ve web sitenizde müşterilerinizle konuşan akıllı bir asistan — sorularını yanıtlar, talepleri alır ve randevu ayarlar — gece gündüz, siz olmadığınızda bile.",
       cta: "Yapay Zeka Hakkında Bilgi Alın"
     }
   },
