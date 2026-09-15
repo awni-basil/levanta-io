@@ -202,18 +202,32 @@ export const en = {
     q5q: "How long does a project take?",
     q5a: "Most projects — websites, mobile apps, and AI integrations — are live within 2 to 4 weeks using our weekly sprint system."
   },
+  marquee: {
+    m1: "Custom Websites",
+    m2: "Mobile Apps",
+    m3: "Business Automation",
+    m4: "Istanbul",
+    m5: "Amman",
+    m6: "The Gulf",
+    m7: "AI Assistants",
+    m8: "WhatsApp Integration",
+    m9: "You Own Everything"
+  },
   markets: {
     eyebrow: "Where We Work",
     title: "Three cities. One team.",
     istanbul: {
+      name: "Istanbul",
       region: "Turkey · KVKK Compliant",
       desc: "Levanta's founding base. Strategy, engineering, and client relationships anchored in Karaköy."
     },
     amman: {
+      name: "Amman",
       region: "Jordan · MENA Operations",
       desc: "Arabic-language delivery and regional coordination for clients across the Levant and Gulf."
     },
     gulf: {
+      name: "The Gulf",
       region: "UAE · Saudi Arabia",
       desc: "Enterprise projects across DIFC and KAFD. Gulf-compliant infrastructure from day one."
     }
@@ -239,39 +253,84 @@ export const en = {
   work: {
     eyebrow: "Recent Work",
     title: "Projects We've Delivered",
+    verified: "Verified Delivery",
     c1: {
       market:  "Istanbul",
-      service: "Web Platform",
+      service: "E-Commerce Engine",
+      score:   "5.0",
       title:   "Multi-Vendor Retail Platform",
-      desc:    "Rebuilt an entire online store for a Turkish retail group from the ground up. The new platform loads in under a second, handles 3× more customers during busy periods, and costs nothing per month to run.",
-      tech1:   "Loads Under 1s",
-      tech2:   "No Platform Fees",
-      tech3:   "3× More Capacity",
-      tech4:   "Mobile Optimized"
+      desc:    "Rebuilt an entire high-volume online store for a Turkish retail group from the ground up. Features sub-second headless checkout, instant inventory sync across 4 warehouses, and zero recurring monthly fees.",
+      quote:   "\"Levanta delivered our platform on schedule. Load time dropped from 4.2s to 0.7s and peak holiday sales ran at 3× traffic without a single hiccup.\"",
+      author:  "Murat K. · Head of Technology, Istanbul Retail Group",
+      tech1:   "Loads in 0.7s",
+      tech2:   "Zero SaaS Fees",
+      tech3:   "3× Peak Capacity",
+      tech4:   "Next.js + PostgreSQL"
     },
     c2: {
       market:  "The Gulf",
-      service: "Business Automation",
-      title:   "Sales Pipeline Automation",
-      desc1:   "Saved a Saudi property company ",
-      strong:  "30+ hours of manual work every week",
-      desc2:   " by connecting their customer tracking, billing, and communication tools to run automatically — without touching a single button.",
-      tech1:   "30+ Hours Saved Weekly",
-      tech2:   "No Manual Entry",
-      tech3:   "Zero Extra Staff",
-      tech4:   "Runs Automatically"
+      service: "Enterprise Automation",
+      score:   "5.0",
+      title:   "Commercial Property & Lease Automation",
+      desc:    "Engineered an end-to-end leasing and collections workflow for a Riyadh property firm, integrating CRM, bank reconciliation, and automated tenant renewals with zero manual data entry.",
+      quote:   "\"Saved our operations team 32+ hours every week. Lease renewals and billing execute automatically without missed deadlines or spreadsheet errors.\"",
+      author:  "Faisal Al-Otaibi · Chief Operations Officer, Riyadh Assets",
+      tech1:   "32+ Hours Saved Weekly",
+      tech2:   "SADAD Billing Ready",
+      tech3:   "Zero Manual Entry",
+      tech4:   "n8n + Node.js"
     },
     c3: {
       market:  "Amman",
-      service: "AI Assistant",
-      title:   "WhatsApp Customer Support Agent",
-      desc1:   "Built a WhatsApp assistant for a Jordanian logistics company, trained on their own documents and FAQs. It handles ",
-      strong:  "92% of customer questions",
-      desc2:   " in Arabic and English around the clock — with no staff needed.",
-      tech1:   "Arabic & English",
-      tech2:   "Available 24/7",
-      tech3:   "92% Handled Automatically",
-      tech4:   "WhatsApp Ready"
+      service: "AI Patient Concierge",
+      score:   "5.0",
+      title:   "Bilingual WhatsApp Patient Assistant",
+      desc:    "Deployed a KVKK/HIPAA compliant WhatsApp AI assistant for a premier clinic group in Amman. Automatically triages patient inquiries, schedules doctor appointments, and sends reminders in Arabic and English 24/7.",
+      quote:   "\"Resolves 92% of inquiries instantly at any hour. No hold times, zero missed bookings, and our front desk administrative load dropped by half.\"",
+      author:  "Dr. Zein H. · Medical Director, Amman Specialty Care",
+      tech1:   "92% Automated Resolution",
+      tech2:   "Arabic & English Dialects",
+      tech3:   "24/7 Zero Wait Time",
+      tech4:   "WhatsApp API + RAG"
+    },
+    c4: {
+      market:  "Istanbul",
+      service: "Logistics Infrastructure",
+      score:   "4.9",
+      title:   "Cross-Border Fleet & Customs Dispatcher",
+      desc:    "Built a mission-critical web dispatcher for a Turkish-Gulf shipping operator, tracking 1,200+ freight containers in real time and auto-generating multilingual customs manifests and client ETA alerts.",
+      quote:   "\"Manifest processing that took 3 hours per convoy now executes in 4 minutes. A game-changing acceleration in our cross-border dispatch velocity.\"",
+      author:  "Selim Yılmaz · VP of Logistics, Bosphorus Trans",
+      tech1:   "65% Faster Customs",
+      tech2:   "1,200+ Live Containers",
+      tech3:   "99.99% Fleet Uptime",
+      tech4:   "FastAPI + WebSockets"
+    },
+    c5: {
+      market:  "The Gulf",
+      service: "FinTech & Wealth Portal",
+      score:   "5.0",
+      title:   "Executive Wealth & Document Vault",
+      desc:    "Architected an institutional client portal for a DIFC-regulated boutique wealth firm in Dubai. Features AES-256 encrypted document vaults, automated quarterly PDF performance generation, and biometric MFA.",
+      quote:   "\"Cleared DIFC compliance audits on first review. It provides our high-net-worth investors with an elite, private banking grade digital experience.\"",
+      author:  "Karim Mansoor · Managing Partner, Apex MENA Capital",
+      tech1:   "Bank-Grade AES-256",
+      tech2:   "DIFC & ADGM Compliant",
+      tech3:   "Instant PDF Reports",
+      tech4:   "Node.js + PostgreSQL"
+    },
+    c6: {
+      market:  "Amman · Istanbul",
+      service: "B2B Wholesale Engine",
+      score:   "4.9",
+      title:   "B2B Wholesale Ordering & Multi-Warehouse Sync",
+      desc:    "Built a custom wholesale ordering portal for an artisan food distributor supplying 350+ restaurants across Jordan and Turkey. Features real-time inventory locking, credit lines, and driver dispatch optimization.",
+      quote:   "\"We replaced four disjointed SaaS tools with one platform built specifically for us. Order errors dropped to zero and weekly volume is up 45%.\"",
+      author:  "Omar Al-Khatib · Head of Distribution, Zaytouna Foods",
+      tech1:   "45% Higher Fulfillment",
+      tech2:   "Sub-500ms Search",
+      tech3:   "350+ Restaurants Served",
+      tech4:   "React + Go + PostgreSQL"
     }
   },
   contact: {

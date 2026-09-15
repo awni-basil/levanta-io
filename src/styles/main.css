@@ -6,22 +6,40 @@
    1. TOKENS
    ════════════════════════════════════════════════════════════════ */
 :root {
-  --bg:      #000000;
-  --surface: #111111;
-  --raised:  #1c1c1e;
-  --line:    #2a2a2a;
-  --line-lt: #383838;
+  /* Surface & Canvas: Deep Obsidian / Midnight Slate (Replaces flat black scam look) */
+  --bg:          #080b11;
+  --surface:     #0d1424;
+  --raised:      #121d33;
+  --raised-hover:#192744;
+  --line:        rgba(255, 255, 255, 0.08);
+  --line-lt:     rgba(255, 255, 255, 0.16);
 
-  --text-1: #f5f5f7;
-  --text-2: #86868b;
-  --text-3: #48484a;
+  /* Typography: Ultra-clean ice white and cool readable slates */
+  --text-1: #f8fafc;
+  --text-2: #94a3b8;
+  --text-3: #64748b;
 
-  --gold:    #C9A96E;
-  --gold-lt: #E2C899;
-  --gold-dk: #7A5F30;
+  /* Primary Accent: Electric Cobalt / Sapphire (Legitimate enterprise engineering look) */
+  --accent:        #3b82f6;
+  --accent-lt:     #60a5fa;
+  --accent-dk:     #1d4ed8;
+  --accent-glow:   rgba(59, 130, 246, 0.28);
+  --accent-subtle: rgba(59, 130, 246, 0.12);
 
-  --ok:  #5DA882;
-  --err: #C9605A;
+  /* Legacy aliases mapped to our refined accent palette */
+  --gold:    var(--accent);
+  --gold-lt: var(--accent-lt);
+  --gold-dk: var(--accent-dk);
+
+  /* Authentic Ratings & Trust Signals (Warm luminous amber for stars) */
+  --star:        #f59e0b;
+  --star-lt:     #fbbf24;
+  --star-glow:   rgba(245, 158, 11, 0.3);
+
+  /* Status Colors */
+  --ok:          #10b981;
+  --ok-subtle:   rgba(16, 185, 129, 0.14);
+  --err:         #ef4444;
 
   --serif: 'Cormorant Garamond', Georgia, serif;
   --sans:  'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -80,7 +98,7 @@ input, select, textarea { font: inherit; color: inherit; }
 .page-intro {
   position: fixed;
   inset: 0;
-  background: #050607;
+  background: var(--bg);
   z-index: 99990;
   display: flex;
   align-items: center;
@@ -292,44 +310,41 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: rgba(2
 }
 [dir="rtl"] .btn { letter-spacing: 0; }
 
-/* ── Primary CTA: Solid Radiant Gold Luster ──
-   Text is obsidian-black for 100% crisp readability.
-   Hover brightens to luminous champagne with elevated ambient bloom. */
+/* ── Primary CTA: Modern Electric Cobalt / Sapphire ──
+   Crisp white text with subtle luminous bloom for high credibility. */
 .btn-primary {
-  background: linear-gradient(135deg, #DFCA97 0%, #C9A96E 50%, #B89255 100%);
-  color: #08090A !important;
-  border-color: rgba(255, 255, 255, 0.3);
-  box-shadow: 0 4px 18px rgba(201, 169, 110, 0.25);
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 55%, #1d4ed8 100%);
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 18px rgba(37, 99, 235, 0.35);
 }
 .btn-primary:hover {
-  background: linear-gradient(135deg, #FAF0D6 0%, #DFCA97 50%, #C9A96E 100%);
-  color: #000000 !important;
-  border-color: rgba(255, 255, 255, 0.5);
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 55%, #2563eb 100%);
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.45);
   transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(201, 169, 110, 0.45);
+  box-shadow: 0 8px 28px rgba(59, 130, 246, 0.5);
 }
 .btn-primary:active {
   transform: translateY(0);
-  box-shadow: 0 2px 10px rgba(201, 169, 110, 0.25);
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.25);
 }
 
-/* ── Secondary CTA: Obsidian Glass with Gold Filigree ──
-   Translucent smoked glass with gold border.
-   Hover warms the glass with subtle gold glow and crisp white text. */
+/* ── Secondary CTA: Frosted Glass with Clean Contrast ── */
 .btn-secondary {
   background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  color: #DFCA97 !important;
-  border-color: rgba(201, 169, 110, 0.35);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  color: var(--text-1) !important;
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
 }
 .btn-secondary:hover {
-  background: rgba(201, 169, 110, 0.12);
-  color: #FFFFFF !important;
-  border-color: var(--gold);
+  background: rgba(59, 130, 246, 0.1);
+  color: #ffffff !important;
+  border-color: rgba(59, 130, 246, 0.4);
   transform: translateY(-2px);
-  box-shadow: 0 6px 22px rgba(201, 169, 110, 0.2);
+  box-shadow: 0 6px 22px rgba(59, 130, 246, 0.2);
 }
 .btn-secondary:active {
   transform: translateY(0);
@@ -437,7 +452,7 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: rgba(2
   top: 0;
   z-index: 200;
   border-bottom: 1px solid var(--line);
-  background: rgba(0, 0, 0, 0.92);
+  background: rgba(8, 11, 17, 0.88);
   backdrop-filter: blur(24px) saturate(140%);
   -webkit-backdrop-filter: blur(24px) saturate(140%);
 }
@@ -513,8 +528,8 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: rgba(2
 }
 .lang-btn:hover { color: var(--text-1); }
 .lang-btn.active {
-  background: var(--gold);
-  color: #08090A;
+  background: var(--accent);
+  color: #ffffff;
   font-weight: 600;
 }
 
@@ -948,7 +963,7 @@ body.intro-done .hero-actions {
   position: absolute;
   bottom: 0; left: 0;
   width: 0; height: 1px;
-  background: rgba(255, 255, 255, 0.2);
+  background: var(--accent);
   transition: width var(--slow) var(--ease);
 }
 .market-card:hover { background: var(--surface); }
@@ -1018,13 +1033,13 @@ body.intro-done .hero-actions {
   user-select: none;
 }
 .service-chip:hover {
-  border-color: rgba(201, 169, 110, 0.4);
+  border-color: rgba(59, 130, 246, 0.4);
   color: var(--text-1);
 }
 .service-chip.active {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: #080909;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
   font-weight: 600;
 }
 
@@ -1040,10 +1055,10 @@ body.intro-done .hero-actions {
     left: 16px;
     right: 16px;
     z-index: 150;
-    background: rgba(14, 15, 17, 0.92);
+    background: rgba(13, 20, 36, 0.94);
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
-    border: 1px solid rgba(201, 169, 110, 0.35);
+    border: 1px solid rgba(59, 130, 246, 0.35);
     border-radius: 9999px;
     padding: 8px 12px;
     align-items: center;
@@ -1630,14 +1645,14 @@ body.intro-done .hero-actions {
 
 .testimonial-card {
   position: relative;
-  background: var(--bg);
+  background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 36px 32px 32px;
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  transition: border-color var(--mid) var(--ease);
+  gap: 20px;
+  transition: border-color var(--mid) var(--ease), transform var(--mid) var(--ease), box-shadow var(--mid) var(--ease);
 }
 
 .testimonial-card::before {
@@ -1653,9 +1668,22 @@ body.intro-done .hero-actions {
   pointer-events: none;
   user-select: none;
 }
+[dir="rtl"] .testimonial-card::before {
+  left: auto;
+  right: 24px;
+}
+
+.testimonial-stars {
+  color: var(--star);
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  line-height: 1;
+}
 
 .testimonial-card:hover {
-  border-color: rgba(255, 255, 255, 0.12);
+  border-color: rgba(59, 130, 246, 0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
 }
 
 .testimonial-quote {
@@ -1720,13 +1748,13 @@ body.intro-done .hero-actions {
   position: relative;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 32px 28px;
   display: flex;
   flex-direction: column;
   gap: 16px;
   overflow: hidden;
-  transition: border-color var(--mid) var(--ease), transform var(--mid) var(--ease);
+  transition: border-color var(--mid) var(--ease), transform var(--mid) var(--ease), box-shadow var(--mid) var(--ease);
 }
 
 .work-card::after {
@@ -1735,14 +1763,15 @@ body.intro-done .hero-actions {
   bottom: 0;
   left: 0;
   width: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
   transition: width var(--slow) var(--ease);
 }
 
 .work-card:hover {
-  border-color: rgba(255, 255, 255, 0.12);
-  transform: translateY(-3px);
+  border-color: rgba(59, 130, 246, 0.35);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.6), 0 0 24px rgba(59, 130, 246, 0.1);
 }
 
 .work-card:hover::after {
@@ -1750,6 +1779,14 @@ body.intro-done .hero-actions {
 }
 
 .work-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.work-card-meta {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1764,7 +1801,7 @@ body.intro-done .hero-actions {
   color: var(--text-1);
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid var(--line);
-  padding: 3px 9px;
+  padding: 3px 10px;
   border-radius: 9999px;
 }
 
@@ -1772,30 +1809,115 @@ body.intro-done .hero-actions {
   font-size: 0.6875rem;
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--text-3);
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--line);
-  padding: 3px 9px;
+  letter-spacing: 0.08em;
+  color: var(--accent-lt);
+  background: var(--accent-subtle);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  padding: 3px 10px;
   border-radius: 9999px;
+}
+
+/* Star Rating & Verified Pill */
+.work-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.work-rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.24);
+  padding: 3px 8px;
+  border-radius: 9999px;
+}
+
+.work-stars {
+  color: var(--star);
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.work-rating-score {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--star-lt);
+  line-height: 1;
+}
+
+.work-verified-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ok);
+  background: var(--ok-subtle);
+  border: 1px solid rgba(16, 185, 129, 0.24);
+  padding: 3px 8px;
+  border-radius: 9999px;
+}
+
+.work-verified-pill::before {
+  content: '✓';
+  font-weight: 700;
 }
 
 .work-card-title {
   font-family: var(--serif);
-  font-size: 1.35rem;
+  font-size: 1.4rem;
   font-weight: 400;
   color: var(--text-1);
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .work-card-desc {
   font-size: 0.875rem;
   color: var(--text-2);
   line-height: 1.65;
-  flex-grow: 1;
 }
 
 .work-card-desc strong {
+  color: var(--text-1);
+  font-weight: 500;
+}
+
+/* Client Quote Snippet */
+.work-client-quote {
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 2px solid var(--accent);
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.8125rem;
+  color: var(--text-2);
+  line-height: 1.5;
+  margin-top: 4px;
+}
+[dir="rtl"] .work-client-quote {
+  border-left: none;
+  border-right: 2px solid var(--accent);
+  border-radius: 6px 0 0 6px;
+}
+
+.work-client-quote-text {
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+.work-client-author {
+  font-size: 0.6875rem;
+  color: var(--text-3);
+  font-style: normal;
+  display: block;
+}
+
+.work-client-author strong {
   color: var(--text-1);
   font-weight: 500;
 }

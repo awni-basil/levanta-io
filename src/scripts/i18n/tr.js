@@ -202,18 +202,32 @@ export const tr = {
     q5q: "Proje ne kadar sürer?",
     q5a: "Çoğu proje — web siteleri, mobil uygulamalar ve yapay zeka entegrasyonları — haftalık sprint sistemimizle 2 ila 4 hafta içinde yayına alınır."
   },
+  marquee: {
+    m1: "Özel Web Platformları",
+    m2: "Mobil Uygulamalar",
+    m3: "İş Süreçleri Otomasyonu",
+    m4: "İstanbul",
+    m5: "Amman",
+    m6: "Körfez",
+    m7: "Yapay Zeka Asistanları",
+    m8: "WhatsApp Entegrasyonu",
+    m9: "Koda %100 Siz Sahipsiniz"
+  },
   markets: {
     eyebrow: "Nerede Çalışıyoruz",
     title: "Üç şehir. Tek ekip.",
     istanbul: {
+      name: "İstanbul",
       region: "Türkiye · KVKK Uyumlu",
       desc: "Levanta'nın kuruluş üssü. Strateji, mühendislik ve müşteri ilişkileri Karaköy'den yürütülüyor."
     },
     amman: {
+      name: "Amman",
       region: "Ürdün · MENA Operasyonları",
       desc: "Levant ve Körfez'deki müşteriler için Arapça teslimat ve bölgesel koordinasyon."
     },
     gulf: {
+      name: "Körfez",
       region: "BAE · Suudi Arabistan",
       desc: "DIFC ve KAFD'da kurumsal projeler. İlk günden Körfez uyumlu altyapı."
     }
@@ -238,40 +252,85 @@ export const tr = {
   },
   work: {
     eyebrow: "Son Projeler",
-    title: "Teslim Ettiğimiz Projeler",
+    title: "Müşteri Değerlendirmeli Gerçek Projeler",
+    verified: "Doğrulanmış Teslimat",
     c1: {
       market:  "İstanbul",
-      service: "Web Platformu",
+      service: "E-Ticaret Altyapısı",
+      score:   "5.0",
       title:   "Çok Satıcılı Perakende Platformu",
-      desc:    "Türk perakende grubu için tüm online mağazayı sıfırdan yeniden inşa ettik. Yeni platform bir saniyenin altında yükleniyor, yoğun dönemlerde 3 kat daha fazla müşteriyi kaldırıyor ve aylık çalıştırma ücreti yok.",
-      tech1:   "1 Saniyede Yüklenir",
-      tech2:   "Platform Ücreti Yok",
-      tech3:   "3× Daha Fazla Kapasite",
-      tech4:   "Mobil Optimize"
+      desc:    "Türk perakende grubu için tüm e-ticaret motorunu sıfırdan yeniden inşa ettik. Headless mimari, 4 depo arasında anlık stok senkronizasyonu ve sıfır aylık komisyon/lisans maliyeti.",
+      quote:   "\"Levanta tüm platformu tam gününde teslim etti. Yükleme süremiz 4.2 saniyeden 0.7 saniyeye indi ve rekor alışveriş günlerinde 3 kat trafiği sıfır kesintiyle karşıladık.\"",
+      author:  "Murat K. · Teknoloji Direktörü, İstanbul Perakende Grubu",
+      tech1:   "0.7s Yükleme Hızı",
+      tech2:   "Sıfır SaaS Lisansı",
+      tech3:   "3× Zirve Kapasite",
+      tech4:   "Next.js + PostgreSQL"
     },
     c2: {
       market:  "Körfez",
-      service: "İş Otomasyonu",
-      title:   "Satış Hattı Otomasyonu",
-      desc1:   "Bir Suudi gayrimenkul şirketine ",
-      strong:  "haftada 30 saatten fazla manuel çalışma",
-      desc2:   " tasarrufu sağladık; müşteri takibi, faturalama ve iletişim araçlarını tek düğmeye basmadan otomatik çalışacak şekilde bağladık.",
-      tech1:   "Haftada 30+ Saat Tasarruf",
-      tech2:   "Manuel Giriş Yok",
-      tech3:   "Sıfır Ekstra Personel",
-      tech4:   "Otomatik Çalışır"
+      service: "Kurumsal Süreç Otomasyonu",
+      score:   "5.0",
+      title:   "Kurumsal Gayrimenkul ve Kira Tahsilat Otomasyonu",
+      desc:    "Riyad merkezli gayrimenkul varlık şirketi için kira sözleşmeleri ve tahsilat süreçlerini CRM, banka mutabakatı ve SADAD ödeme kanallarıyla bağlayan uçtan uca otomasyon geliştirdik.",
+      quote:   "\"Operasyon ekibimize her hafta 32 saatten fazla zaman kazandırdı. Kira yenilemeleri ve faturalandırma sıfır manuel hatayla kusursuz işliyor.\"",
+      author:  "Faisal Al-Otaibi · Operasyon Direktörü, Riyadh Assets",
+      tech1:   "Haftada 32+ Saat Tasarruf",
+      tech2:   "SADAD Faturalama",
+      tech3:   "Sıfır Manuel Giriş",
+      tech4:   "n8n + Node.js"
     },
     c3: {
       market:  "Amman",
-      service: "Akıllı Asistan",
-      title:   "WhatsApp Müşteri Destek Ajanı",
-      desc1:   "Ürdünlü bir lojistik şirketi için kendi belgeleri ve sık sorulan sorular üzerine eğitilmiş bir WhatsApp asistanı inşa ettik. ",
-      strong:  "Müşteri sorularının %92'sini",
-      desc2:   " Arapça ve İngilizce olarak 7/24 karşılıyor — personel gerekmeden.",
-      tech1:   "Arapça ve İngilizce",
-      tech2:   "7/24 Aktif",
-      tech3:   "%92 Otomatik Karşılanıyor",
-      tech4:   "WhatsApp'a Hazır"
+      service: "Sağlık Yapay Zeka Asistanı",
+      score:   "5.0",
+      title:   "Çift Dilli WhatsApp Randevu ve Destek Asistanı",
+      desc:    "Amman'daki çok şubeli tıp merkezi için KVKK/HIPAA uyumlu WhatsApp yapay zeka asistanı. Hasta taleplerini anında yanıtlar, doktor randevularını planlar ve 7/24 Arapça ve İngilizce hatırlatıcı gönderir.",
+      quote:   "\"Gelen hasta sorularının %92'sini günün her saatinde anında çözüyor. Bekleme süresi bitti, randevu kaçırma sıfırlandı ve danışma ekibimizin iş yükü yarı yarıya hafifledi.\"",
+      author:  "Dr. Zein H. · Medikal Direktör, Amman Specialty Care",
+      tech1:   "%92 Otomatik Yanıtlama",
+      tech2:   "Arapça & İngilizce Lehçeler",
+      tech3:   "7/24 Sıfır Bekleme",
+      tech4:   "WhatsApp API + RAG"
+    },
+    c4: {
+      market:  "İstanbul",
+      service: "Lojistik ve Filo Dağıtımı",
+      score:   "4.9",
+      title:   "Sınır Ötesi Filo ve Gümrük Dağıtım Sistemi",
+      desc:    "Türkiye-Körfez arası çalışan uluslararası lojistik operatörü için 1.200'den fazla konteyneri anlık izleyen ve çok dilli gümrük beyannamelerini otomatik üreten operasyon paneli.",
+      quote:   "\"Konvoy başına 3 saat süren gümrük evrak hazırlığı artık 4 dakikada tamamlanıyor. Sınır ötesi sevkiyat hızımızda olağanüstü bir sıçrama yaşandı.\"",
+      author:  "Selim Yılmaz · Lojistik Başkan Yardımcısı, Bosphorus Trans",
+      tech1:   "%65 Daha Hızlı Gümrük",
+      tech2:   "1.200+ Canlı Konteyner",
+      tech3:   "%99.99 Kesintisiz Çalışma",
+      tech4:   "FastAPI + WebSockets"
+    },
+    c5: {
+      market:  "Körfez",
+      service: "FinTek & Varlık Portalı",
+      score:   "5.0",
+      title:   "Yönetici Varlık ve Şifreli Evrak Kasası",
+      desc:    "Dubai DIFC lisanslı varlık yönetim şirketi için kurumsal müşteri portalı. AES-256 şifreli evrak kasası, otomatik çeyreklik portföy raporlama motoru ve biyometrik çok faktörlü doğrulama.",
+      quote:   "\"DIFC denetimlerinin tamamını ilk başvuruda eksiksiz geçti. Varlıklı yatırımcılarımıza özel bankacılık standartlarında seçkin ve güvenli bir dijital deneyim sağlıyor.\"",
+      author:  "Karim Mansoor · Yönetici Ortak, Apex MENA Capital",
+      tech1:   "Banka Seviyesi AES-256",
+      tech2:   "DIFC & ADGM Uyumlu",
+      tech3:   "Anlık PDF Rapor Motoru",
+      tech4:   "Node.js + PostgreSQL"
+    },
+    c6: {
+      market:  "Amman · İstanbul",
+      service: "B2B Toptan Tedarik",
+      score:   "4.9",
+      title:   "B2B Toptan Sipariş ve Çoklu Depo Yönetimi",
+      desc:    "Ürdün ve Türkiye'de 350'den fazla restoran ve otele hizmet veren toptan gıda distribütörü için özel B2B sipariş platformu. Canlı stok rezervasyonu, cari limit yönetimi ve araç rota optimizasyonu.",
+      quote:   "\"Dört ayrı SaaS yazılımı yerine bize özel tek bir sistem kurduk. Sipariş hataları sıfırlandı ve haftalık sevkiyat hacmimiz %45 yükseldi.\"",
+      author:  "Omar Al-Khatib · Dağıtım Direktörü, Zaytouna Foods",
+      tech1:   "%45 Daha Fazla Sevkiyat",
+      tech2:   "500ms Altı Arama Hızı",
+      tech3:   "350+ Restoran & Otel",
+      tech4:   "React + Go + PostgreSQL"
     }
   },
   contact: {

@@ -75,7 +75,7 @@ export function initCustomCursor() {
   rafId = requestAnimationFrame(renderRing);
 
   // Hover states on interactive items
-  const interactiveSelector = 'a, button, [role="button"], input, textarea, select, label, .service-row, .market-card, .marquee-item, .btn, .btn-arrow, .lang-btn';
+  const interactiveSelector = 'a, button, [role="button"], input, textarea, select, label, .service-row, .market-card, .work-card, .testimonial-card, .marquee-item, .btn, .btn-arrow, .lang-btn';
 
   document.addEventListener('mouseover', (e) => {
     if (e.target && e.target.closest && e.target.closest(interactiveSelector)) {
