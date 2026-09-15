@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Levanta</title>
-  <meta name="description" content="Levanta's Privacy Policy — how we collect, use, and protect your personal data in accordance with GDPR and the Saudi PDPL." />
+  <meta name="description" content="Levanta's Privacy Policy — how we collect, use, and protect your personal data in accordance with GDPR, KVKK, and the Saudi PDPL." />
   <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="https://levanta-io.com/privacy.html" />
   <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/main.css?v=2.1" />
+  <link rel="stylesheet" href="src/styles/main.css?v=3.2" />
 </head>
 <body>
 
@@ -22,15 +22,44 @@
         <span class="brand-wordmark">LEVANTA</span>
       </a>
       <nav class="nav-menu" aria-label="Primary Navigation">
-        <a href="index.html#about"    class="nav-link">About</a>
-        <a href="index.html#services" class="nav-link">Services</a>
-        <a href="index.html#contact"  class="nav-link">Contact</a>
+        <a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="index.html#work"     class="nav-link" data-i18n="nav.work">Work</a>
+        <a href="about.html"          class="nav-link" data-i18n="nav.about">About Us</a>
+        <a href="index.html#contact"  class="nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
       <div class="nav-controls">
-        <a href="index.html" class="btn btn-secondary btn-sm">← Back to Site</a>
+        <div class="lang-selector" role="group" aria-label="Language Selector" dir="ltr">
+          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn"        data-lang-btn="ar" aria-pressed="false">ع</button>
+          <button type="button" class="lang-btn"        data-lang-btn="tr" aria-pressed="false">TR</button>
+        </div>
+        <a href="index.html" class="btn btn-secondary btn-sm" data-i18n="privacy.back">← Back to Site</a>
       </div>
+      <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
+
+  <!-- ── MOBILE DRAWER ── -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <nav aria-label="Mobile Navigation">
+        <a href="index.html#services" class="mobile-nav-link" data-i18n="nav.services">Services</a>
+        <a href="index.html#work"     class="mobile-nav-link" data-i18n="nav.work">Work</a>
+        <a href="about.html"          class="mobile-nav-link" data-i18n="nav.about">About Us</a>
+        <a href="index.html#contact"  class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="mobile-drawer-lang">
+        <span class="caption" style="color:var(--text-3);margin-bottom:8px;display:block;">Language / اللغة / Dil</span>
+        <div class="lang-selector" role="group" aria-label="Mobile Language Selector" dir="ltr">
+          <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
+          <button type="button" class="lang-btn"        data-lang-btn="ar">ع</button>
+          <button type="button" class="lang-btn"        data-lang-btn="tr">TR</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ── MAIN ── -->
   <main id="main-content" role="main">
@@ -38,101 +67,101 @@
       <div class="container">
         <div class="legal-content">
 
-          <h1>Privacy Policy</h1>
-          <p class="legal-meta">
+          <h1 data-i18n="privacy.title">Privacy Policy</h1>
+          <p class="legal-meta" data-i18n="privacy.meta">
             Last updated: 14 September 2026 &nbsp;·&nbsp; Effective date: 14 September 2026
           </p>
 
-          <p>This Privacy Policy explains how Levanta Digital Infrastructure Ltd. ("Levanta", "we", "us", or "our") collects, uses, stores, and protects personal data when you visit our website at <a href="https://levanta-io.com">levanta-io.com</a> or engage with our services.</p>
+          <p data-i18n-html="privacy.intro1">This Privacy Policy explains how Levanta Digital Infrastructure Ltd. ("Levanta", "we", "us", or "our") collects, uses, stores, and protects personal data when you visit our website at <a href="https://levanta-io.com">levanta-io.com</a> or engage with our services.</p>
 
-          <p>We are committed to safeguarding your privacy and handling your personal data in a transparent, lawful, and responsible manner. This Policy is written in compliance with the <strong>EU General Data Protection Regulation (GDPR)</strong>, the <strong>Turkish Law on the Protection of Personal Data (KVKK)</strong>, and the <strong>Saudi Personal Data Protection Law (PDPL)</strong> as applicable.</p>
+          <p data-i18n-html="privacy.intro2">We are committed to safeguarding your privacy and handling your personal data in a transparent, lawful, and responsible manner. This Policy is written in compliance with the <strong>EU General Data Protection Regulation (GDPR)</strong>, the <strong>Turkish Law on the Protection of Personal Data (KVKK)</strong>, and the <strong>Saudi Personal Data Protection Law (PDPL)</strong> as applicable.</p>
 
-          <h2>1. Who We Are (Data Controller)</h2>
-          <p>Levanta Digital Infrastructure Ltd. is the data controller responsible for the personal data processed in connection with this website and our professional services.</p>
+          <h2 data-i18n="privacy.s1_title">1. Who We Are (Data Controller)</h2>
+          <p data-i18n="privacy.s1_p1">Levanta Digital Infrastructure Ltd. is the data controller responsible for the personal data processed in connection with this website and our professional services.</p>
           <ul>
-            <li><strong>Email:</strong> <a href="mailto:privacy@levanta-io.com">privacy@levanta-io.com</a></li>
-            <li><strong>Operating Markets:</strong> Istanbul (Turkey) · Amman (Jordan) · The Gulf (UAE, Saudi Arabia)</li>
+            <li data-i18n-html="privacy.s1_email"><strong>Email:</strong> <a href="mailto:privacy@levanta-io.com">privacy@levanta-io.com</a></li>
+            <li data-i18n-html="privacy.s1_markets"><strong>Operating Markets:</strong> Istanbul (Turkey) · Amman (Jordan) · The Gulf (UAE, Saudi Arabia)</li>
           </ul>
 
-          <h2>2. What Personal Data We Collect</h2>
-          <p>We collect the following categories of personal data:</p>
+          <h2 data-i18n="privacy.s2_title">2. What Personal Data We Collect</h2>
+          <p data-i18n="privacy.s2_intro">We collect the following categories of personal data:</p>
           <ul>
-            <li><strong>Contact information:</strong> name, email address, and any information you voluntarily provide when submitting our contact form or corresponding with us via email.</li>
-            <li><strong>Technical data:</strong> IP address, browser type and version, operating system, referring URLs, pages visited, and session duration — collected automatically via server logs or analytics tools.</li>
-            <li><strong>Cookie data:</strong> session identifiers and preference settings. See Section 7 for details.</li>
-            <li><strong>Business information:</strong> company name, project requirements, and other details you share during the course of a commercial engagement.</li>
+            <li data-i18n-html="privacy.s2_li1"><strong>Contact information:</strong> name, email address, and any information you voluntarily provide when submitting our contact form or corresponding with us via email.</li>
+            <li data-i18n-html="privacy.s2_li2"><strong>Technical data:</strong> IP address, browser type and version, operating system, referring URLs, pages visited, and session duration — collected automatically via server logs or analytics tools.</li>
+            <li data-i18n-html="privacy.s2_li3"><strong>Cookie data:</strong> session identifiers and preference settings. See Section 7 for details.</li>
+            <li data-i18n-html="privacy.s2_li4"><strong>Business information:</strong> company name, project requirements, and other details you share during the course of a commercial engagement.</li>
           </ul>
 
-          <p>We do not collect sensitive personal data (such as health information, racial or ethnic origin, or financial account details) unless explicitly required and consented to in the context of a specific engagement.</p>
+          <p data-i18n="privacy.s2_p2">We do not collect sensitive personal data (such as health information, racial or ethnic origin, or financial account details) unless explicitly required and consented to in the context of a specific engagement.</p>
 
-          <h2>3. How We Use Your Personal Data</h2>
-          <p>We process your personal data for the following purposes and on the following legal bases:</p>
+          <h2 data-i18n="privacy.s3_title">3. How We Use Your Personal Data</h2>
+          <p data-i18n="privacy.s3_intro">We process your personal data for the following purposes and on the following legal bases:</p>
           <ul>
-            <li><strong>Responding to enquiries and proposals</strong> — <em>Legal basis: Legitimate interest (GDPR Art. 6(1)(f)); Consent (PDPL).</em> We process contact form submissions and email enquiries to assess project fit and respond to your request.</li>
-            <li><strong>Performing a contract or taking pre-contractual steps</strong> — <em>Legal basis: Contract (GDPR Art. 6(1)(b)).</em> Where you engage our services, we process your data to deliver the agreed work.</li>
-            <li><strong>Operating and improving this website</strong> — <em>Legal basis: Legitimate interest.</em> We use technical data to monitor site performance, security, and usability.</li>
-            <li><strong>Legal compliance</strong> — <em>Legal basis: Legal obligation (GDPR Art. 6(1)(c)).</em> We may retain certain records to comply with tax, accounting, or regulatory requirements.</li>
+            <li data-i18n-html="privacy.s3_li1"><strong>Responding to enquiries and proposals</strong> — <em>Legal basis: Legitimate interest (GDPR Art. 6(1)(f)); Consent (PDPL).</em> We process contact form submissions and email enquiries to assess project fit and respond to your request.</li>
+            <li data-i18n-html="privacy.s3_li2"><strong>Performing a contract or taking pre-contractual steps</strong> — <em>Legal basis: Contract (GDPR Art. 6(1)(b)).</em> Where you engage our services, we process your data to deliver the agreed work.</li>
+            <li data-i18n-html="privacy.s3_li3"><strong>Operating and improving this website</strong> — <em>Legal basis: Legitimate interest.</em> We use technical data to monitor site performance, security, and usability.</li>
+            <li data-i18n-html="privacy.s3_li4"><strong>Legal compliance</strong> — <em>Legal basis: Legal obligation (GDPR Art. 6(1)(c)).</em> We may retain certain records to comply with tax, accounting, or regulatory requirements.</li>
           </ul>
-          <p>We do not use your personal data for automated decision-making or profiling.</p>
+          <p data-i18n="privacy.s3_p2">We do not use your personal data for automated decision-making or profiling.</p>
 
-          <h2>4. How Long We Retain Your Data</h2>
+          <h2 data-i18n="privacy.s4_title">4. How Long We Retain Your Data</h2>
           <ul>
-            <li><strong>Contact enquiries:</strong> Retained for up to <strong>24 months</strong> from the date of last communication, unless a commercial engagement has commenced.</li>
-            <li><strong>Client engagement data:</strong> Retained for <strong>5 years</strong> from the date the engagement concludes, in accordance with standard business record-keeping requirements.</li>
-            <li><strong>Technical / server log data:</strong> Retained for a maximum of <strong>90 days</strong>, then deleted or anonymised.</li>
-            <li><strong>Cookie data:</strong> Varies by cookie type; see Section 7.</li>
+            <li data-i18n-html="privacy.s4_li1"><strong>Contact enquiries:</strong> Retained for up to <strong>24 months</strong> from the date of last communication, unless a commercial engagement has commenced.</li>
+            <li data-i18n-html="privacy.s4_li2"><strong>Client engagement data:</strong> Retained for <strong>5 years</strong> from the date the engagement concludes, in accordance with standard business record-keeping requirements.</li>
+            <li data-i18n-html="privacy.s4_li3"><strong>Technical / server log data:</strong> Retained for a maximum of <strong>90 days</strong>, then deleted or anonymised.</li>
+            <li data-i18n-html="privacy.s4_li4"><strong>Cookie data:</strong> Varies by cookie type; see Section 7.</li>
           </ul>
-          <p>When data is no longer required, it is securely deleted or anonymised.</p>
+          <p data-i18n="privacy.s4_p2">When data is no longer required, it is securely deleted or anonymised.</p>
 
-          <h2>5. Who We Share Your Data With</h2>
-          <p>Levanta does not sell, rent, or trade your personal data. We may share your data with:</p>
+          <h2 data-i18n="privacy.s5_title">5. Who We Share Your Data With</h2>
+          <p data-i18n="privacy.s5_intro">Levanta does not sell, rent, or trade your personal data. We may share your data with:</p>
           <ul>
-            <li><strong>Service providers:</strong> Third-party vendors engaged to support our operations (e.g., email hosting, analytics platforms, project management tools). All third-party processors are bound by appropriate data processing agreements and are required to handle your data securely and only as instructed.</li>
-            <li><strong>Legal authorities:</strong> Where required by applicable law, court order, or government authority. We will notify you where legally permitted to do so.</li>
+            <li data-i18n-html="privacy.s5_li1"><strong>Service providers:</strong> Third-party vendors engaged to support our operations (e.g., email hosting, analytics platforms, project management tools). All third-party processors are bound by appropriate data processing agreements and are required to handle your data securely and only as instructed.</li>
+            <li data-i18n-html="privacy.s5_li2"><strong>Legal authorities:</strong> Where required by applicable law, court order, or government authority. We will notify you where legally permitted to do so.</li>
           </ul>
-          <p>Where we engage sub-processors that may process data outside the EU/EEA, we ensure appropriate safeguards are in place, such as Standard Contractual Clauses (SCCs) approved by the European Commission.</p>
+          <p data-i18n-html="privacy.s5_p2">Where we engage sub-processors that may process data outside the EU/EEA, we ensure appropriate safeguards are in place, such as Standard Contractual Clauses (SCCs) approved by the European Commission.</p>
 
-          <h2>6. International Data Transfers</h2>
-          <p>Levanta operates across Turkey, Jordan, and the Gulf region. Your data may be stored or processed in Turkey or other countries in which our service providers operate. Where personal data is transferred from the EEA to a third country, we rely on adequacy decisions, Standard Contractual Clauses, or other appropriate transfer mechanisms as required under GDPR Chapter V.</p>
+          <h2 data-i18n="privacy.s6_title">6. International Data Transfers</h2>
+          <p data-i18n="privacy.s6_p1">Levanta operates across Turkey, Jordan, and the Gulf region. Your data may be stored or processed in Turkey or other countries in which our service providers operate. Where personal data is transferred from the EEA to a third country, we rely on adequacy decisions, Standard Contractual Clauses, or other appropriate transfer mechanisms as required under GDPR Chapter V.</p>
 
-          <h2>7. Cookies</h2>
-          <p>This website uses <strong>essential cookies only</strong>. These are strictly necessary for the website to function and cannot be switched off. They are set in response to actions you take, such as setting your language preference or consenting to this Privacy Policy.</p>
-          <p>We do not use advertising, tracking, or analytics cookies that profile your browsing behaviour or share data with advertising networks.</p>
-          <p>You can configure your browser to refuse cookies. Please note that disabling essential cookies may affect the functionality of this website.</p>
+          <h2 data-i18n="privacy.s7_title">7. Cookies</h2>
+          <p data-i18n-html="privacy.s7_p1">This website uses <strong>essential cookies only</strong>. These are strictly necessary for the website to function and cannot be switched off. They are set in response to actions you take, such as setting your language preference or consenting to this Privacy Policy.</p>
+          <p data-i18n="privacy.s7_p2">We do not use advertising, tracking, or analytics cookies that profile your browsing behaviour or share data with advertising networks.</p>
+          <p data-i18n="privacy.s7_p3">You can configure your browser to refuse cookies. Please note that disabling essential cookies may affect the functionality of this website.</p>
 
-          <h2>8. Your Rights</h2>
-          <p>Depending on your jurisdiction, you have the following rights regarding your personal data:</p>
+          <h2 data-i18n="privacy.s8_title">8. Your Rights</h2>
+          <p data-i18n="privacy.s8_intro">Depending on your jurisdiction, you have the following rights regarding your personal data:</p>
           <ul>
-            <li><strong>Right of access:</strong> You may request a copy of the personal data we hold about you.</li>
-            <li><strong>Right to rectification:</strong> You may ask us to correct inaccurate or incomplete data.</li>
-            <li><strong>Right to erasure ("right to be forgotten"):</strong> You may ask us to delete your data where it is no longer necessary for the purpose for which it was collected, subject to legal retention obligations.</li>
-            <li><strong>Right to restriction of processing:</strong> You may ask us to restrict processing of your data in certain circumstances.</li>
-            <li><strong>Right to data portability:</strong> Where processing is based on consent or contract, you may request a structured copy of your data in a machine-readable format.</li>
-            <li><strong>Right to object:</strong> You may object to processing based on legitimate interests. We will cease processing unless we can demonstrate compelling legitimate grounds that override your interests.</li>
-            <li><strong>Right to withdraw consent:</strong> Where processing is based on consent, you may withdraw it at any time without affecting the lawfulness of prior processing.</li>
+            <li data-i18n-html="privacy.s8_li1"><strong>Right of access:</strong> You may request a copy of the personal data we hold about you.</li>
+            <li data-i18n-html="privacy.s8_li2"><strong>Right to rectification:</strong> You may ask us to correct inaccurate or incomplete data.</li>
+            <li data-i18n-html="privacy.s8_li3"><strong>Right to erasure ("right to be forgotten"):</strong> You may ask us to delete your data where it is no longer necessary for the purpose for which it was collected, subject to legal retention obligations.</li>
+            <li data-i18n-html="privacy.s8_li4"><strong>Right to restriction of processing:</strong> You may ask us to restrict processing of your data in certain circumstances.</li>
+            <li data-i18n-html="privacy.s8_li5"><strong>Right to data portability:</strong> Where processing is based on consent or contract, you may request a structured copy of your data in a machine-readable format.</li>
+            <li data-i18n-html="privacy.s8_li6"><strong>Right to object:</strong> You may object to processing based on legitimate interests. We will cease processing unless we can demonstrate compelling legitimate grounds that override your interests.</li>
+            <li data-i18n-html="privacy.s8_li7"><strong>Right to withdraw consent:</strong> Where processing is based on consent, you may withdraw it at any time without affecting the lawfulness of prior processing.</li>
           </ul>
-          <p>To exercise any of these rights, please contact: <a href="mailto:privacy@levanta-io.com">privacy@levanta-io.com</a>. We will respond within <strong>30 days</strong> of receiving a verifiable request.</p>
-          <p>If you are an EEA resident and believe we have processed your data unlawfully, you have the right to lodge a complaint with your local Data Protection Authority.</p>
+          <p data-i18n-html="privacy.s8_p2">To exercise any of these rights, please contact: <a href="mailto:privacy@levanta-io.com">privacy@levanta-io.com</a>. We will respond within <strong>30 days</strong> of receiving a verifiable request.</p>
+          <p data-i18n="privacy.s8_p3">If you are an EEA resident and believe we have processed your data unlawfully, you have the right to lodge a complaint with your local Data Protection Authority.</p>
 
-          <h2>9. Security</h2>
-          <p>Levanta implements appropriate technical and organisational measures to protect personal data against unauthorised access, loss, alteration, or disclosure. These include encrypted data transmission (HTTPS/TLS), access controls, and regular security reviews.</p>
-          <p>While we take the security of your data seriously, no method of transmission over the internet is completely secure. We cannot guarantee absolute security of data transmitted to this website.</p>
+          <h2 data-i18n="privacy.s9_title">9. Security</h2>
+          <p data-i18n="privacy.s9_p1">Levanta implements appropriate technical and organisational measures to protect personal data against unauthorised access, loss, alteration, or disclosure. These include encrypted data transmission (HTTPS/TLS), access controls, and regular security reviews.</p>
+          <p data-i18n="privacy.s9_p2">While we take the security of your data seriously, no method of transmission over the internet is completely secure. We cannot guarantee absolute security of data transmitted to this website.</p>
 
-          <h2>10. Children's Privacy</h2>
-          <p>This website and our services are directed exclusively at business professionals and are not intended for individuals under the age of 18. We do not knowingly collect personal data from minors. If you believe a minor has provided us with personal data, please contact us immediately.</p>
+          <h2 data-i18n="privacy.s10_title">10. Children's Privacy</h2>
+          <p data-i18n="privacy.s10_p1">This website and our services are directed exclusively at business professionals and are not intended for individuals under the age of 18. We do not knowingly collect personal data from minors. If you believe a minor has provided us with personal data, please contact us immediately.</p>
 
-          <h2>11. Third-Party Links</h2>
-          <p>This website may contain links to external websites not operated by Levanta. We are not responsible for the privacy practices or content of those sites and recommend reviewing their respective privacy policies before sharing any personal data.</p>
+          <h2 data-i18n="privacy.s11_title">11. Third-Party Links</h2>
+          <p data-i18n="privacy.s11_p1">This website may contain links to external websites not operated by Levanta. We are not responsible for the privacy practices or content of those sites and recommend reviewing their respective privacy policies before sharing any personal data.</p>
 
-          <h2>12. Changes to This Policy</h2>
-          <p>We may update this Privacy Policy from time to time to reflect changes in our practices, legal requirements, or service offerings. Material changes will be indicated by updating the "Last updated" date at the top of this page. We encourage you to review this page periodically.</p>
+          <h2 data-i18n="privacy.s12_title">12. Changes to This Policy</h2>
+          <p data-i18n="privacy.s12_p1">We may update this Privacy Policy from time to time to reflect changes in our practices, legal requirements, or service offerings. Material changes will be indicated by updating the "Last updated" date at the top of this page. We encourage you to review this page periodically.</p>
 
-          <h2>13. Contact and Complaints</h2>
-          <p>For any questions, requests, or concerns regarding this Privacy Policy or our data practices, please contact our privacy team:</p>
+          <h2 data-i18n="privacy.s13_title">13. Contact and Complaints</h2>
+          <p data-i18n="privacy.s13_intro">For any questions, requests, or concerns regarding this Privacy Policy or our data practices, please contact our privacy team:</p>
           <ul>
-            <li><strong>Email:</strong> <a href="mailto:privacy@levanta-io.com">privacy@levanta-io.com</a></li>
-            <li><strong>Response time:</strong> Within 30 calendar days of receipt</li>
-            <li><strong>Operating Markets:</strong> Istanbul · Amman · The Gulf</li>
+            <li data-i18n-html="privacy.s13_email"><strong>Email:</strong> <a href="mailto:privacy@levanta-io.com">privacy@levanta-io.com</a></li>
+            <li data-i18n-html="privacy.s13_time"><strong>Response time:</strong> Within 30 calendar days of receipt</li>
+            <li data-i18n-html="privacy.s13_markets"><strong>Operating Markets:</strong> Istanbul · Amman · The Gulf</li>
           </ul>
 
         </div>
@@ -146,24 +175,23 @@
     <div class="container footer-layout">
       <div class="footer-brand">
         <span class="footer-brand-name">LEVANTA</span>
-        <p class="footer-tagline">The Architecture of Modern Commerce.</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Custom Software & AI for the Modern Middle East.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer Navigation">
-        <a href="index.html"         class="footer-link">Home</a>
-        <a href="terms.html"         class="footer-link">Terms</a>
-        <a href="privacy.html"       class="footer-link">Privacy</a>
-        <a href="index.html#contact" class="footer-link">Contact</a>
+        <a href="index.html#services" class="footer-link" data-i18n="nav.services">Services</a>
+        <a href="index.html#work"     class="footer-link" data-i18n="nav.work">Work</a>
+        <a href="about.html"          class="footer-link" data-i18n="nav.about">About Us</a>
+        <a href="index.html#contact"  class="footer-link" data-i18n="nav.contact">Contact</a>
+        <a href="terms.html"          class="footer-link" data-i18n="footer.terms">Terms</a>
+        <a href="privacy.html"        class="footer-link" data-i18n="footer.privacy">Privacy</a>
       </nav>
       <div class="footer-legal">
         <p class="caption">© 2026 Levanta. All rights reserved.</p>
-        <p class="caption" style="color:var(--text-3);">Istanbul · Amman · The Gulf</p>
+        <p class="caption" style="color:var(--text-3);" data-i18n="hero.eyebrow">Istanbul · Amman · The Gulf</p>
       </div>
     </div>
   </footer>
 
-  <script type="module">
-    import { initCustomCursor } from './src/scripts/cursor.js';
-    initCustomCursor();
-  </script>
+  <script type="module" src="src/scripts/app.js?v=3.0"></script>
 </body>
 </html>

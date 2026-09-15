@@ -85,25 +85,44 @@ export class I18nRouter {
       btn.setAttribute('aria-pressed', btnLang === lang ? 'true' : 'false');
     });
 
-    // Update Head Metadata (Title, Meta Description)
-    if (this.dict.meta) {
-      document.title = this.dict.meta.title;
-      const descMeta = document.querySelector('meta[name="description"]');
-      if (descMeta) descMeta.setAttribute('content', this.dict.meta.description);
-
-      const ogTitle = document.querySelector('meta[property="og:title"]');
-      if (ogTitle) ogTitle.setAttribute('content', this.dict.meta.title);
-
-      const ogDesc = document.querySelector('meta[property="og:description"]');
-      if (ogDesc) ogDesc.setAttribute('content', this.dict.meta.description);
+    // Determine page-specific meta
+    let pageMeta = this.dict.meta;
+    const pathname = window.location.pathname.toLowerCase();
+    if (pathname.includes('terms') && this.dict.terms_meta) {
+      pageMeta = this.dict.terms_meta;
+    } else if (pathname.includes('privacy') && this.dict.privacy_meta) {
+      pageMeta = this.dict.privacy_meta;
+    } else if (pathname.includes('about') && this.dict.about_meta) {
+      pageMeta = this.dict.about_meta;
     }
 
-    // Populate all elements with data-i18n attributes
+    if (pageMeta) {
+      document.title = pageMeta.title;
+      const descMeta = document.querySelector('meta[name="description"]');
+      if (descMeta && pageMeta.description) descMeta.setAttribute('content', pageMeta.description);
+
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle && pageMeta.title) ogTitle.setAttribute('content', pageMeta.title);
+
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc && pageMeta.description) ogDesc.setAttribute('content', pageMeta.description);
+    }
+
+    // Populate all elements with data-i18n attributes (plain text)
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
       const value = this.resolveKey(key);
       if (value !== undefined) {
         el.textContent = value;
+      }
+    });
+
+    // Populate all elements with data-i18n-html attributes (rich markup)
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const key = el.getAttribute('data-i18n-html');
+      const value = this.resolveKey(key);
+      if (value !== undefined) {
+        el.innerHTML = value;
       }
     });
 
