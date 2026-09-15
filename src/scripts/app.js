@@ -438,6 +438,25 @@ document.addEventListener('DOMContentLoaded', () => {
     updateEstimatorUI();
   }
 
+  /* ─── WORK PORTFOLIO SLIDER CONTROLLER ────────────────────────── */
+  const workGrid = document.getElementById('work-grid');
+  const workPrev = document.getElementById('work-prev');
+  const workNext = document.getElementById('work-next');
+
+  if (workGrid && workPrev && workNext) {
+    const scrollWork = (dir) => {
+      const isRtl = document.documentElement.getAttribute('dir') === 'rtl';
+      const firstCard = workGrid.querySelector('.work-card');
+      const cardWidth = firstCard ? (firstCard.getBoundingClientRect().width + 24) : 380;
+      const step = dir === 'next' ? cardWidth : -cardWidth;
+      const scrollOffset = isRtl ? -step : step;
+      workGrid.scrollBy({ left: scrollOffset, behavior: 'smooth' });
+    };
+
+    workPrev.addEventListener('click', () => scrollWork('prev'));
+    workNext.addEventListener('click', () => scrollWork('next'));
+  }
+
   /* ─── FAQ ACCORDION CONTROLLER ──────────────────────────────── */
   document.querySelectorAll('.faq-item .faq-question').forEach(btn => {
     btn.addEventListener('click', () => {

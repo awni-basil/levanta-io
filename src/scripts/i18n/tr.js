@@ -331,6 +331,32 @@ export const tr = {
       tech2:   "500ms Altı Arama Hızı",
       tech3:   "350+ Restoran & Otel",
       tech4:   "React + Go + PostgreSQL"
+    },
+    c7: {
+      market:  "Körfez · Amman",
+      service: "Bulut ERP & E-Fatura",
+      score:   "5.0",
+      title:   "Çok Şirketli E-Fatura ve KDV Entegrasyon Motoru",
+      desc:    "Suudi Arabistan, BAE ve Ürdün'de faaliyet gösteren bölgesel bir holding için çoklu para birimli faturalandırma motoru. ZATCA Faz 2 ve BAE vergi mevzuatına %100 uyumlu otomatik mali raporlama.",
+      quote:   "\"ZATCA Faz 2 onayını ilk günde sıfır hatayla aldık. Dört farklı ülkedeki şirketlerimizin muhasebesini tek bir hızlı sistemde birleştirdi.\"",
+      author:  "Tariq Al-Ghamdi · Mali İşler Direktörü, Horizon Gulf Holding",
+      tech1:   "%100 ZATCA Faz 2 Uyumlu",
+      tech2:   "Çoklu Para Birimi & KDV",
+      tech3:   "Sıfır Mutabakat Hatası",
+      tech4:   "PostgreSQL + Node.js"
+    },
+    c8: {
+      market:  "İstanbul",
+      service: "Kurumsal Yapay Zeka & RAG",
+      score:   "5.0",
+      title:   "Çok Dilli Hukuki Sözleşme ve Denetim Ajanı",
+      desc:    "İstanbul merkezli uluslararası bir hukuk bürosu için yerel sunucuda çalışan yapay zeka asistanı. Sınır ötesi ticari sözleşmeleri analiz eder, riskli maddeleri tespit eder ve Türkçe, Arapça, İngilizce içtihat taraması yapar.",
+      quote:   "\"40 sayfalık sözleşme denetim süresini 4 saatten 10 dakikaya indirdi. Tüm verilerimiz kendi özel sunucumuzda kaldığı için tam gizlilik sağlıyor.\"",
+      author:  "Av. Can Demir · Kıdemli Ortak, Demir & Partners Hukuk",
+      tech1:   "Özel Kapalı Sunucu LLM",
+      tech2:   "Türkçe, Arapça & İngilizce",
+      tech3:   "Denetimde %95 Zaman Tasarrufu",
+      tech4:   "Python + Qdrant + PyTorch"
     }
   },
   contact: {

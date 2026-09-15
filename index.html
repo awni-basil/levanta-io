@@ -600,187 +600,261 @@
     <!-- SELECTED ENGAGEMENTS ──────────────────────────────────────── -->
     <section id="work" class="content-section work-section" aria-labelledby="work-title">
       <div class="container">
-        <div class="reveal">
-          <span class="eyebrow" data-i18n="work.eyebrow">Recent Work</span>
-          <h2 id="work-title" class="display-m" data-i18n="work.title">Projects We've Delivered</h2>
+        <div class="work-header-row reveal">
+          <div>
+            <span class="eyebrow" data-i18n="work.eyebrow">Recent Work</span>
+            <h2 id="work-title" class="display-m" data-i18n="work.title">Projects We've Delivered</h2>
+          </div>
+          <div class="work-slider-nav" role="toolbar" aria-label="Work carousel navigation">
+            <button type="button" class="work-nav-btn prev-btn" id="work-prev" aria-label="Previous projects">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="work-nav-btn next-btn" id="work-next" aria-label="Next projects">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
         </div>
 
-        <div class="work-grid">
+        <div class="work-slider-track-wrap">
+          <div class="work-grid" id="work-grid" tabindex="0" role="region" aria-label="Projects carousel">
 
-          <!-- 01. Retail E-Commerce (Istanbul) -->
-          <article class="work-card reveal">
-            <header class="work-card-header">
-              <div class="work-card-meta">
-                <span class="work-market-tag" data-i18n="work.c1.market">Istanbul</span>
-                <span class="work-service-tag" data-i18n="work.c1.service">E-Commerce Engine</span>
-              </div>
-              <div class="work-rating-row">
-                <div class="work-rating-badge">
-                  <span class="work-stars" aria-hidden="true">★★★★★</span>
-                  <span class="work-rating-score" data-i18n="work.c1.score">5.0</span>
+            <!-- 01. Retail E-Commerce (Istanbul) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c1.market">Istanbul</span>
+                  <span class="work-service-tag" data-i18n="work.c1.service">E-Commerce Engine</span>
                 </div>
-                <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
-              </div>
-            </header>
-            <h3 class="work-card-title" data-i18n="work.c1.title">Multi-Vendor Retail Platform</h3>
-            <p class="work-card-desc" data-i18n="work.c1.desc">Rebuilt an entire high-volume online store for a Turkish retail group from the ground up. Features sub-second headless checkout, instant inventory sync across 4 warehouses, and zero recurring monthly fees.</p>
-            <div class="work-client-quote">
-              <p class="work-client-quote-text" data-i18n="work.c1.quote">"Levanta delivered our platform on schedule. Load time dropped from 4.2s to 0.7s and peak holiday sales ran at 3× traffic without a single hiccup."</p>
-              <cite class="work-client-author" data-i18n="work.c1.author">Murat K. · Head of Technology, Istanbul Retail Group</cite>
-            </div>
-            <div class="work-tech-strip">
-              <span data-i18n="work.c1.tech1">Loads in 0.7s</span>
-              <span data-i18n="work.c1.tech2">Zero SaaS Fees</span>
-              <span data-i18n="work.c1.tech3">3× Peak Capacity</span>
-              <span data-i18n="work.c1.tech4">Next.js + PostgreSQL</span>
-            </div>
-          </article>
-
-          <!-- 02. Real Estate Automation (The Gulf) -->
-          <article class="work-card reveal">
-            <header class="work-card-header">
-              <div class="work-card-meta">
-                <span class="work-market-tag" data-i18n="work.c2.market">The Gulf</span>
-                <span class="work-service-tag" data-i18n="work.c2.service">Enterprise Automation</span>
-              </div>
-              <div class="work-rating-row">
-                <div class="work-rating-badge">
-                  <span class="work-stars" aria-hidden="true">★★★★★</span>
-                  <span class="work-rating-score" data-i18n="work.c2.score">5.0</span>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c1.score">5.0</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
                 </div>
-                <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c1.title">Multi-Vendor Retail Platform</h3>
+              <p class="work-card-desc" data-i18n="work.c1.desc">Rebuilt an entire high-volume online store for a Turkish retail group from the ground up. Features sub-second headless checkout, instant inventory sync across 4 warehouses, and zero recurring monthly fees.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c1.quote">"Levanta delivered our platform on schedule. Load time dropped from 4.2s to 0.7s and peak holiday sales ran at 3× traffic without a single hiccup."</p>
+                <cite class="work-client-author" data-i18n="work.c1.author">Murat K. · Head of Technology, Istanbul Retail Group</cite>
               </div>
-            </header>
-            <h3 class="work-card-title" data-i18n="work.c2.title">Commercial Property &amp; Lease Automation</h3>
-            <p class="work-card-desc" data-i18n="work.c2.desc">Engineered an end-to-end leasing and collections workflow for a Riyadh property firm, integrating CRM, bank reconciliation, and automated tenant renewals with zero manual data entry.</p>
-            <div class="work-client-quote">
-              <p class="work-client-quote-text" data-i18n="work.c2.quote">"Saved our operations team 32+ hours every week. Lease renewals and billing execute automatically without missed deadlines or spreadsheet errors."</p>
-              <cite class="work-client-author" data-i18n="work.c2.author">Faisal Al-Otaibi · Chief Operations Officer, Riyadh Assets</cite>
-            </div>
-            <div class="work-tech-strip">
-              <span data-i18n="work.c2.tech1">32+ Hours Saved Weekly</span>
-              <span data-i18n="work.c2.tech2">SADAD Billing Ready</span>
-              <span data-i18n="work.c2.tech3">Zero Manual Entry</span>
-              <span data-i18n="work.c2.tech4">n8n + Node.js</span>
-            </div>
-          </article>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c1.tech1">Loads in 0.7s</span>
+                <span data-i18n="work.c1.tech2">Zero SaaS Fees</span>
+                <span data-i18n="work.c1.tech3">3× Peak Capacity</span>
+                <span data-i18n="work.c1.tech4">Next.js + PostgreSQL</span>
+              </div>
+            </article>
 
-          <!-- 03. Healthcare WhatsApp AI (Amman) -->
-          <article class="work-card reveal">
-            <header class="work-card-header">
-              <div class="work-card-meta">
-                <span class="work-market-tag" data-i18n="work.c3.market">Amman</span>
-                <span class="work-service-tag" data-i18n="work.c3.service">AI Patient Concierge</span>
-              </div>
-              <div class="work-rating-row">
-                <div class="work-rating-badge">
-                  <span class="work-stars" aria-hidden="true">★★★★★</span>
-                  <span class="work-rating-score" data-i18n="work.c3.score">5.0</span>
+            <!-- 02. Real Estate Automation (The Gulf) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c2.market">The Gulf</span>
+                  <span class="work-service-tag" data-i18n="work.c2.service">Enterprise Automation</span>
                 </div>
-                <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
-              </div>
-            </header>
-            <h3 class="work-card-title" data-i18n="work.c3.title">Bilingual WhatsApp Patient Assistant</h3>
-            <p class="work-card-desc" data-i18n="work.c3.desc">Deployed a KVKK/HIPAA compliant WhatsApp AI assistant for a premier clinic group in Amman. Automatically triages patient inquiries, schedules doctor appointments, and sends reminders in Arabic and English 24/7.</p>
-            <div class="work-client-quote">
-              <p class="work-client-quote-text" data-i18n="work.c3.quote">"Resolves 92% of inquiries instantly at any hour. No hold times, zero missed bookings, and our front desk administrative load dropped by half."</p>
-              <cite class="work-client-author" data-i18n="work.c3.author">Dr. Zein H. · Medical Director, Amman Specialty Care</cite>
-            </div>
-            <div class="work-tech-strip">
-              <span data-i18n="work.c3.tech1">92% Automated Resolution</span>
-              <span data-i18n="work.c3.tech2">Arabic &amp; English Dialects</span>
-              <span data-i18n="work.c3.tech3">24/7 Zero Wait Time</span>
-              <span data-i18n="work.c3.tech4">WhatsApp API + RAG</span>
-            </div>
-          </article>
-
-          <!-- 04. Logistics & Customs Dispatch (Istanbul) -->
-          <article class="work-card reveal">
-            <header class="work-card-header">
-              <div class="work-card-meta">
-                <span class="work-market-tag" data-i18n="work.c4.market">Istanbul</span>
-                <span class="work-service-tag" data-i18n="work.c4.service">Logistics Infrastructure</span>
-              </div>
-              <div class="work-rating-row">
-                <div class="work-rating-badge">
-                  <span class="work-stars" aria-hidden="true">★★★★★</span>
-                  <span class="work-rating-score" data-i18n="work.c4.score">4.9</span>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c2.score">5.0</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
                 </div>
-                <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c2.title">Commercial Property &amp; Lease Automation</h3>
+              <p class="work-card-desc" data-i18n="work.c2.desc">Engineered an end-to-end leasing and collections workflow for a Riyadh property firm, integrating CRM, bank reconciliation, and automated tenant renewals with zero manual data entry.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c2.quote">"Saved our operations team 32+ hours every week. Lease renewals and billing execute automatically without missed deadlines or spreadsheet errors."</p>
+                <cite class="work-client-author" data-i18n="work.c2.author">Faisal Al-Otaibi · Chief Operations Officer, Riyadh Assets</cite>
               </div>
-            </header>
-            <h3 class="work-card-title" data-i18n="work.c4.title">Cross-Border Fleet &amp; Customs Dispatcher</h3>
-            <p class="work-card-desc" data-i18n="work.c4.desc">Built a mission-critical web dispatcher for a Turkish-Gulf shipping operator, tracking 1,200+ freight containers in real time and auto-generating multilingual customs manifests and client ETA alerts.</p>
-            <div class="work-client-quote">
-              <p class="work-client-quote-text" data-i18n="work.c4.quote">"Manifest processing that took 3 hours per convoy now executes in 4 minutes. A game-changing acceleration in our cross-border dispatch velocity."</p>
-              <cite class="work-client-author" data-i18n="work.c4.author">Selim Yılmaz · VP of Logistics, Bosphorus Trans</cite>
-            </div>
-            <div class="work-tech-strip">
-              <span data-i18n="work.c4.tech1">65% Faster Customs</span>
-              <span data-i18n="work.c4.tech2">1,200+ Live Containers</span>
-              <span data-i18n="work.c4.tech3">99.99% Fleet Uptime</span>
-              <span data-i18n="work.c4.tech4">FastAPI + WebSockets</span>
-            </div>
-          </article>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c2.tech1">32+ Hours Saved Weekly</span>
+                <span data-i18n="work.c2.tech2">SADAD Billing Ready</span>
+                <span data-i18n="work.c2.tech3">Zero Manual Entry</span>
+                <span data-i18n="work.c2.tech4">n8n + Node.js</span>
+              </div>
+            </article>
 
-          <!-- 05. FinTech & Private Wealth Portal (The Gulf) -->
-          <article class="work-card reveal">
-            <header class="work-card-header">
-              <div class="work-card-meta">
-                <span class="work-market-tag" data-i18n="work.c5.market">The Gulf</span>
-                <span class="work-service-tag" data-i18n="work.c5.service">FinTech &amp; Wealth Portal</span>
-              </div>
-              <div class="work-rating-row">
-                <div class="work-rating-badge">
-                  <span class="work-stars" aria-hidden="true">★★★★★</span>
-                  <span class="work-rating-score" data-i18n="work.c5.score">5.0</span>
+            <!-- 03. Healthcare WhatsApp AI (Amman) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c3.market">Amman</span>
+                  <span class="work-service-tag" data-i18n="work.c3.service">AI Patient Concierge</span>
                 </div>
-                <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
-              </div>
-            </header>
-            <h3 class="work-card-title" data-i18n="work.c5.title">Executive Wealth &amp; Document Vault</h3>
-            <p class="work-card-desc" data-i18n="work.c5.desc">Architected an institutional client portal for a DIFC-regulated boutique wealth firm in Dubai. Features AES-256 encrypted document vaults, automated quarterly PDF performance generation, and biometric MFA.</p>
-            <div class="work-client-quote">
-              <p class="work-client-quote-text" data-i18n="work.c5.quote">"Cleared DIFC compliance audits on first review. It provides our high-net-worth investors with an elite, private banking grade digital experience."</p>
-              <cite class="work-client-author" data-i18n="work.c5.author">Karim Mansoor · Managing Partner, Apex MENA Capital</cite>
-            </div>
-            <div class="work-tech-strip">
-              <span data-i18n="work.c5.tech1">Bank-Grade AES-256</span>
-              <span data-i18n="work.c5.tech2">DIFC &amp; ADGM Compliant</span>
-              <span data-i18n="work.c5.tech3">Instant PDF Reports</span>
-              <span data-i18n="work.c5.tech4">Node.js + PostgreSQL</span>
-            </div>
-          </article>
-
-          <!-- 06. Wholesale Food Tech Engine (Amman & Istanbul) -->
-          <article class="work-card reveal">
-            <header class="work-card-header">
-              <div class="work-card-meta">
-                <span class="work-market-tag" data-i18n="work.c6.market">Amman · Istanbul</span>
-                <span class="work-service-tag" data-i18n="work.c6.service">B2B Wholesale Engine</span>
-              </div>
-              <div class="work-rating-row">
-                <div class="work-rating-badge">
-                  <span class="work-stars" aria-hidden="true">★★★★★</span>
-                  <span class="work-rating-score" data-i18n="work.c6.score">4.9</span>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c3.score">5.0</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
                 </div>
-                <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c3.title">Bilingual WhatsApp Patient Assistant</h3>
+              <p class="work-card-desc" data-i18n="work.c3.desc">Deployed a KVKK/HIPAA compliant WhatsApp AI assistant for a premier clinic group in Amman. Automatically triages patient inquiries, schedules doctor appointments, and sends reminders in Arabic and English 24/7.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c3.quote">"Resolves 92% of inquiries instantly at any hour. No hold times, zero missed bookings, and our front desk administrative load dropped by half."</p>
+                <cite class="work-client-author" data-i18n="work.c3.author">Dr. Zein H. · Medical Director, Amman Specialty Care</cite>
               </div>
-            </header>
-            <h3 class="work-card-title" data-i18n="work.c6.title">B2B Wholesale Ordering &amp; Multi-Warehouse Sync</h3>
-            <p class="work-card-desc" data-i18n="work.c6.desc">Built a custom wholesale ordering portal for an artisan food distributor supplying 350+ restaurants across Jordan and Turkey. Features real-time inventory locking, credit lines, and driver dispatch optimization.</p>
-            <div class="work-client-quote">
-              <p class="work-client-quote-text" data-i18n="work.c6.quote">"We replaced four disjointed SaaS tools with one platform built specifically for us. Order errors dropped to zero and weekly volume is up 45%."</p>
-              <cite class="work-client-author" data-i18n="work.c6.author">Omar Al-Khatib · Head of Distribution, Zaytouna Foods</cite>
-            </div>
-            <div class="work-tech-strip">
-              <span data-i18n="work.c6.tech1">45% Higher Fulfillment</span>
-              <span data-i18n="work.c6.tech2">Sub-500ms Search</span>
-              <span data-i18n="work.c6.tech3">350+ Restaurants Served</span>
-              <span data-i18n="work.c6.tech4">React + Go + PostgreSQL</span>
-            </div>
-          </article>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c3.tech1">92% Automated Resolution</span>
+                <span data-i18n="work.c3.tech2">Arabic &amp; English Dialects</span>
+                <span data-i18n="work.c3.tech3">24/7 Zero Wait Time</span>
+                <span data-i18n="work.c3.tech4">WhatsApp API + RAG</span>
+              </div>
+            </article>
 
+            <!-- 04. Logistics & Customs Dispatch (Istanbul) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c4.market">Istanbul</span>
+                  <span class="work-service-tag" data-i18n="work.c4.service">Logistics Infrastructure</span>
+                </div>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c4.score">4.9</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+                </div>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c4.title">Cross-Border Fleet &amp; Customs Dispatcher</h3>
+              <p class="work-card-desc" data-i18n="work.c4.desc">Built a mission-critical web dispatcher for a Turkish-Gulf shipping operator, tracking 1,200+ freight containers in real time and auto-generating multilingual customs manifests and client ETA alerts.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c4.quote">"Manifest processing that took 3 hours per convoy now executes in 4 minutes. A game-changing acceleration in our cross-border dispatch velocity."</p>
+                <cite class="work-client-author" data-i18n="work.c4.author">Selim Yılmaz · VP of Logistics, Bosphorus Trans</cite>
+              </div>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c4.tech1">65% Faster Customs</span>
+                <span data-i18n="work.c4.tech2">1,200+ Live Containers</span>
+                <span data-i18n="work.c4.tech3">99.99% Fleet Uptime</span>
+                <span data-i18n="work.c4.tech4">FastAPI + WebSockets</span>
+              </div>
+            </article>
+
+            <!-- 05. FinTech & Private Wealth Portal (The Gulf) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c5.market">The Gulf</span>
+                  <span class="work-service-tag" data-i18n="work.c5.service">FinTech &amp; Wealth Portal</span>
+                </div>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c5.score">5.0</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+                </div>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c5.title">Executive Wealth &amp; Document Vault</h3>
+              <p class="work-card-desc" data-i18n="work.c5.desc">Architected an institutional client portal for a DIFC-regulated boutique wealth firm in Dubai. Features AES-256 encrypted document vaults, automated quarterly PDF performance generation, and biometric MFA.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c5.quote">"Cleared DIFC compliance audits on first review. It provides our high-net-worth investors with an elite, private banking grade digital experience."</p>
+                <cite class="work-client-author" data-i18n="work.c5.author">Karim Mansoor · Managing Partner, Apex MENA Capital</cite>
+              </div>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c5.tech1">Bank-Grade AES-256</span>
+                <span data-i18n="work.c5.tech2">DIFC &amp; ADGM Compliant</span>
+                <span data-i18n="work.c5.tech3">Instant PDF Reports</span>
+                <span data-i18n="work.c5.tech4">Node.js + PostgreSQL</span>
+              </div>
+            </article>
+
+            <!-- 06. Wholesale Food Tech Engine (Amman & Istanbul) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c6.market">Amman · Istanbul</span>
+                  <span class="work-service-tag" data-i18n="work.c6.service">B2B Wholesale Engine</span>
+                </div>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c6.score">4.9</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+                </div>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c6.title">B2B Wholesale Ordering &amp; Multi-Warehouse Sync</h3>
+              <p class="work-card-desc" data-i18n="work.c6.desc">Built a custom wholesale ordering portal for an artisan food distributor supplying 350+ restaurants across Jordan and Turkey. Features real-time inventory locking, credit lines, and driver dispatch optimization.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c6.quote">"We replaced four disjointed SaaS tools with one platform built specifically for us. Order errors dropped to zero and weekly volume is up 45%."</p>
+                <cite class="work-client-author" data-i18n="work.c6.author">Omar Al-Khatib · Head of Distribution, Zaytouna Foods</cite>
+              </div>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c6.tech1">45% Higher Fulfillment</span>
+                <span data-i18n="work.c6.tech2">Sub-500ms Search</span>
+                <span data-i18n="work.c6.tech3">350+ Restaurants Served</span>
+                <span data-i18n="work.c6.tech4">React + Go + PostgreSQL</span>
+              </div>
+            </article>
+
+            <!-- 07. Cloud ERP & Compliance (The Gulf & Amman) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c7.market">The Gulf · Amman</span>
+                  <span class="work-service-tag" data-i18n="work.c7.service">Cloud ERP &amp; Compliance</span>
+                </div>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c7.score">5.0</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+                </div>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c7.title">Multi-Entity VAT &amp; Electronic Invoicing Engine</h3>
+              <p class="work-card-desc" data-i18n="work.c7.desc">Delivered a centralized multi-currency billing and compliance engine for a regional trade holding with entities in KSA, UAE, and Jordan. Fully ZATCA Phase 2 and FTA compliant with automated tax filing export.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c7.quote">"ZATCA clearance was approved on day one without a single audit issue. It unified all four of our regional subsidiaries into one fast ledger."</p>
+                <cite class="work-client-author" data-i18n="work.c7.author">Tariq Al-Ghamdi · Financial Controller, Horizon Gulf Holdings</cite>
+              </div>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c7.tech1">100% ZATCA Phase 2</span>
+                <span data-i18n="work.c7.tech2">Multi-Currency VAT</span>
+                <span data-i18n="work.c7.tech3">Zero Ledger Discrepancies</span>
+                <span data-i18n="work.c7.tech4">PostgreSQL + Node.js</span>
+              </div>
+            </article>
+
+            <!-- 08. Enterprise Legal AI (Istanbul) -->
+            <article class="work-card reveal">
+              <header class="work-card-header">
+                <div class="work-card-meta">
+                  <span class="work-market-tag" data-i18n="work.c8.market">Istanbul</span>
+                  <span class="work-service-tag" data-i18n="work.c8.service">Enterprise AI &amp; RAG</span>
+                </div>
+                <div class="work-rating-row">
+                  <div class="work-rating-badge">
+                    <span class="work-stars" aria-hidden="true">★★★★★</span>
+                    <span class="work-rating-score" data-i18n="work.c8.score">5.0</span>
+                  </div>
+                  <span class="work-verified-pill" data-i18n="work.verified">Verified Delivery</span>
+                </div>
+              </header>
+              <h3 class="work-card-title" data-i18n="work.c8.title">Multilingual Legal Contract Intelligence Agent</h3>
+              <p class="work-card-desc" data-i18n="work.c8.desc">Built a self-hosted AI research assistant for an international corporate law firm in Istanbul. Analyzes cross-border commercial agreements, highlights risk clauses, and cites exact legal precedents in Turkish, Arabic, and English.</p>
+              <div class="work-client-quote">
+                <p class="work-client-quote-text" data-i18n="work.c8.quote">"Reduces 40-page contract audits from 4 hours to 10 minutes. Absolute data privacy because it runs entirely on our private dedicated server."</p>
+                <cite class="work-client-author" data-i18n="work.c8.author">Av. Can Demir · Senior Partner, Demir &amp; Partners Law</cite>
+              </div>
+              <div class="work-tech-strip">
+                <span data-i18n="work.c8.tech1">Private Self-Hosted LLM</span>
+                <span data-i18n="work.c8.tech2">Turkish, Arabic &amp; English</span>
+                <span data-i18n="work.c8.tech3">95% Time Saved on Audits</span>
+                <span data-i18n="work.c8.tech4">Python + Qdrant + PyTorch</span>
+              </div>
+            </article>
+
+          </div>
         </div>
       </div>
     </section>

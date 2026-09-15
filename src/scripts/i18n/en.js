@@ -331,6 +331,32 @@ export const en = {
       tech2:   "Sub-500ms Search",
       tech3:   "350+ Restaurants Served",
       tech4:   "React + Go + PostgreSQL"
+    },
+    c7: {
+      market:  "The Gulf · Amman",
+      service: "Cloud ERP & Compliance",
+      score:   "5.0",
+      title:   "Multi-Entity VAT & Electronic Invoicing Engine",
+      desc:    "Delivered a centralized multi-currency billing and compliance engine for a regional trade holding with entities in KSA, UAE, and Jordan. Fully ZATCA Phase 2 and FTA compliant with automated tax filing export.",
+      quote:   "\"ZATCA clearance was approved on day one without a single audit issue. It unified all four of our regional subsidiaries into one fast ledger.\"",
+      author:  "Tariq Al-Ghamdi · Financial Controller, Horizon Gulf Holdings",
+      tech1:   "100% ZATCA Phase 2",
+      tech2:   "Multi-Currency VAT",
+      tech3:   "Zero Ledger Discrepancies",
+      tech4:   "PostgreSQL + Node.js"
+    },
+    c8: {
+      market:  "Istanbul",
+      service: "Enterprise AI & RAG",
+      score:   "5.0",
+      title:   "Multilingual Legal Contract Intelligence Agent",
+      desc:    "Built a self-hosted AI research assistant for an international corporate law firm in Istanbul. Analyzes cross-border commercial agreements, highlights risk clauses, and cites exact legal precedents in Turkish, Arabic, and English.",
+      quote:   "\"Reduces 40-page contract audits from 4 hours to 10 minutes. Absolute data privacy because it runs entirely on our private dedicated server.\"",
+      author:  "Av. Can Demir · Senior Partner, Demir & Partners Law",
+      tech1:   "Private Self-Hosted LLM",
+      tech2:   "Turkish, Arabic & English",
+      tech3:   "95% Time Saved on Audits",
+      tech4:   "Python + Qdrant + PyTorch"
     }
   },
   contact: {
