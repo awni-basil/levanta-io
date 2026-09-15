@@ -8,6 +8,7 @@ node_modules/
 # Development and agent files
 .gemini/
 .agents/
+.wrangler/
 *.log
 
 # Project meta
