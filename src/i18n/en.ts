@@ -23,7 +23,7 @@ export const en: TranslationDictionary = {
     eyebrow: "Istanbul · Amman · Riyadh · Dubai",
     title: "Websites, Mobile Apps & AI That Grow Your Business.",
     subtitle: "We build high-speed websites, custom mobile apps, and 24/7 WhatsApp AI assistants that run your business on autopilot. 100% owned by you — with zero monthly platform fees.",
-    cta: "Start a Conversation",
+    cta: "Start a Project",
     secondary: "Calculate Timeline & Scope"
   },
   metrics: {

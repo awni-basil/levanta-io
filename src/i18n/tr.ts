@@ -23,7 +23,7 @@ export const tr: TranslationDictionary = {
     eyebrow: "İstanbul · Amman · Körfez",
     title: "İşiniz İçin Özel Yazılım ve Yapay Zeka.",
     subtitle: "Web platformları, mobil uygulamalar, iş akışı otomasyonu ve 7/24 müşterilerinizle ilgilenen yapay zeka asistanları geliştiriyoruz — ekibiniz büyümeye odaklanırken.",
-    cta: "Görüşmeye Başlayın",
+    cta: "Projeyi Başlatın",
     secondary: "Proje Maliyetini Hesaplayın"
   },
   metrics: {

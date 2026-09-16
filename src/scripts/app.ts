@@ -22,9 +22,9 @@ export function initApp(): void {
       intro.classList.add('dismissed');
       setTimeout(() => {
         if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
-      }, 700);
+      }, 450);
     };
-    setTimeout(dismissIntro, 1400);
+    setTimeout(dismissIntro, 750);
     intro.addEventListener('click', dismissIntro, { passive: true });
     intro.addEventListener('touchstart', dismissIntro, { passive: true });
   }
