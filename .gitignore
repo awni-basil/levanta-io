@@ -18,7 +18,6 @@ Thumbs.db
 # Dependencies & Build
 node_modules/
 .wrangler/
-dist/
 .astro/
 legacy/
 

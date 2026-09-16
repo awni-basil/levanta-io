@@ -1,1 +1,5 @@
-# Cloudflare redirects (leave empty if using automatic html handling)
+# Cloudflare redirects for clean URL canonicalization
+/index.html   /   301
+/about.html   /about   301
+/terms.html   /terms   301
+/privacy.html   /privacy   301

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="2" fill="#0A0B0D" stroke="#343943" stroke-width="2"/>
+  <rect x="10" y="10" width="44" height="44" fill="none" stroke="#D4BE9C" stroke-width="1"/>
+  <text x="32" y="44" font-family="'Cormorant Garamond', 'Times New Roman', serif" font-size="34" font-weight="600" fill="#D4BE9C" text-anchor="middle">L</text>
+</svg>
