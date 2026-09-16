@@ -2,88 +2,88 @@ import type { TranslationDictionary } from '../types/i18n';
 
 export const en: TranslationDictionary = {
   meta: {
-    title: "Levanta — Custom Software, Mobile Apps & AI Systems",
-    description: "We build custom web platforms, mobile apps, business automation, and AI agents for companies in Istanbul, Amman, and the Gulf."
+    title: "Levanta — Custom Websites, Mobile Apps & AI Assistants",
+    description: "We design and build fast custom websites, mobile apps, business automation, and 24/7 WhatsApp AI assistants for businesses in Istanbul, Amman, Riyadh, and Dubai."
   },
   nav: {
     services: "Services",
-    work: "Work",
-    estimator: "Estimator",
+    work: "Projects",
+    estimator: "Calculator",
     faq: "FAQ",
-    about: "About Us",
+    about: "About",
     contact: "Contact",
     cta: "Start a Project"
   },
   hero: {
-    eyebrow: "Istanbul · Amman · The Gulf",
-    title: "Custom Software & AI Solutions.",
-    subtitle: "We build web platforms, mobile apps, business automation, and AI assistants that handle your operations around the clock — so your team can focus on growth.",
+    eyebrow: "Istanbul · Amman · Riyadh · Dubai",
+    title: "Websites, Mobile Apps & AI That Grow Your Business.",
+    subtitle: "We build high-speed websites, custom mobile apps, and 24/7 WhatsApp AI assistants that run your business on autopilot. 100% owned by you — with zero monthly platform fees.",
     cta: "Start a Conversation",
-    secondary: "Estimate Your Project"
+    secondary: "Calculate Timeline & Scope"
   },
   metrics: {
     ownership: {
-      label: "Your Code, Forever",
-      sub: "No platform fees. No lock-in. Every line of code belongs to you."
+      label: "100% Yours Forever",
+      sub: "No monthly platform fees, subscriptions, or lock-in. Every line of code belongs to you."
     },
     speed: {
-      label: "Fast Loading",
-      sub: "Pages that load in under a second on every device."
+      label: "Sub-Second Loading",
+      sub: "Opens instantly on every phone and laptop to keep your visitors engaged."
     },
     automation: {
-      label: "Hours Saved Weekly",
-      sub: "Automate the repetitive tasks that drain your team's time."
+      label: "20+ Hours Saved Weekly",
+      sub: "Connect your WhatsApp, invoicing, and CRM so repetitive tasks run on autopilot."
     },
     ai: {
-      label: "Always On",
-      sub: "AI assistants that handle customer inquiries day and night."
+      label: "24/7 AI Availability",
+      sub: "Smart bilingual assistants that capture leads and answer inquiries day and night."
     }
   },
   about: {
     eyebrow: "About Levanta",
-    title: "Built for the Middle East.\nTrusted by growing businesses.",
-    desc: "Levanta is a software and AI development agency operating across Istanbul, Amman, and the Gulf. We build everything from scratch — no templates, no shortcuts, no platform lock-in. Just clean, fast, fully-owned software."
+    title: "Built for Growing Businesses Across the Middle East.",
+    desc: "Levanta is a technology and AI development agency operating across Istanbul, Amman, Riyadh, and Dubai. We build everything from scratch — no templates, no shortcuts, no recurring platform fees. Just clean, fast, fully-owned software."
   },
   quote: {
-    text: "Every business deserves software built for exactly how they work — not adapted from a template someone else chose."
+    text: "Every growing business deserves software built specifically for how they work — not adapted from a rigid template someone else made."
   },
   services: {
     eyebrow: "What We Build",
-    title: "Our Services",
+    title: "Tailored Software Built for Real Business Growth",
     web: {
-      badge: "Web Platforms",
-      title: "Custom Web Development",
-      desc: "Your own website or web app — built exactly the way you need it, loads fast, and belongs to you completely. No monthly fees to any platform, no limits on what it can do.",
+      badge: "Web Development",
+      title: "Custom Websites & Web Platforms",
+      desc: "High-speed websites, client portals, and e-commerce stores tailored to your exact business. No bloated templates, no Shopify fees, and no WordPress maintenance headaches. 100% owned by you.",
       cta: "Inquire About Web",
       tag1: "Loads Under 1 Second",
-      tag2: "No Monthly Fees",
+      tag2: "Zero Monthly Fees",
       tag3: "100% Yours",
       tag4: "Grows With You"
     },
     mobile: {
-      badge: "iOS & Android",
-      title: "Mobile Apps",
-      desc: "An app your customers can download on their phones — iPhone or Android. We handle everything from design to launch, so you can focus on your business.",
+      badge: "Mobile Development",
+      title: "Mobile Apps (iOS & Android)",
+      desc: "Fast, reliable mobile apps your customers will actually love using. Designed with offline support, push notifications, and seamless in-app payments.",
       cta: "Inquire About Mobile",
-      tag1: "iPhone & Android",
+      tag1: "iPhone & Android Ready",
       tag2: "Works Offline",
       tag3: "Push Notifications",
       tag4: "App Store Ready"
     },
     automation: {
-      badge: "Business Automation",
-      title: "Business Automation",
-      desc: "We make your tools talk to each other — your WhatsApp, email, customer list, and invoices — so routine tasks happen on their own. Your team stops doing the same thing over and over.",
+      badge: "Workflow Automation",
+      title: "Business & Workflow Automation",
+      desc: "We link your tools together — WhatsApp, email, CRM, inventory, and accounting — so routine tasks happen automatically without hiring more staff.",
       cta: "Inquire About Automation",
-      tag1: "20+ Hours Saved Weekly",
-      tag2: "WhatsApp & Email",
-      tag3: "No Extra Staff Needed",
-      tag4: "Runs Automatically"
+      tag1: "20+ Hours Saved / Week",
+      tag2: "WhatsApp & Email Sync",
+      tag3: "Zero Manual Entry",
+      tag4: "Runs on Autopilot"
     },
     ai: {
       badge: "AI Assistants",
-      title: "AI Assistants",
-      desc: "A smart assistant that talks to your customers on WhatsApp and your website — answering questions, taking inquiries, and booking appointments — day and night, even when you're not there.",
+      title: "WhatsApp & Website AI Assistants",
+      desc: "Intelligent AI chatbots trained on your real products, pricing, and company policies. They answer inquiries, qualify leads, and book sales on WhatsApp 24/7 in Arabic and English.",
       cta: "Inquire About AI",
       tag1: "Arabic & English",
       tag2: "Works on WhatsApp",
@@ -193,17 +193,17 @@ export const en: TranslationDictionary = {
   },
   faq: {
     eyebrow: "FAQ",
-    title: "Questions We Get Asked",
-    q1q: "What's wrong with using Shopify or WordPress?",
-    q1a: "They work for generic sites, but they charge recurring monthly fees, load slowly, and limit what you can build. Custom software loads faster, does exactly what you need, and costs nothing per month to run. You keep 100% of the code.",
-    q2q: "What is n8n and why does it matter?",
-    q2a: "n8n is an automation tool that connects your apps — your CRM, WhatsApp, invoicing software, spreadsheets — so tasks happen automatically without anyone clicking buttons. We set it up on a private server you own, so you pay nothing per task, ever.",
-    q3q: "Can your AI work on WhatsApp?",
-    q3a: "Yes. We connect AI agents directly to WhatsApp Business, Telegram, and your website. The AI is trained on your products, pricing, and FAQs — so it answers customer questions and captures leads around the clock.",
-    q4q: "Who owns the code?",
-    q4a: "You do, from day one. Every file, every design, every automation workflow belongs to you. We transfer everything to your accounts upon project completion.",
-    q5q: "How long does a project take?",
-    q5a: "Most projects — websites, mobile apps, and AI integrations — are live within 2 to 4 weeks using our weekly sprint system."
+    title: "Clear Answers to Common Questions",
+    q1q: "Why choose custom software over WordPress or Shopify?",
+    q1a: "WordPress and Shopify charge recurring monthly fees, require endless paid plugins, and slow down your site. Custom software is built for your exact business workflow, opens in under one second, has zero monthly subscription fees, and belongs 100% to you forever.",
+    q2q: "How does business automation actually save my company time?",
+    q2a: "We connect the tools your team already uses — like WhatsApp, email, spreadsheets, CRM, and accounting software. When a new inquiry arrives or an order is placed, invoices, notifications, and client updates happen automatically without anyone having to copy-paste data manually.",
+    q3q: "Can your AI assistant work directly on our existing WhatsApp number?",
+    q3a: "Yes. We connect the AI assistant directly to your official WhatsApp Business number. It learns your exact products, services, and prices, and talks to customers naturally in Arabic, English, or Turkish 24 hours a day.",
+    q4q: "Who owns the code and intellectual property?",
+    q4a: "You do, 100%. From day one, all code, designs, databases, and credentials belong to you. We transfer everything to your accounts upon project completion with zero vendor lock-in.",
+    q5q: "How long does a typical project take to build and launch?",
+    q5a: "Most websites, mobile apps, and automation workflows are live within 2 to 4 weeks. We work in rapid weekly milestones, giving you a working preview every week so you can test as we build."
   },
   marquee: {
     m1: "Custom Websites",
@@ -211,97 +211,112 @@ export const en: TranslationDictionary = {
     m3: "Business Automation",
     m4: "Istanbul",
     m5: "Amman",
-    m6: "The Gulf",
+    m6: "Riyadh & Dubai",
     m7: "AI Assistants",
     m8: "WhatsApp Integration",
-    m9: "You Own Everything"
+    m9: "100% Code Ownership"
   },
   markets: {
     eyebrow: "Where We Work",
-    title: "Three cities. One team.",
+    title: "Three hubs. One focused engineering team.",
     istanbul: {
       name: "Istanbul",
-      region: "Turkey · KVKK Compliant",
-      desc: "Levanta's founding base. Strategy, engineering, and client relationships anchored in Karaköy."
+      region: "Turkey · Europe Hub",
+      desc: "Engineering, core software architecture, and client partnerships."
     },
     amman: {
       name: "Amman",
-      region: "Jordan · MENA Operations",
-      desc: "Arabic-language delivery and regional coordination for clients across the Levant and Gulf."
+      region: "Jordan · Levant Operations",
+      desc: "Arabic language AI delivery and regional operations across the Middle East."
     },
     gulf: {
       name: "The Gulf",
-      region: "UAE · Saudi Arabia",
-      desc: "Enterprise projects across DIFC and KAFD. Gulf-compliant infrastructure from day one."
+      region: "Saudi Arabia · UAE",
+      desc: "Enterprise solutions, ZATCA e-invoicing compliance, and private portals across Riyadh and Dubai."
     }
   },
   testimonials: {
-    eyebrow: "What Clients Say",
+    eyebrow: "Client Results",
     t1: {
-      quote: "Levanta rebuilt our entire e-commerce backbone. The new platform loads in under a second and handles three times the traffic we were seeing before — without any platform fees eating into our margins.",
+      quote: "Levanta rebuilt our online store from scratch. Load times dropped from 4.2 seconds to 0.7 seconds, and we handled 3× holiday traffic without paying a single dollar in platform transaction fees.",
       role: "Head of Technology",
       company: "Istanbul Retail Group"
     },
     t2: {
-      quote: "The WhatsApp AI agent qualifies leads overnight so our sales team starts every morning with a warm pipeline. We closed 40% more deals in the first quarter after launch.",
-      role: "Chief Executive",
-      company: "Amman PropTech Firm"
+      quote: "The WhatsApp AI assistant answers customer inquiries overnight and books qualified meetings directly on our calendar. Our sales closed 40% faster in the first quarter after launch.",
+      role: "Managing Director",
+      company: "Amman Clinic Group"
     },
     t3: {
-      quote: "Their n8n integration eliminated three hours of daily manual data entry for our operations team. The system runs silently in the background and we haven't had to touch it since handover.",
-      role: "Operations Director",
-      company: "Gulf Logistics Company"
+      quote: "Their automation connected our CRM, WhatsApp, and invoicing. It eliminated 30+ hours of manual data entry every week and our team has never looked back.",
+      role: "Chief Operating Officer",
+      company: "Riyadh Assets"
     }
   },
   work: {
+    pill: "Case Studies & Projects",
     eyebrow: "Recent Work",
-    title: "Projects We've Delivered",
+    title: "Recent Projects & Proven Results",
+    subtitle: "Real software we've built, deployed, and scaled for companies in Istanbul, Amman, Riyadh, and Dubai.",
+    featured_badge: "Featured Story",
+    read_story: "Read Case Study",
+    read_more: "View Details",
     verified: "Verified Delivery",
     c1: {
       market:  "Istanbul",
-      service: "E-Commerce Engine",
-      score:   "5.0",
-      title:   "Multi-Vendor Retail Platform",
-      desc:    "Rebuilt an entire high-volume online store for a Turkish retail group from the ground up. Features sub-second headless checkout, instant inventory sync across 4 warehouses, and zero recurring monthly fees.",
+      service: "E-Commerce",
+      date:    "August 2026",
+      read_time: "4 min read",
+      title:   "Rebuilding an Istanbul Retail Store for 3× Peak Traffic and 0.7s Load Times",
+      desc:    "A high-volume Turkish fashion brand was losing sales due to slow loading speeds and paying expensive platform fees. We rebuilt their storefront from scratch with instant search, sub-second checkout, and automated multi-warehouse sync.",
       quote:   "\"Levanta delivered our platform on schedule. Load time dropped from 4.2s to 0.7s and peak holiday sales ran at 3× traffic without a single hiccup.\"",
       author:  "Murat K. · Head of Technology, Istanbul Retail Group",
       tech1:   "Loads in 0.7s",
-      tech2:   "Zero SaaS Fees",
+      tech2:   "Zero Platform Fees",
       tech3:   "3× Peak Capacity",
-      tech4:   "Next.js + PostgreSQL"
+      tech4:   "Next.js + Postgres"
     },
     c2: {
-      market:  "The Gulf",
-      service: "Enterprise Automation",
-      score:   "5.0",
-      title:   "Commercial Property & Lease Automation",
-      desc:    "Engineered an end-to-end leasing and collections workflow for a Riyadh property firm, integrating CRM, bank reconciliation, and automated tenant renewals with zero manual data entry.",
+      badge:   "Automation",
+      market:  "Riyadh, KSA",
+      service: "Real Estate Automation",
+      date:    "July 2026",
+      read_time: "3 min read",
+      client:  "Riyadh Assets",
+      title:   "Automating Commercial Property Leases to Save a Riyadh Firm 32+ Hours Weekly",
+      desc:    "Connected their CRM, SADAD banking, and automated contract renewals so leases, invoices, and tenant follow-ups execute automatically without spreadsheets or manual entry.",
       quote:   "\"Saved our operations team 32+ hours every week. Lease renewals and billing execute automatically without missed deadlines or spreadsheet errors.\"",
-      author:  "Faisal Al-Otaibi · Chief Operations Officer, Riyadh Assets",
+      author:  "Faisal Al-Otaibi · COO, Riyadh Assets",
       tech1:   "32+ Hours Saved Weekly",
       tech2:   "SADAD Billing Ready",
       tech3:   "Zero Manual Entry",
-      tech4:   "n8n + Node.js"
+      tech4:   "Node.js + PostgreSQL"
     },
     c3: {
-      market:  "Amman",
-      service: "AI Patient Concierge",
-      score:   "5.0",
-      title:   "Bilingual WhatsApp Patient Assistant",
-      desc:    "Deployed a KVKK/HIPAA compliant WhatsApp AI assistant for a premier clinic group in Amman. Automatically triages patient inquiries, schedules doctor appointments, and sends reminders in Arabic and English 24/7.",
+      badge:   "AI Assistant",
+      market:  "Amman, Jordan",
+      service: "Healthcare AI",
+      date:    "June 2026",
+      read_time: "2 min read",
+      client:  "Amman Specialty Care",
+      title:   "Bilingual WhatsApp AI Concierge That Resolves 92% of Patient Inquiries 24/7",
+      desc:    "Deployed an intelligent WhatsApp assistant for a premier medical clinic in Amman. Handles appointment bookings, doctor schedules, and patient FAQs in Arabic and English around the clock.",
       quote:   "\"Resolves 92% of inquiries instantly at any hour. No hold times, zero missed bookings, and our front desk administrative load dropped by half.\"",
       author:  "Dr. Zein H. · Medical Director, Amman Specialty Care",
-      tech1:   "92% Automated Resolution",
-      tech2:   "Arabic & English Dialects",
+      tech1:   "92% Automated Bookings",
+      tech2:   "Arabic & English",
       tech3:   "24/7 Zero Wait Time",
-      tech4:   "WhatsApp API + RAG"
+      tech4:   "WhatsApp API"
     },
     c4: {
+      badge:   "Web Platform",
       market:  "Istanbul",
-      service: "Logistics Infrastructure",
-      score:   "4.9",
-      title:   "Cross-Border Fleet & Customs Dispatcher",
-      desc:    "Built a mission-critical web dispatcher for a Turkish-Gulf shipping operator, tracking 1,200+ freight containers in real time and auto-generating multilingual customs manifests and client ETA alerts.",
+      service: "Logistics Dispatcher",
+      date:    "May 2026",
+      read_time: "4 min read",
+      client:  "Bosphorus Trans",
+      title:   "Cross-Border Fleet Dispatcher Tracking 1,200+ Freight Containers in Real Time",
+      desc:    "Engineered a live tracking portal and automated customs manifest generator for a regional shipping operator, reducing 3-hour customs paperwork down to 4 minutes.",
       quote:   "\"Manifest processing that took 3 hours per convoy now executes in 4 minutes. A game-changing acceleration in our cross-border dispatch velocity.\"",
       author:  "Selim Yılmaz · VP of Logistics, Bosphorus Trans",
       tech1:   "65% Faster Customs",
@@ -310,56 +325,52 @@ export const en: TranslationDictionary = {
       tech4:   "FastAPI + WebSockets"
     },
     c5: {
-      market:  "The Gulf",
-      service: "FinTech & Wealth Portal",
-      score:   "5.0",
-      title:   "Executive Wealth & Document Vault",
-      desc:    "Architected an institutional client portal for a DIFC-regulated boutique wealth firm in Dubai. Features AES-256 encrypted document vaults, automated quarterly PDF performance generation, and biometric MFA.",
+      badge:   "Web Platform",
+      market:  "Dubai (DIFC)",
+      service: "Wealth Management Portal",
+      date:    "March 2026",
+      read_time: "3 min read",
+      client:  "Apex MENA Capital",
+      title:   "Institutional Client Portal & Encrypted Document Vault for a Dubai Wealth Firm",
+      desc:    "Architected a secure private banking portal with AES-256 encrypted document vaults, automated quarterly PDF performance reports, and biometric login compliant with DIFC standards.",
       quote:   "\"Cleared DIFC compliance audits on first review. It provides our high-net-worth investors with an elite, private banking grade digital experience.\"",
       author:  "Karim Mansoor · Managing Partner, Apex MENA Capital",
-      tech1:   "Bank-Grade AES-256",
-      tech2:   "DIFC & ADGM Compliant",
+      tech1:   "Bank-Grade Encryption",
+      tech2:   "DIFC Compliant",
       tech3:   "Instant PDF Reports",
       tech4:   "Node.js + PostgreSQL"
     },
     c6: {
-      market:  "Amman · Istanbul",
-      service: "B2B Wholesale Engine",
-      score:   "4.9",
-      title:   "B2B Wholesale Ordering & Multi-Warehouse Sync",
-      desc:    "Built a custom wholesale ordering portal for an artisan food distributor supplying 350+ restaurants across Jordan and Turkey. Features real-time inventory locking, credit lines, and driver dispatch optimization.",
+      badge:   "Mobile App",
+      market:  "Amman & Istanbul",
+      service: "B2B Wholesale Ordering",
+      date:    "April 2026",
+      read_time: "3 min read",
+      client:  "Zaytouna Foods",
+      title:   "B2B Wholesale Ordering App Serving 350+ Restaurants with Zero Order Errors",
+      desc:    "Replaced four disjointed SaaS tools with one dedicated ordering app. Restaurant orders flow directly to kitchen dispatch with real-time inventory locking and route optimization.",
       quote:   "\"We replaced four disjointed SaaS tools with one platform built specifically for us. Order errors dropped to zero and weekly volume is up 45%.\"",
       author:  "Omar Al-Khatib · Head of Distribution, Zaytouna Foods",
       tech1:   "45% Higher Fulfillment",
       tech2:   "Sub-500ms Search",
       tech3:   "350+ Restaurants Served",
-      tech4:   "React + Go + PostgreSQL"
+      tech4:   "Mobile App + PostgreSQL"
     },
     c7: {
-      market:  "The Gulf · Amman",
-      service: "Cloud ERP & Compliance",
-      score:   "5.0",
-      title:   "Multi-Entity VAT & Electronic Invoicing Engine",
-      desc:    "Delivered a centralized multi-currency billing and compliance engine for a regional trade holding with entities in KSA, UAE, and Jordan. Fully ZATCA Phase 2 and FTA compliant with automated tax filing export.",
+      badge:   "Automation",
+      market:  "Riyadh & Amman",
+      service: "Electronic Invoicing",
+      date:    "February 2026",
+      read_time: "3 min read",
+      client:  "Horizon Gulf",
+      title:   "Automated Multi-Entity VAT & Electronic Billing Engine Across KSA & Jordan",
+      desc:    "Built an automated billing hub for a regional holding company, eliminating manual tax reporting discrepancies and syncing multi-currency sales ledgers automatically.",
       quote:   "\"ZATCA clearance was approved on day one without a single audit issue. It unified all four of our regional subsidiaries into one fast ledger.\"",
       author:  "Tariq Al-Ghamdi · Financial Controller, Horizon Gulf Holdings",
-      tech1:   "100% ZATCA Phase 2",
-      tech2:   "Multi-Currency VAT",
+      tech1:   "100% ZATCA Compliant",
+      tech2:   "Multi-Currency Invoicing",
       tech3:   "Zero Ledger Discrepancies",
       tech4:   "PostgreSQL + Node.js"
-    },
-    c8: {
-      market:  "Istanbul",
-      service: "Enterprise AI & RAG",
-      score:   "5.0",
-      title:   "Multilingual Legal Contract Intelligence Agent",
-      desc:    "Built a self-hosted AI research assistant for an international corporate law firm in Istanbul. Analyzes cross-border commercial agreements, highlights risk clauses, and cites exact legal precedents in Turkish, Arabic, and English.",
-      quote:   "\"Reduces 40-page contract audits from 4 hours to 10 minutes. Absolute data privacy because it runs entirely on our private dedicated server.\"",
-      author:  "Av. Can Demir · Senior Partner, Demir & Partners Law",
-      tech1:   "Private Self-Hosted LLM",
-      tech2:   "Turkish, Arabic & English",
-      tech3:   "95% Time Saved on Audits",
-      tech4:   "Python + Qdrant + PyTorch"
     }
   },
   contact: {
