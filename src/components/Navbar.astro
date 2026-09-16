@@ -5,64 +5,110 @@ export interface Props {
 
 const { activePath = '/' } = Astro.props;
 const phoneRaw = "905332570383";
-const phoneDisplay = "+90 533 257 0383";
 ---
 
 <header class="site-header" role="banner" dir="ltr">
   <div class="container nav-wrapper">
 
+    <!-- Brand Logo -->
     <a href="/" class="brand-anchor" aria-label="Levanta Home">
       <span class="brand-wordmark">LEVANTA</span>
     </a>
 
+    <!-- Primary Navigation (Uncluttered & Focused) -->
     <nav class="nav-menu" aria-label="Primary Navigation">
       <a href="/#services"  class="nav-link" data-i18n="nav.services">Services</a>
-      <a href="/#work"      class="nav-link" data-i18n="nav.work">Work</a>
-      <a href="/#estimator" class="nav-link" data-i18n="nav.estimator">Estimator</a>
-      <a href="/#faq"       class="nav-link" data-i18n="nav.faq">FAQ</a>
-      <a href="/about"      class={`nav-link ${activePath === '/about' ? 'active' : ''}`} data-i18n="nav.about">About Us</a>
-      <a href="/#contact"   class="nav-link" data-i18n="nav.contact">Contact</a>
+      <a href="/#work"      class="nav-link" data-i18n="nav.work">Projects</a>
+      <a href="/#estimator" class="nav-link" data-i18n="nav.estimator">Calculator</a>
+      <a href="/about"      class={`nav-link ${activePath === '/about' ? 'active' : ''}`} data-i18n="nav.about">About</a>
     </nav>
 
+    <!-- Navigation Controls -->
     <div class="nav-controls">
-      <!-- Direct Contact Quick Links -->
-      <div class="nav-contact-pill-group">
-        <a href={`tel:+${phoneRaw}`} class="nav-phone-link" aria-label={`Call ${phoneDisplay}`}>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-          </svg>
-          <span class="nav-phone-text">{phoneDisplay}</span>
-        </a>
 
-        <a
-          href={`https://wa.me/${phoneRaw}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="nav-whatsapp-link js-magnetic"
-          data-whatsapp-link
-          aria-label={`WhatsApp ${phoneDisplay}`}
-          title="Chat on WhatsApp"
+      <!-- Modern Luxury Language Dropdown -->
+      <div class="lang-dropdown-wrap" id="lang-dropdown-wrap">
+        <button
+          type="button"
+          class="lang-trigger-btn"
+          id="lang-trigger-btn"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-label="Select Language"
         >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+          <svg class="globe-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
           </svg>
-          <span class="nav-whatsapp-label">WhatsApp</span>
-        </a>
+          <span class="active-lang-code" id="header-active-lang">EN</span>
+          <svg class="chevron-icon" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+
+        <!-- Dropdown Menu -->
+        <div class="lang-dropdown-menu" id="lang-dropdown-menu" role="menu">
+          <div class="lang-menu-label">Select Language</div>
+          <button type="button" class="lang-option-btn active" data-lang-btn="en" role="menuitem">
+            <span class="lang-code-pill">EN</span>
+            <div class="lang-text-group">
+              <span class="lang-name">English</span>
+              <span class="lang-native">Global</span>
+            </div>
+            <svg class="check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </button>
+          
+          <button type="button" class="lang-option-btn" data-lang-btn="ar" role="menuitem">
+            <span class="lang-code-pill">عربي</span>
+            <div class="lang-text-group">
+              <span class="lang-name">العربية</span>
+              <span class="lang-native">الشرق الأوسط</span>
+            </div>
+            <svg class="check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </button>
+          
+          <button type="button" class="lang-option-btn" data-lang-btn="tr" role="menuitem">
+            <span class="lang-code-pill">TR</span>
+            <div class="lang-text-group">
+              <span class="lang-name">Türkçe</span>
+              <span class="lang-native">Türkiye</span>
+            </div>
+            <svg class="check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </button>
+        </div>
       </div>
 
-      <!-- Language Selector -->
-      <div class="lang-selector" role="group" aria-label="Language Selector" dir="ltr">
-        <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
-        <button type="button" class="lang-btn"        data-lang-btn="ar" aria-pressed="false">ع</button>
-        <button type="button" class="lang-btn"        data-lang-btn="tr" aria-pressed="false">TR</button>
-      </div>
+      <!-- Compact WhatsApp Direct Link -->
+      <a
+        href={`https://wa.me/${phoneRaw}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-whatsapp-pill js-magnetic"
+        data-whatsapp-link
+        aria-label="Chat on WhatsApp"
+        title="Chat on WhatsApp"
+      >
+        <span class="wa-status-dot"></span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+        <span class="wa-pill-text">WhatsApp</span>
+      </a>
 
-      <!-- Main CTA Button -->
+      <!-- Primary CTA Button -->
       <button type="button" class="btn btn-primary btn-sm js-magnetic" id="nav-cta" data-open-contact data-i18n="nav.cta">
         Get in Touch
       </button>
     </div>
 
+    <!-- Mobile Nav Toggle -->
     <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -70,67 +116,391 @@ const phoneDisplay = "+90 533 257 0383";
 </header>
 
 <style>
-  .nav-contact-pill-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  /* ══════════════════════════════════════════════════════════════════
+     MODERN SPACIOUS NAVBAR & LUXURY DROPDOWN
+     ══════════════════════════════════════════════════════════════════ */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    transition: background 0.3s ease, border-color 0.3s ease;
   }
 
-  .nav-phone-link {
+  .nav-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    gap: 24px;
+  }
+
+  .brand-anchor {
+    text-decoration: none;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    font-size: 0.8125rem;
+    flex-shrink: 0;
+  }
+
+  .brand-wordmark {
+    font-family: var(--display);
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #0f172a;
+    transition: color 0.2s ease;
+  }
+
+  .brand-anchor:hover .brand-wordmark {
+    color: var(--gold, #d97706);
+  }
+
+  /* Center Menu: Clean, Spaced, Uncluttered */
+  .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .nav-link {
+    font-family: var(--sans);
+    font-size: 0.9rem;
     font-weight: 500;
-    color: var(--text-2);
+    color: #475569;
     text-decoration: none;
-    padding: 6px 12px;
+    transition: color 0.2s ease;
+    position: relative;
+    padding: 6px 0;
+  }
+
+  .nav-link:hover,
+  .nav-link.active {
+    color: #0f172a;
+  }
+
+  .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #0f172a;
+    border-radius: 2px;
+  }
+
+  /* Right Controls Cluster */
+  .nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+  }
+
+  /* ── MODERN LANGUAGE DROPDOWN ── */
+  .lang-dropdown-wrap {
+    position: relative;
+  }
+
+  .lang-trigger-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 13px;
     border-radius: 9999px;
-    background: var(--raised);
-    border: 1px solid var(--line);
-    transition: all 0.2s ease;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #0f172a;
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .lang-trigger-btn:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  }
+
+  .lang-trigger-btn[aria-expanded="true"] {
+    border-color: #0f172a;
+    background: #f8fafc;
+  }
+
+  .globe-icon {
+    color: #64748b;
+    transition: color 0.2s ease;
+  }
+
+  .lang-trigger-btn:hover .globe-icon {
+    color: #0f172a;
+  }
+
+  .active-lang-code {
+    letter-spacing: 0.04em;
+    font-size: 0.8125rem;
+  }
+
+  .chevron-icon {
+    color: #94a3b8;
+    transition: transform 0.25s ease;
+  }
+
+  .lang-trigger-btn[aria-expanded="true"] .chevron-icon {
+    transform: rotate(180deg);
+  }
+
+  /* Dropdown Menu Floating Card */
+  .lang-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 210px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 6px;
+    box-shadow: 0 16px 36px -4px rgba(15, 23, 42, 0.14), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px) scale(0.97);
+    transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.2s;
+    z-index: 1100;
+  }
+
+  :global([dir="rtl"]) .lang-dropdown-menu {
+    right: auto;
+    left: 0;
+  }
+
+  .lang-dropdown-wrap.is-open .lang-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+  }
+
+  .lang-menu-label {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #94a3b8;
+    padding: 6px 10px 4px;
+  }
+
+  .lang-option-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.15s ease, color 0.15s ease;
     font-family: var(--sans);
   }
 
-  .nav-phone-link:hover {
-    color: var(--gold-dk);
-    border-color: var(--gold);
-    background: #ffffff;
+  :global([dir="rtl"]) .lang-option-btn {
+    text-align: right;
   }
 
-  .nav-whatsapp-link {
+  .lang-option-btn:hover {
+    background: #f8fafc;
+  }
+
+  .lang-option-btn.active {
+    background: #f1f5f9;
+  }
+
+  .lang-code-pill {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    color: #64748b;
+    background: #e2e8f0;
+    padding: 3px 6px;
+    border-radius: 5px;
+    letter-spacing: 0.04em;
+    min-width: 32px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .lang-option-btn.active .lang-code-pill {
+    background: #0f172a;
+    color: #ffffff;
+  }
+
+  .lang-text-group {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    margin: 0 4px;
+  }
+
+  .lang-name {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #0f172a;
+    line-height: 1.2;
+  }
+
+  .lang-native {
+    font-size: 0.7rem;
+    color: #64748b;
+    margin-top: 1px;
+  }
+
+  .check-icon {
+    color: #0f172a;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.15s ease, transform 0.15s ease;
+    flex-shrink: 0;
+  }
+
+  .lang-option-btn.active .check-icon {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  /* ── COMPACT WHATSAPP PILL ── */
+  .nav-whatsapp-pill {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 7px;
     font-size: 0.8125rem;
     font-weight: 600;
     color: #15803d;
-    background: rgba(34, 197, 94, 0.1);
-    border: 1px solid rgba(34, 197, 94, 0.3);
+    background: #f0fdf4;
+    border: 1px solid rgba(34, 197, 94, 0.35);
     text-decoration: none;
-    padding: 6px 12px;
+    padding: 7px 14px;
     border-radius: 9999px;
     transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
     font-family: var(--sans);
   }
 
-  .nav-whatsapp-link:hover {
+  .nav-whatsapp-pill:hover {
     background: #22c55e;
     color: #ffffff;
     border-color: #22c55e;
     transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.25);
+    box-shadow: 0 4px 14px rgba(34, 197, 94, 0.28);
   }
 
-  @media (max-width: 1100px) {
-    .nav-phone-link {
+  .wa-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 9999px;
+    background: #22c55e;
+    box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.2);
+    animation: wa-pulse 2s infinite ease-in-out;
+  }
+
+  .nav-whatsapp-pill:hover .wa-status-dot {
+    background: #ffffff;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.4);
+  }
+
+  @keyframes wa-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.35); opacity: 0.7; }
+  }
+
+  /* Responsive Rules for uncluttered Navbar */
+  @media (max-width: 992px) {
+    .nav-menu {
       display: none;
     }
   }
 
-  @media (max-width: 860px) {
-    .nav-contact-pill-group {
+  @media (max-width: 580px) {
+    .wa-pill-text {
       display: none;
+    }
+    .nav-whatsapp-pill {
+      padding: 7px 9px;
+    }
+    .nav-wrapper {
+      height: 64px;
+    }
+    #nav-cta {
+      padding: 7px 14px;
+      font-size: 0.78rem;
     }
   }
 </style>
+
+<script>
+  // Modern Language Dropdown Toggle and Label Synchronization
+  document.addEventListener('DOMContentLoaded', () => {
+    const wrap = document.getElementById('lang-dropdown-wrap');
+    const trigger = document.getElementById('lang-trigger-btn');
+    const menu = document.getElementById('lang-dropdown-menu');
+    const activeCodeEl = document.getElementById('header-active-lang');
+
+    if (!wrap || !trigger || !menu) return;
+
+    // Toggle on trigger click
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = wrap.classList.toggle('is-open');
+      trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    // Close on click outside
+    document.addEventListener('click', (e) => {
+      if (!wrap.contains(e.target as Node)) {
+        wrap.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && wrap.classList.contains('is-open')) {
+        wrap.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+        trigger.focus();
+      }
+    });
+
+    // Update active label when language changes
+    const updateHeaderLabel = () => {
+      const currentLang = document.documentElement.lang || 'en';
+      if (activeCodeEl) {
+        activeCodeEl.textContent = currentLang === 'ar' ? 'عربي' : currentLang.toUpperCase();
+      }
+      
+      // Update checkmark/active in menu
+      menu.querySelectorAll<HTMLElement>('.lang-option-btn').forEach(btn => {
+        const lang = btn.getAttribute('data-lang-btn');
+        btn.classList.toggle('active', lang === currentLang);
+      });
+    };
+
+    // Close dropdown on option selection
+    menu.querySelectorAll('.lang-option-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        wrap.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+        setTimeout(updateHeaderLabel, 50);
+      });
+    });
+
+    // Listen for global localechange event
+    window.addEventListener('localechange', updateHeaderLabel);
+    updateHeaderLabel();
+  });
+</script>
