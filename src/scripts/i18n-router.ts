@@ -101,6 +101,8 @@ export class I18nRouter {
       pageMeta = this.dict.privacy_meta;
     } else if (pathname.includes('about') && this.dict.about_meta) {
       pageMeta = this.dict.about_meta;
+    } else if (pathname.includes('services') && this.dict.services_meta) {
+      pageMeta = this.dict.services_meta;
     }
 
     if (pageMeta) {

@@ -17,7 +17,7 @@ const phoneRaw = "905332570383";
 
     <!-- Primary Navigation (Uncluttered & Focused) -->
     <nav class="nav-menu" aria-label="Primary Navigation">
-      <a href="/#services"  class="nav-link" data-i18n="nav.services">Services</a>
+      <a href="/services"   class={`nav-link ${activePath === '/services' ? 'active' : ''}`} data-i18n="nav.services">Services</a>
       <a href="/#work"      class="nav-link" data-i18n="nav.work">Projects</a>
       <a href="/#estimator" class="nav-link" data-i18n="nav.estimator">Calculator</a>
       <a href="/about"      class={`nav-link ${activePath === '/about' ? 'active' : ''}`} data-i18n="nav.about">About</a>

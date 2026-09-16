@@ -8,6 +8,7 @@ export interface MetaTranslation {
 export interface TranslationDictionary {
   meta: MetaTranslation;
   about_meta?: MetaTranslation;
+  services_meta?: MetaTranslation;
   terms_meta?: MetaTranslation;
   privacy_meta?: MetaTranslation;
   nav: {
