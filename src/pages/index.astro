@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Metrics from '../components/Metrics.astro';
+import Marquee from '../components/Marquee.astro';
+import Services from '../components/Services.astro';
+import WorkSlider from '../components/WorkSlider.astro';
+import Estimator from '../components/Estimator.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import ContactForm from '../components/ContactForm.astro';
+import MobileStickyBar from '../components/MobileStickyBar.astro';
+---
+
+<BaseLayout
+  title="Levanta — Custom Software, Mobile Apps & AI Systems"
+  description="We build custom web platforms, mobile apps, business automation, and AI agents for companies in Istanbul, Amman, and the Gulf."
+  canonical="https://levanta-io.com/"
+  activePath="/"
+  showIntroLoader={true}
+>
+  <main id="main-content" role="main">
+    <Hero />
+    <Metrics />
+    <Marquee />
+    <Services />
+    <WorkSlider />
+    <Estimator />
+    <FaqAccordion />
+    <ContactForm />
+  </main>
+
+  <MobileStickyBar />
+</BaseLayout>

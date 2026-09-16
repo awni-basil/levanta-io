@@ -1,0 +1,64 @@
+---
+export interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  ogImage?: string;
+  schema?: Record<string, any>;
+}
+
+const {
+  title = "Levanta — Custom Software, Mobile Apps & AI Systems",
+  description = "We build custom web platforms, mobile apps, business automation, and AI agents for companies in Istanbul, Amman, and the Gulf.",
+  canonical = "https://levanta-io.com/",
+  ogImage = "https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png",
+  schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://levanta-io.com/#organization",
+        "name": "Levanta",
+        "url": "https://levanta-io.com/",
+        "logo": "https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://levanta-io.com/#website",
+        "url": "https://levanta-io.com/",
+        "name": "Levanta",
+        "publisher": { "@id": "https://levanta-io.com/#organization" }
+      }
+    ]
+  }
+} = Astro.props;
+---
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href={canonical} />
+
+<link rel="alternate" hreflang="en" href={`${canonical}?lang=en`} />
+<link rel="alternate" hreflang="ar" href={`${canonical}?lang=ar`} />
+<link rel="alternate" hreflang="tr" href={`${canonical}?lang=tr`} />
+<link rel="alternate" hreflang="x-default" href={canonical} />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content={canonical} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={ogImage} />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:image" content={ogImage} />
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="/assets/images/brand/favicon.svg" />
+<link rel="apple-touch-icon" href="/assets/images/brand/favicon.svg" />
+
+<!-- Structured Data -->
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />

@@ -12,35 +12,53 @@ Organized according to enterprise-grade web standards across 6 core non-function
 
 ```
 levanta-io/
-├── assets/
-│   ├── images/
-│   │   └── brand/
-│   │       ├── levanta-logo-withbackground.png
-│   │       ├── levanta-logo-withnobackground.png
-│   │       └── favicon.svg (Champagne monogram on Obsidian)
-│   └── icons/
-├── src/
-│   ├── styles/
-│   │   ├── tokens.css (Corporate Identity Standards Release 3.0 design tokens)
-│   │   ├── reset.css (WCAG 2.2 AA accessibility baseline & logical properties)
-│   │   ├── typography.css (1.25 modular scale: Cormorant Garamond, Inter, IBM Plex Mono, IBM Plex Sans Arabic, Amiri)
-│   │   ├── layout.css (12-column grid, 4px base scale, bi-directional RTL/LTR support)
-│   │   ├── components.css (Buttons 36px, hairline elevation, zero-shadow restraint, state banners, record cards)
-│   │   └── main.css (Unified style entry point)
-│   └── scripts/
-│       ├── i18n/
-│       │   ├── en.js (English corporate dictionary)
-│       │   ├── ar.js (Arabic regional RTL dictionary)
-│       │   └── tr.js (Turkish corporate dictionary)
-│       ├── i18n-router.js (Multi-language switcher & dynamic RTL/LTR layout controller)
-│       ├── security.js (Token-bucket rate limiter, honeypot bot trap, input sanitizer)
-│       ├── telemetry.js (Core Web Vitals PerformanceObserver & client error boundary)
-│       ├── analytics.js (GDPR/privacy consent manager & event logger)
-│       └── app.js (Main orchestrator & proposal modal controller)
 ├── public/
+│   ├── assets/
+│   │   └── images/brand/
+│   ├── _headers (Cloudflare security & cache headers)
+│   ├── _redirects (301 redirects preserving legacy URLs)
 │   ├── robots.txt (Production crawler guidelines)
 │   └── sitemap.xml (Multilingual sitemap with alternate hreflangs)
-├── index.html (Semantic HTML5, single H1, Open Graph, Twitter Card, Schema.org JSON-LD)
+├── src/
+│   ├── components/ (Reusable UI components)
+│   │   ├── Navbar.astro
+│   │   ├── MobileDrawer.astro
+│   │   ├── MobileStickyBar.astro
+│   │   ├── WhatsAppButton.astro
+│   │   ├── Hero.astro
+│   │   ├── Services.astro
+│   │   ├── WorkSlider.astro
+│   │   ├── Estimator.astro
+│   │   ├── ContactForm.astro
+│   │   ├── FaqAccordion.astro
+│   │   ├── Footer.astro
+│   │   ├── SEO.astro
+│   │   ├── CookieBanner.astro
+│   │   └── CustomCursor.astro
+│   ├── layouts/
+│   │   └── BaseLayout.astro (Unified HTML5 envelope & metadata)
+│   ├── pages/
+│   │   ├── index.astro
+│   │   ├── about.astro
+│   │   ├── privacy.astro
+│   │   └── terms.astro
+│   ├── i18n/ (Fully typed translation dictionaries)
+│   │   ├── en.ts (English)
+│   │   ├── ar.ts (Arabic RTL)
+│   │   └── tr.ts (Turkish)
+│   ├── scripts/ (TypeScript client modules)
+│   │   ├── app.ts (Main client orchestrator & WhatsApp controller)
+│   │   ├── i18n-router.ts (Language switcher & RTL controller)
+│   │   ├── security.ts (Rate limiter & honeypot spam traps)
+│   │   ├── telemetry.ts (Core Web Vitals PerformanceObserver)
+│   │   ├── analytics.ts (GDPR privacy consent manager)
+│   │   └── cursor.ts (Custom cursor tracking)
+│   ├── styles/
+│   │   └── main.css (Unified style entry point with design tokens)
+│   └── types/
+│       └── i18n.ts (TypeScript translation dictionary interfaces)
+├── astro.config.mjs
+├── tsconfig.json
 ├── package.json
 └── README.md
 ```
@@ -58,13 +76,35 @@ levanta-io/
 
 ---
 
-## Local Development
+## Architecture & Tooling (Release 4.0)
+
+Modernized using **Astro 5** and **TypeScript**:
+- **Zero-JS Static HTML Generation**: Pre-rendered at build time into `./dist` for 100/100 Core Web Vitals and optimal search indexing.
+- **Component Modularity**: Reusable layouts (`BaseLayout.astro`) and components (`Navbar`, `Footer`, `SEO`, `Estimator`, `WorkSlider`, `ContactForm`).
+- **Strict Type Safety**: Fully typed translation dictionaries (`en.ts`, `ar.ts`, `tr.ts`) and TypeScript client modules.
+- **Cloudflare Integration**: Configured with `wrangler.jsonc` deploying `./dist`.
+
+---
+
+## Local Development & Operations
 
 ```bash
 # Install dependencies
 npm install
 
-# Run local development server with live reload
+# Start development server with instant HMR (Vite)
 npm run dev
-# Server runs at http://localhost:3000
+
+# Run full TypeScript & Astro diagnostics
+npm run check
+
+# Build production static bundle (dist/)
+npm run build
+
+# Preview production build locally
+npm run preview
+
+# Deploy to Cloudflare
+npm run deploy
 ```
+

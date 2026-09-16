@@ -1,4 +1,6 @@
-export const en = {
+import type { TranslationDictionary } from '../types/i18n';
+
+export const en: TranslationDictionary = {
   meta: {
     title: "Levanta — Custom Software, Mobile Apps & AI Systems",
     description: "We build custom web platforms, mobile apps, business automation, and AI agents for companies in Istanbul, Amman, and the Gulf."
@@ -383,11 +385,21 @@ export const en = {
       success: "Message received. We'll be in touch within one business day.",
       error: "Something went wrong. Please try again or email us directly.",
       rateLimit: "Please wait a moment before sending another message."
-    }
+    },
+    phone: "+90 533 257 0383",
+    phone_label: "Direct Call",
+    whatsapp_label: "WhatsApp Direct",
+    whatsapp_cta: "Chat on WhatsApp"
+  },
+  whatsapp: {
+    defaultMsg: "Hello Levanta, I'm interested in discussing a project (custom software, web, mobile, or AI). Could we connect?",
+    cta: "Chat on WhatsApp",
+    estimatorMsg: "Hello Levanta, I generated a project estimate on your website:"
   },
   sticky: {
     text: "Available for New Projects",
-    cta: "Get a Quote"
+    cta: "Get a Quote",
+    whatsapp: "WhatsApp"
   },
   footer: {
     tagline: "Custom Software & AI for the Modern Middle East.",

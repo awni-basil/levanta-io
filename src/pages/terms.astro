@@ -1,67 +1,13 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — Levanta</title>
-  <meta name="description" content="Terms of Service governing the use of Levanta's digital services, platforms, and website." />
-  <meta name="robots" content="noindex, follow" />
-  <link rel="canonical" href="https://levanta-io.com/terms.html" />
-  <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/main.css?v=3.2" />
-</head>
-<body>
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
 
-  <!-- ── HEADER ── -->
-  <header class="site-header" role="banner">
-    <div class="container nav-wrapper">
-      <a href="index.html" class="brand-anchor" aria-label="Levanta Home">
-        <span class="brand-wordmark">LEVANTA</span>
-      </a>
-      <nav class="nav-menu" aria-label="Primary Navigation">
-        <a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a>
-        <a href="index.html#work"     class="nav-link" data-i18n="nav.work">Work</a>
-        <a href="about.html"          class="nav-link" data-i18n="nav.about">About Us</a>
-        <a href="index.html#contact"  class="nav-link" data-i18n="nav.contact">Contact</a>
-      </nav>
-      <div class="nav-controls">
-        <div class="lang-selector" role="group" aria-label="Language Selector" dir="ltr">
-          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn"        data-lang-btn="ar" aria-pressed="false">ع</button>
-          <button type="button" class="lang-btn"        data-lang-btn="tr" aria-pressed="false">TR</button>
-        </div>
-        <a href="index.html" class="btn btn-secondary btn-sm" data-i18n="terms.back">← Back to Site</a>
-      </div>
-      <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- ── MOBILE DRAWER ── -->
-  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
-    <div class="mobile-drawer-inner">
-      <nav aria-label="Mobile Navigation">
-        <a href="index.html#services" class="mobile-nav-link" data-i18n="nav.services">Services</a>
-        <a href="index.html#work"     class="mobile-nav-link" data-i18n="nav.work">Work</a>
-        <a href="about.html"          class="mobile-nav-link" data-i18n="nav.about">About Us</a>
-        <a href="index.html#contact"  class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
-      </nav>
-      <div class="mobile-drawer-lang">
-        <span class="caption" style="color:var(--text-3);margin-bottom:8px;display:block;">Language / اللغة / Dil</span>
-        <div class="lang-selector" role="group" aria-label="Mobile Language Selector" dir="ltr">
-          <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
-          <button type="button" class="lang-btn"        data-lang-btn="ar">ع</button>
-          <button type="button" class="lang-btn"        data-lang-btn="tr">TR</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ── MAIN ── -->
+<BaseLayout
+  title="Terms of Service — Levanta"
+  description="Levanta's Terms of Service — legal terms and conditions for our digital infrastructure and software development services."
+  canonical="https://levanta-io.com/terms"
+  activePath="/terms"
+>
   <main id="main-content" role="main">
     <section class="legal-page">
       <div class="container">
@@ -127,7 +73,7 @@
           <p data-i18n="terms.s10_p2">Upon termination, the client is responsible for all fees for work completed up to the termination date. Levanta will deliver all completed work product upon receipt of outstanding payment.</p>
 
           <h2 data-i18n="terms.s11_title">11. Data Protection</h2>
-          <p data-i18n-html="terms.s11_p1">Levanta processes personal data in accordance with its <a href="privacy.html">Privacy Policy</a> and applicable data protection laws, including the EU General Data Protection Regulation (GDPR), the Turkish Personal Data Protection Law (KVKK), and the Saudi Personal Data Protection Law (PDPL) where applicable. Where Levanta processes personal data on behalf of a client, the parties shall enter into a separate Data Processing Agreement as required by Article 28 of the GDPR.</p>
+          <p data-i18n-html="terms.s11_p1">Levanta processes personal data in accordance with its <a href="/privacy">Privacy Policy</a> and applicable data protection laws, including the EU General Data Protection Regulation (GDPR), the Turkish Personal Data Protection Law (KVKK), and the Saudi Personal Data Protection Law (PDPL) where applicable. Where Levanta processes personal data on behalf of a client, the parties shall enter into a separate Data Processing Agreement as required by Article 28 of the GDPR.</p>
 
           <h2 data-i18n="terms.s12_title">12. Governing Law and Dispute Resolution</h2>
           <p data-i18n-html="terms.s12_p1">These Terms and any dispute arising out of or in connection with them shall be governed by and construed in accordance with the laws of the <strong>Republic of Turkey</strong>, without regard to its conflict of law provisions.</p>
@@ -143,7 +89,7 @@
           <p data-i18n="terms.s15_intro">For questions or concerns regarding these Terms of Service, please contact:</p>
           <ul>
             <li data-i18n-html="terms.s15_email"><strong>Email:</strong> <a href="mailto:legal@levanta-io.com">legal@levanta-io.com</a></li>
-            <li data-i18n-html="terms.s15_web"><strong>Website:</strong> <a href="index.html#contact">levanta-io.com</a></li>
+            <li data-i18n-html="terms.s15_web"><strong>Website:</strong> <a href="/#contact">levanta-io.com</a></li>
             <li data-i18n="terms.s15_markets"><strong>Operating Markets:</strong> Istanbul, Amman, The Gulf</li>
           </ul>
 
@@ -151,30 +97,51 @@
       </div>
     </section>
   </main>
+</BaseLayout>
 
-  <!-- ── FOOTER ── -->
-  <footer class="site-footer" role="contentinfo">
-    <div class="footer-watermark" aria-hidden="true">LEVANTA</div>
-    <div class="container footer-layout">
-      <div class="footer-brand">
-        <span class="footer-brand-name">LEVANTA</span>
-        <p class="footer-tagline" data-i18n="footer.tagline">Custom Software & AI for the Modern Middle East.</p>
-      </div>
-      <nav class="footer-nav" aria-label="Footer Navigation">
-        <a href="index.html#services" class="footer-link" data-i18n="nav.services">Services</a>
-        <a href="index.html#work"     class="footer-link" data-i18n="nav.work">Work</a>
-        <a href="about.html"          class="footer-link" data-i18n="nav.about">About Us</a>
-        <a href="index.html#contact"  class="footer-link" data-i18n="nav.contact">Contact</a>
-        <a href="terms.html"          class="footer-link" data-i18n="footer.terms">Terms</a>
-        <a href="privacy.html"        class="footer-link" data-i18n="footer.privacy">Privacy</a>
-      </nav>
-      <div class="footer-legal">
-        <p class="caption">© 2026 Levanta. All rights reserved.</p>
-        <p class="caption" style="color:var(--text-3);" data-i18n="hero.eyebrow">Istanbul · Amman · The Gulf</p>
-      </div>
-    </div>
-  </footer>
-
-  <script type="module" src="src/scripts/app.js?v=3.0"></script>
-</body>
-</html>
+<style>
+  .legal-page {
+    padding: 140px 0 100px;
+  }
+  .legal-content {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .legal-content h1 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 300;
+    color: var(--text-1);
+    margin-bottom: 8px;
+  }
+  .legal-meta {
+    font-size: 0.8125rem;
+    color: var(--text-3);
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  .legal-content h2 {
+    font-family: var(--serif);
+    font-size: clamp(1.3rem, 2vw, 1.7rem);
+    font-weight: 400;
+    color: var(--text-1);
+    margin-top: 48px;
+    margin-bottom: 16px;
+  }
+  .legal-content p,
+  .legal-content li {
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    color: var(--text-2);
+    margin-bottom: 16px;
+  }
+  .legal-content ul {
+    margin: 16px 0 24px 20px;
+  }
+  .legal-content a {
+    color: var(--gold);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>

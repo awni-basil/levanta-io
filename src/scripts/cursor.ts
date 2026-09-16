@@ -1,12 +1,17 @@
 /**
- * Levanta — Luxury Custom Cursor Engine
+ * Levanta — Luxury Custom Cursor Engine (TypeScript)
  * Provides smooth lerp tracking, element hover expansion, and click feedback.
- * Safely mounts custom elements and only activates cursor hiding once ready.
  */
 
-export function initCustomCursor() {
+declare global {
+  interface Window {
+    __levantaCursorInitialized?: boolean;
+  }
+}
+
+export function initCustomCursor(): void {
   // Only initialize on desktop / fine pointer devices with hover support
-  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  if (typeof window === 'undefined' || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     return;
   }
 
@@ -43,11 +48,11 @@ export function initCustomCursor() {
   let ringY = -100;
   let isVisible = false;
 
-  const onMouseMove = (e) => {
+  const onMouseMove = (e: MouseEvent) => {
     mouseX = e.clientX;
     mouseY = e.clientY;
 
-    if (!isVisible) {
+    if (!isVisible && dot && ring) {
       isVisible = true;
       ringX = mouseX;
       ringY = mouseY;
@@ -55,36 +60,39 @@ export function initCustomCursor() {
       ring.style.opacity = '1';
     }
 
-    dot.style.left = `${mouseX}px`;
-    dot.style.top = `${mouseY}px`;
+    if (dot) {
+      dot.style.left = `${mouseX}px`;
+      dot.style.top = `${mouseY}px`;
+    }
   };
 
   window.addEventListener('mousemove', onMouseMove, { passive: true });
 
   // Smooth lerp loop for the outer ring
-  let rafId;
   function renderRing() {
-    if (isVisible) {
+    if (isVisible && ring) {
       ringX += (mouseX - ringX) * 0.15;
       ringY += (mouseY - ringY) * 0.15;
       ring.style.left = `${ringX}px`;
       ring.style.top = `${ringY}px`;
     }
-    rafId = requestAnimationFrame(renderRing);
+    requestAnimationFrame(renderRing);
   }
-  rafId = requestAnimationFrame(renderRing);
+  requestAnimationFrame(renderRing);
 
   // Hover states on interactive items
   const interactiveSelector = 'a, button, [role="button"], input, textarea, select, label, .service-row, .market-card, .work-card, .testimonial-card, .marquee-item, .btn, .btn-arrow, .lang-btn';
 
-  document.addEventListener('mouseover', (e) => {
-    if (e.target && e.target.closest && e.target.closest(interactiveSelector)) {
+  document.addEventListener('mouseover', (e: MouseEvent) => {
+    const target = e.target as HTMLElement | null;
+    if (target && target.closest && target.closest(interactiveSelector)) {
       document.body.classList.add('cursor-hover');
     }
   }, { passive: true });
 
-  document.addEventListener('mouseout', (e) => {
-    if (!e.relatedTarget || (e.relatedTarget.closest && !e.relatedTarget.closest(interactiveSelector))) {
+  document.addEventListener('mouseout', (e: MouseEvent) => {
+    const related = e.relatedTarget as HTMLElement | null;
+    if (!related || (related.closest && !related.closest(interactiveSelector))) {
       document.body.classList.remove('cursor-hover');
     }
   }, { passive: true });
@@ -98,14 +106,18 @@ export function initCustomCursor() {
   });
 
   document.addEventListener('mouseleave', () => {
-    dot.style.opacity = '0';
-    ring.style.opacity = '0';
-    isVisible = false;
+    if (dot && ring) {
+      dot.style.opacity = '0';
+      ring.style.opacity = '0';
+      isVisible = false;
+    }
   });
 
   document.addEventListener('mouseenter', () => {
-    dot.style.opacity = '1';
-    ring.style.opacity = '1';
-    isVisible = true;
+    if (dot && ring) {
+      dot.style.opacity = '1';
+      ring.style.opacity = '1';
+      isVisible = true;
+    }
   });
 }

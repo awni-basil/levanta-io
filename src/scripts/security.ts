@@ -1,20 +1,33 @@
 /**
- * Security, Rate Limiting & Input Hygiene (Pillar 4)
+ * Security, Rate Limiting & Input Hygiene (TypeScript)
  * Token-Bucket Throttling, Honeypot Bot-Trap & Input Sanitization
  */
 
+export interface SecurityManagerOptions {
+  maxTokens?: number;
+  refillRateSeconds?: number;
+}
+
+export interface ConsumeResult {
+  allowed: boolean;
+  remaining: number;
+  retryAfterSeconds?: number;
+}
+
 export class SecurityManager {
-  constructor(options = {}) {
+  private maxTokens: number;
+  private refillRateSeconds: number;
+  private tokens: number;
+  private lastRefill: number;
+
+  constructor(options: SecurityManagerOptions = {}) {
     this.maxTokens = options.maxTokens || 3;
     this.refillRateSeconds = options.refillRateSeconds || 60; // 1 token per 60 seconds
     this.tokens = this.maxTokens;
     this.lastRefill = Date.now();
   }
 
-  /**
-   * Refill token bucket based on elapsed time
-   */
-  refill() {
+  refill(): void {
     const now = Date.now();
     const elapsedSeconds = (now - this.lastRefill) / 1000;
     const tokensToAdd = elapsedSeconds / this.refillRateSeconds;
@@ -25,10 +38,7 @@ export class SecurityManager {
     }
   }
 
-  /**
-   * Attempt token consumption. Returns true if allowed, false if rate limited.
-   */
-  tryConsume() {
+  tryConsume(): ConsumeResult {
     this.refill();
     if (this.tokens >= 1) {
       this.tokens -= 1;
@@ -41,18 +51,12 @@ export class SecurityManager {
     };
   }
 
-  /**
-   * Verify transparent honeypot field (Deflects spam bots)
-   */
-  isHoneypotTriggered(formElement) {
-    const honeypot = formElement.querySelector('[name="website_url_hp"]');
-    return honeypot && honeypot.value.trim().length > 0;
+  isHoneypotTriggered(formElement: HTMLFormElement): boolean {
+    const honeypot = formElement.querySelector<HTMLInputElement>('[name="website_url_hp"]');
+    return Boolean(honeypot && honeypot.value.trim().length > 0);
   }
 
-  /**
-   * Sanitize string input to prevent XSS / script injection
-   */
-  sanitizeString(str) {
+  sanitizeString(str: unknown): string {
     if (typeof str !== 'string') return '';
     return str
       .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, '')
@@ -60,10 +64,7 @@ export class SecurityManager {
       .trim();
   }
 
-  /**
-   * Validate standard email RFC format
-   */
-  validateEmail(email) {
+  validateEmail(email: string): boolean {
     const re = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
     return re.test(String(email).toLowerCase());
   }

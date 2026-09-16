@@ -1,38 +1,44 @@
 /**
- * Internationalization & Bi-directional Router (Pillar 2)
+ * Internationalization & Bi-directional Router (TypeScript)
  * English, Arabic (RTL), Turkish
  */
 
-import { en } from './i18n/en.js?v=2.7';
-import { ar } from './i18n/ar.js?v=2.7';
-import { tr } from './i18n/tr.js?v=2.7';
+import { en } from '../i18n/en';
+import { ar } from '../i18n/ar';
+import { tr } from '../i18n/tr';
+import type { SupportedLanguage, TranslationDictionary } from '../types/i18n';
 
-const DICTIONARIES = { en, ar, tr };
-const SUPPORTED_LANGUAGES = ['en', 'ar', 'tr'];
-const DEFAULT_LANGUAGE = 'en';
+const DICTIONARIES: Record<SupportedLanguage, TranslationDictionary> = { en, ar, tr };
+const SUPPORTED_LANGUAGES: SupportedLanguage[] = ['en', 'ar', 'tr'];
+const DEFAULT_LANGUAGE: SupportedLanguage = 'en';
 
 export class I18nRouter {
+  public currentLang: SupportedLanguage;
+  public dict: TranslationDictionary;
+
   constructor() {
     this.currentLang = this.detectLocale();
     this.dict = DICTIONARIES[this.currentLang] || DICTIONARIES[DEFAULT_LANGUAGE];
   }
 
-  detectLocale() {
+  detectLocale(): SupportedLanguage {
+    if (typeof window === 'undefined') return DEFAULT_LANGUAGE;
+
     // 1. URL search parameter (?lang=...)
     const params = new URLSearchParams(window.location.search);
-    const urlLang = params.get('lang');
-    if (urlLang && SUPPORTED_LANGUAGES.includes(urlLang.toLowerCase())) {
-      return urlLang.toLowerCase();
+    const urlLang = params.get('lang')?.toLowerCase() as SupportedLanguage | undefined;
+    if (urlLang && SUPPORTED_LANGUAGES.includes(urlLang)) {
+      return urlLang;
     }
 
     // 2. LocalStorage preference
-    const storedLang = localStorage.getItem('lv_locale');
+    const storedLang = localStorage.getItem('lv_locale')?.toLowerCase() as SupportedLanguage | undefined;
     if (storedLang && SUPPORTED_LANGUAGES.includes(storedLang)) {
       return storedLang;
     }
 
     // 3. Browser Accept-Language
-    const browserLang = (navigator.language || navigator.userLanguage || '').substring(0, 2).toLowerCase();
+    const browserLang = (navigator.language || '').substring(0, 2).toLowerCase() as SupportedLanguage;
     if (SUPPORTED_LANGUAGES.includes(browserLang)) {
       return browserLang;
     }
@@ -40,16 +46,16 @@ export class I18nRouter {
     return DEFAULT_LANGUAGE;
   }
 
-  init() {
+  init(): void {
     this.applyLocale(this.currentLang);
     this.bindEvents();
   }
 
-  bindEvents() {
-    const langButtons = document.querySelectorAll('[data-lang-btn]');
+  bindEvents(): void {
+    const langButtons = document.querySelectorAll<HTMLElement>('[data-lang-btn]');
     langButtons.forEach(btn => {
       btn.addEventListener('click', (e) => {
-        const targetLang = e.currentTarget.getAttribute('data-lang-btn');
+        const targetLang = (e.currentTarget as HTMLElement).getAttribute('data-lang-btn') as SupportedLanguage | null;
         if (targetLang && SUPPORTED_LANGUAGES.includes(targetLang)) {
           this.setLocale(targetLang);
         }
@@ -57,7 +63,7 @@ export class I18nRouter {
     });
   }
 
-  setLocale(lang) {
+  setLocale(lang: SupportedLanguage): void {
     if (!SUPPORTED_LANGUAGES.includes(lang) || lang === this.currentLang) return;
     this.currentLang = lang;
     this.dict = DICTIONARIES[lang];
@@ -71,7 +77,7 @@ export class I18nRouter {
     this.applyLocale(lang);
   }
 
-  applyLocale(lang) {
+  applyLocale(lang: SupportedLanguage): void {
     const isRtl = lang === 'ar';
     const htmlEl = document.documentElement;
 
@@ -79,10 +85,11 @@ export class I18nRouter {
     htmlEl.dir = isRtl ? 'rtl' : 'ltr';
 
     // Update active class on language switcher buttons
-    document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+    document.querySelectorAll<HTMLElement>('[data-lang-btn]').forEach(btn => {
       const btnLang = btn.getAttribute('data-lang-btn');
-      btn.classList.toggle('active', btnLang === lang);
-      btn.setAttribute('aria-pressed', btnLang === lang ? 'true' : 'false');
+      const isActive = btnLang === lang;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
 
     // Determine page-specific meta
@@ -109,31 +116,44 @@ export class I18nRouter {
     }
 
     // Populate all elements with data-i18n attributes (plain text)
-    document.querySelectorAll('[data-i18n]').forEach(el => {
+    document.querySelectorAll<HTMLElement>('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
+      if (!key) return;
       const value = this.resolveKey(key);
       if (value !== undefined) {
-        el.textContent = value;
+        el.textContent = String(value);
       }
     });
 
     // Populate all elements with data-i18n-html attributes (rich markup)
-    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    document.querySelectorAll<HTMLElement>('[data-i18n-html]').forEach(el => {
       const key = el.getAttribute('data-i18n-html');
+      if (!key) return;
       const value = this.resolveKey(key);
       if (value !== undefined) {
-        el.innerHTML = value;
+        el.innerHTML = String(value);
       }
     });
 
     // Populate placeholder attributes
-    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    document.querySelectorAll<HTMLElement>('[data-i18n-placeholder]').forEach(el => {
       const key = el.getAttribute('data-i18n-placeholder');
+      if (!key) return;
       const value = this.resolveKey(key);
       if (value !== undefined) {
-        el.setAttribute('placeholder', value);
+        el.setAttribute('placeholder', String(value));
       }
     });
+
+    // Hero title special treatment if present
+    const heroTitle = document.getElementById('hero-title');
+    if (heroTitle) {
+      if (lang === 'en') {
+        heroTitle.innerHTML = '<span class="headline-row"><span class="headline-word">Custom</span> <span class="headline-word">Software</span></span><span class="headline-row"><span class="headline-word">&amp;</span> <span class="headline-word">AI</span> <span class="headline-word">Solutions.</span></span>';
+      } else if (this.dict.hero?.title) {
+        heroTitle.textContent = this.dict.hero.title;
+      }
+    }
 
     // Dispatch custom event for subcomponents
     window.dispatchEvent(new CustomEvent('localechange', {
@@ -141,12 +161,14 @@ export class I18nRouter {
     }));
   }
 
-  resolveKey(path) {
+  resolveKey(path: string): any {
     if (!path) return undefined;
-    return path.split('.').reduce((obj, key) => (obj && obj[key] !== undefined) ? obj[key] : undefined, this.dict);
+    return path.split('.').reduce((obj: any, key: string) => {
+      return (obj && obj[key] !== undefined) ? obj[key] : undefined;
+    }, this.dict);
   }
 
-  getCurrentDict() {
+  getCurrentDict(): TranslationDictionary {
     return this.dict;
   }
 }

@@ -350,13 +350,6 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: rgba(2
   transform: translateY(0);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
 }
-  transform: translateY(-2px);
-  box-shadow: 0 6px 22px rgba(59, 130, 246, 0.2);
-}
-.btn-secondary:active {
-  transform: translateY(0);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-}
 
 /* ── Button Sizes ── */
 .btn-lg {
@@ -2015,7 +2008,5 @@ body.intro-done .hero-actions {
   border: 1px solid var(--line);
   padding: 3px 9px;
   border-radius: 4px;
-  letter-spacing: 0.04em;
-}
   letter-spacing: 0.04em;
 }

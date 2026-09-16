@@ -1,0 +1,40 @@
+---
+// Hero Section Component
+---
+<section class="hero-section" aria-labelledby="hero-title">
+  <!-- Animated ambient glow blobs -->
+  <div class="hero-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <!-- Smooth ambient lighting overlay -->
+  <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+  <div class="container hero-layout">
+    <div class="hero-content">
+      <p class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow">Istanbul · Amman · The Gulf</p>
+
+      <!-- Split-text headline — translated via localechange event to preserve span structure -->
+      <h1 id="hero-title" class="hero-headline" aria-label="Custom Software & AI Solutions.">
+        <span class="headline-row"><span class="headline-word">Custom</span> <span class="headline-word">Software</span></span>
+        <span class="headline-row"><span class="headline-word">&amp;</span> <span class="headline-word">AI</span> <span class="headline-word">Solutions.</span></span>
+      </h1>
+
+      <p class="body-l hero-sub" data-i18n="hero.subtitle">
+        We build web platforms, mobile apps, business automation, and AI assistants that handle your operations around the clock — so your team can focus on growth.
+      </p>
+
+      <div class="hero-actions">
+        <button type="button" class="btn btn-primary btn-lg js-magnetic" id="hero-cta" data-open-contact data-i18n="hero.cta">
+          Start a Conversation
+        </button>
+        <button type="button" class="btn-arrow" id="hero-secondary"
+          onclick="document.getElementById('estimator')?.scrollIntoView({behavior:'smooth'})">
+          <span data-i18n="hero.secondary">Estimate Your Project</span> <i class="arr">→</i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

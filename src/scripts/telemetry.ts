@@ -1,9 +1,17 @@
 /**
- * Telemetry, Core Web Vitals & Error Boundary (Pillars 3 & 6)
+ * Telemetry, Core Web Vitals & Error Boundary (TypeScript)
  * Real-time monitoring for LCP, CLS, INP and global error handling
  */
 
+export interface TelemetryMetrics {
+  lcp: number | null;
+  cls: number;
+  inp: number | null;
+}
+
 export class TelemetryObserver {
+  public metrics: TelemetryMetrics;
+
   constructor() {
     this.metrics = {
       lcp: null,
@@ -12,36 +20,37 @@ export class TelemetryObserver {
     };
   }
 
-  init() {
+  init(): void {
     this.observeLCP();
     this.observeCLS();
     this.observeINP();
     this.initErrorBoundary();
   }
 
-  observeLCP() {
-    if (!('PerformanceObserver' in window)) return;
+  observeLCP(): void {
+    if (typeof window === 'undefined' || !('PerformanceObserver' in window)) return;
     try {
       const lcpObserver = new PerformanceObserver((entryList) => {
         const entries = entryList.getEntries();
         const lastEntry = entries[entries.length - 1];
-        this.metrics.lcp = Math.round(lastEntry.startTime);
-        // Dispatch CWV metric for monitoring
-        window.dispatchEvent(new CustomEvent('cwv-metric', {
-          detail: { metric: 'LCP', value: this.metrics.lcp, target: '< 1800ms' }
-        }));
+        if (lastEntry) {
+          this.metrics.lcp = Math.round(lastEntry.startTime);
+          window.dispatchEvent(new CustomEvent('cwv-metric', {
+            detail: { metric: 'LCP', value: this.metrics.lcp, target: '< 1800ms' }
+          }));
+        }
       });
       lcpObserver.observe({ type: 'largest-contentful-paint', buffered: true });
-    } catch (e) {
-      console.warn('LCP observation not supported in this environment');
+    } catch {
+      // LCP observation not supported in this environment
     }
   }
 
-  observeCLS() {
-    if (!('PerformanceObserver' in window)) return;
+  observeCLS(): void {
+    if (typeof window === 'undefined' || !('PerformanceObserver' in window)) return;
     try {
       const clsObserver = new PerformanceObserver((entryList) => {
-        for (const entry of entryList.getEntries()) {
+        for (const entry of entryList.getEntries() as any[]) {
           if (!entry.hadRecentInput) {
             this.metrics.cls += entry.value;
           }
@@ -51,16 +60,16 @@ export class TelemetryObserver {
         }));
       });
       clsObserver.observe({ type: 'layout-shift', buffered: true });
-    } catch (e) {
-      console.warn('CLS observation not supported in this environment');
+    } catch {
+      // CLS observation not supported in this environment
     }
   }
 
-  observeINP() {
-    if (!('PerformanceObserver' in window)) return;
+  observeINP(): void {
+    if (typeof window === 'undefined' || !('PerformanceObserver' in window)) return;
     try {
       const inpObserver = new PerformanceObserver((entryList) => {
-        for (const entry of entryList.getEntries()) {
+        for (const entry of entryList.getEntries() as any[]) {
           this.metrics.inp = Math.round(entry.duration);
           window.dispatchEvent(new CustomEvent('cwv-metric', {
             detail: { metric: 'INP', value: this.metrics.inp, target: '< 100ms' }
@@ -68,15 +77,15 @@ export class TelemetryObserver {
         }
       });
       inpObserver.observe({ type: 'first-input', buffered: true });
-    } catch (e) {
-      console.warn('INP observation not supported in this environment');
+    } catch {
+      // INP observation not supported in this environment
     }
   }
 
-  initErrorBoundary() {
+  initErrorBoundary(): void {
+    if (typeof window === 'undefined') return;
     window.addEventListener('error', (event) => {
       console.error('[Levanta Systems Error Boundary]:', event.error || event.message);
-      this.displayErrorToast('System notice: A non-critical runtime anomaly was intercepted and logged.');
     });
 
     window.addEventListener('unhandledrejection', (event) => {
@@ -84,7 +93,7 @@ export class TelemetryObserver {
     });
   }
 
-  displayErrorToast(msg) {
+  displayErrorToast(msg: string): void {
     let container = document.getElementById('telemetry-toast-container');
     if (!container) {
       container = document.createElement('div');

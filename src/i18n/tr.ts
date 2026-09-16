@@ -1,4 +1,6 @@
-export const tr = {
+import type { TranslationDictionary } from '../types/i18n';
+
+export const tr: TranslationDictionary = {
   meta: {
     title: "Levanta — Özel Yazılım, Mobil Uygulama ve Yapay Zeka Sistemleri",
     description: "İstanbul, Amman ve Körfez'deki işletmeler için özel web platformları, mobil uygulamalar, iş akışı otomasyonu ve yapay zeka ajanları geliştiriyoruz."
@@ -383,11 +385,21 @@ export const tr = {
       success: "Mesajınız alındı. En geç bir iş günü içinde sizinle iletişime geçeceğiz.",
       error: "Bir hata oluştu. Lütfen tekrar deneyin veya doğrudan e-posta gönderin.",
       rateLimit: "Lütfen başka bir mesaj göndermeden önce biraz bekleyin."
-    }
+    },
+    phone: "+90 533 257 0383",
+    phone_label: "Doğrudan Arama",
+    whatsapp_label: "WhatsApp Doğrudan",
+    whatsapp_cta: "WhatsApp ile İletişim"
+  },
+  whatsapp: {
+    defaultMsg: "Merhaba Levanta, bir proje hakkında görüşmek istiyorum (özel yazılım, web, mobil veya yapay zeka). İletişime geçebilir miyiz?",
+    cta: "WhatsApp ile Yazın",
+    estimatorMsg: "Merhaba Levanta, web sitenizden bir proje tahmini oluşturdum:"
   },
   sticky: {
     text: "Yeni Projelere Açığız",
-    cta: "Teklif Alın"
+    cta: "Teklif Alın",
+    whatsapp: "WhatsApp"
   },
   footer: {
     tagline: "Modern Orta Doğu için Özel Yazılım ve Yapay Zeka.",
