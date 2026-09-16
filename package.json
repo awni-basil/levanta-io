@@ -14,7 +14,7 @@
   "author": "",
   "license": "ISC",
   "engines": {
-    "node": ">=18.20.0"
+    "node": ">=22.0.0"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",
