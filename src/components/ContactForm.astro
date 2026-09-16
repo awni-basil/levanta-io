@@ -976,6 +976,13 @@ const phoneDisplay = "+90 533 257 0383";
   }
 
   @media (max-width: 640px) {
+    .contact-section {
+      padding: 64px 0;
+    }
+    .contact-form-wrap {
+      padding: 20px 16px;
+      border-radius: 12px;
+    }
     .form-row {
       grid-template-columns: 1fr;
     }
@@ -983,7 +990,64 @@ const phoneDisplay = "+90 533 257 0383";
       display: none;
     }
     .step-title {
-      font-size: 1.35rem;
+      font-size: 1.25rem;
+    }
+    .step-sub {
+      font-size: 0.85rem;
+    }
+    .questionnaire-header {
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+    }
+    .step-prompt {
+      margin-bottom: 18px;
+    }
+    .option-card {
+      padding: 14px 16px;
+      gap: 12px;
+    }
+    .option-icon-wrap {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+    }
+    .option-name {
+      font-size: 0.9rem;
+    }
+    .option-desc {
+      font-size: 0.78rem;
+    }
+    .options-grid {
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .selection-summary-pill {
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      font-size: 0.78rem;
+      padding: 8px 12px;
+    }
+    .direct-card {
+      padding: 14px 16px;
+      gap: 12px;
+    }
+    .direct-card-icon {
+      width: 40px;
+      height: 40px;
+    }
+    .direct-card-val {
+      font-size: 0.875rem;
+    }
+    .contact-intro-text {
+      font-size: 0.9375rem;
+    }
+    .scope-textarea {
+      min-height: 120px;
+      padding: 14px;
+      font-size: 0.9rem;
+    }
+    .step-actions {
+      padding-top: 14px;
     }
     .step-actions.split-actions {
       flex-direction: column-reverse;
@@ -1001,6 +1065,9 @@ const phoneDisplay = "+90 533 257 0383";
     .final-buttons-group .btn-whatsapp-submit {
       width: 100%;
       justify-content: center;
+    }
+    .btn-whatsapp-submit {
+      height: 48px;
     }
   }
 </style>

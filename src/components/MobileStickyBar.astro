@@ -40,16 +40,27 @@ const phoneRaw = "905332570383";
     gap: 6px;
     background: #25d366;
     color: #ffffff;
-    font-size: 0.8125rem;
+    font-size: 0.78rem;
     font-weight: 600;
     padding: 8px 12px;
-    border-radius: 6px;
+    border-radius: 9999px;
     text-decoration: none;
     font-family: var(--sans);
     transition: transform 0.2s ease;
+    white-space: nowrap;
+    min-height: 40px;
   }
 
   .mobile-sticky-wa-btn:active {
     transform: scale(0.96);
+  }
+
+  @media (max-width: 375px) {
+    .mobile-sticky-wa-btn span {
+      display: none;
+    }
+    .mobile-sticky-wa-btn {
+      padding: 8px 10px;
+    }
   }
 </style>

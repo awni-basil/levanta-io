@@ -637,12 +637,63 @@
   @media (max-width: 640px) {
     .cards-grid {
       grid-template-columns: 1fr;
+      gap: 20px;
     }
     .featured-content-col {
       padding: 24px 20px;
     }
+    .featured-image-wrap {
+      min-height: 200px;
+    }
+    .featured-title {
+      font-size: 1.25rem;
+    }
+    .featured-excerpt {
+      font-size: 0.875rem;
+    }
     .work-cards-section {
       padding: 60px 0;
+    }
+    .work-main-title {
+      font-size: clamp(1.6rem, 6vw, 2.5rem);
+    }
+    .work-subtitle {
+      font-size: 0.9375rem;
+      margin-bottom: 20px;
+    }
+    .category-filters {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin: 8px -24px 0;
+      padding: 0 24px 8px;
+      gap: 6px;
+    }
+    .category-filters::-webkit-scrollbar {
+      display: none;
+    }
+    .filter-btn {
+      flex-shrink: 0;
+      padding: 8px 14px;
+      font-size: 0.78rem;
+    }
+    .card-body {
+      padding: 20px;
+    }
+    .card-title {
+      font-size: 1.05rem;
+    }
+    .card-tags-row {
+      margin-bottom: 20px;
+    }
+    .btn-read-article {
+      padding: 12px 20px;
+      font-size: 0.8125rem;
+      width: 100%;
+      justify-content: center;
     }
   }
 

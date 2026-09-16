@@ -134,11 +134,11 @@ const defaultEnText = encodeURIComponent("Hello Levanta, I'm interested in discu
 
   @media (max-width: 768px) {
     .whatsapp-float-container {
-      bottom: 82px; /* Stays comfortably above mobile sticky conversion bar */
-      right: 18px;
+      bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+      right: 14px;
     }
     :global([dir="rtl"]) .whatsapp-float-container {
-      left: 18px;
+      left: 14px;
       right: auto;
     }
     .whatsapp-text-box {
@@ -154,6 +154,29 @@ const defaultEnText = encodeURIComponent("Hello Levanta, I'm interested in discu
     .whatsapp-icon-wrap {
       width: 48px;
       height: 48px;
+    }
+  }
+
+  @media (max-width: 375px) {
+    .whatsapp-float-container {
+      bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+      right: 10px;
+    }
+    :global([dir="rtl"]) .whatsapp-float-container {
+      left: 10px;
+      right: auto;
+    }
+    .whatsapp-float-btn {
+      width: 44px;
+      height: 44px;
+    }
+    .whatsapp-icon-wrap {
+      width: 44px;
+      height: 44px;
+    }
+    .whatsapp-icon svg {
+      width: 22px;
+      height: 22px;
     }
   }
 </style>

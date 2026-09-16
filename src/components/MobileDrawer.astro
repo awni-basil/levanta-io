@@ -172,4 +172,23 @@ const phoneDisplay = "+90 533 257 0383";
     background: #f8fafc;
     border-color: #cbd5e1;
   }
+
+  /* Mobile-specific adjustments */
+  @media (max-width: 640px) {
+    .mobile-drawer-inner {
+      padding: 32px 20px calc(20px + env(safe-area-inset-bottom, 0px));
+      gap: 20px;
+    }
+    .mobile-nav-link {
+      font-size: 1.75rem;
+      padding-bottom: 14px;
+    }
+    .mobile-lang-btn {
+      padding: 12px 6px;
+      min-height: 44px;
+    }
+    .mobile-contact-btn {
+      min-height: 48px;
+    }
+  }
 </style>

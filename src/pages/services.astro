@@ -1125,21 +1125,122 @@ const phoneRaw = "905332570383";
 
   @media (max-width: 768px) {
     .pillar-card {
-      padding: 24px;
+      padding: 24px 20px;
+      border-radius: 14px;
     }
     .pillar-card-header {
       flex-direction: column;
       align-items: flex-start;
+      gap: 16px;
+    }
+    .pillar-header-left {
+      gap: 14px;
+    }
+    .pillar-num {
+      font-size: 1.75rem;
+    }
+    .pillar-title {
+      font-size: 1.25rem;
+    }
+    .pillar-badge {
+      font-size: 0.68rem;
+    }
+    .pillar-lead {
+      font-size: 0.9375rem;
+      margin-bottom: 24px;
     }
     .pillar-metrics-strip {
       grid-template-columns: 1fr;
       gap: 14px;
+      padding: 16px 18px;
+    }
+    .contrast-box {
+      padding: 18px;
     }
     .process-grid {
       grid-template-columns: 1fr;
     }
+    .process-card {
+      padding: 24px 20px;
+    }
     .services-hero-section {
       padding: 60px 0 40px;
+    }
+    .services-headline {
+      font-size: clamp(1.8rem, 5.5vw, 3rem);
+    }
+    .services-hero-sub {
+      font-size: 0.9375rem;
+    }
+    .model-card {
+      padding: 28px 24px;
+    }
+    .models-section {
+      padding: 64px 0;
+    }
+    .pillars-section {
+      padding: 56px 0;
+    }
+    .pillars-stack {
+      gap: 40px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .services-jump-nav {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin: 0 -24px;
+      padding: 24px 24px 8px;
+      gap: 8px;
+    }
+    .services-jump-nav::-webkit-scrollbar {
+      display: none;
+    }
+    .jump-pill {
+      flex-shrink: 0;
+      padding: 6px 12px;
+      font-size: 0.75rem;
+    }
+    .services-hero-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 14px;
+      margin-bottom: 0;
+    }
+    .services-hero-actions .btn-lg {
+      width: 100%;
+      justify-content: center;
+    }
+    .services-hero-actions .btn-arrow {
+      justify-content: center;
+    }
+    .services-cta-strip {
+      padding: 64px 0;
+    }
+    .cta-strip-actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .cta-strip-actions .btn {
+      width: 100%;
+      justify-content: center;
+    }
+    .deliverables-list li {
+      font-size: 0.875rem;
+    }
+    .subsection-title {
+      font-size: 0.78rem;
+    }
+    .p-val {
+      font-size: 1.25rem;
+    }
+    .p-lbl {
+      font-size: 0.72rem;
     }
   }
 </style>
