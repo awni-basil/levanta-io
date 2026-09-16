@@ -5,6 +5,6 @@ export default defineConfig({
   site: 'https://levanta-io.com',
   trailingSlash: 'never',
   build: {
-    format: 'file'
+    format: 'directory'
   }
 });
