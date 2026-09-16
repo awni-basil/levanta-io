@@ -61,20 +61,18 @@ export function initCustomCursor(): void {
     }
 
     if (dot) {
-      dot.style.left = `${mouseX}px`;
-      dot.style.top = `${mouseY}px`;
+      dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
     }
   };
 
   window.addEventListener('mousemove', onMouseMove, { passive: true });
 
-  // Smooth lerp loop for the outer ring
+  // Smooth lerp loop for the outer ring using GPU transforms
   function renderRing() {
     if (isVisible && ring) {
-      ringX += (mouseX - ringX) * 0.15;
-      ringY += (mouseY - ringY) * 0.15;
-      ring.style.left = `${ringX}px`;
-      ring.style.top = `${ringY}px`;
+      ringX += (mouseX - ringX) * 0.2;
+      ringY += (mouseY - ringY) * 0.2;
+      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
     }
     requestAnimationFrame(renderRing);
   }
