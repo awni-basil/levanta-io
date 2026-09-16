@@ -10,6 +10,7 @@ export const tr: TranslationDictionary = {
     description: "Levanta'nın mühendislik yeteneklerini keşfedin: özel web platformları, yerel iOS/Android mobil uygulamaları, n8n iş akışı otomasyonu ve kurumsal WhatsApp yapay zeka ajanları. %100 kod mülkiyeti."
   },
   nav: {
+    home: "Ana Sayfa",
     services: "Hizmetler",
     work: "Projeler",
     estimator: "Hesaplayıcı",
@@ -389,7 +390,8 @@ export const tr: TranslationDictionary = {
     title: "Ne inşa ettiğinizi anlatın.",
     desc: "Birkaç kısa soruyu yanıtlayın; bir iş günü içinde net bir mimari yol haritası ve gerçekçi teslimat planı alın.",
     steps: {
-      step_count: "Adım {current} / 4",
+      step: "Adım",
+      step_count: "Adım",
       s1_label: "01 Odak",
       s1_title: "Ne tür bir proje inşa ediyorsunuz?",
       s1_sub: "Ürününüz için ana mühendislik odağını seçin.",

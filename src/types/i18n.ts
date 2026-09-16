@@ -12,6 +12,7 @@ export interface TranslationDictionary {
   terms_meta?: MetaTranslation;
   privacy_meta?: MetaTranslation;
   nav: {
+    home?: string;
     services: string;
     work: string;
     estimator: string;

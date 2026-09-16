@@ -464,10 +464,10 @@ body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: rgba(2
 }
 .brand-anchor { display: inline-flex; align-items: center; text-decoration: none; }
 .brand-wordmark {
-  font-family: var(--serif);
-  font-size: 1.05rem;
-  font-weight: 400;
-  letter-spacing: 0.44em;
+  font-family: 'Cinzel', 'Cormorant Garamond', 'Baskerville', 'Times New Roman', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
   text-transform: uppercase;
   color: var(--text-1);
   line-height: 1;

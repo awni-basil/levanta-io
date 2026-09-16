@@ -10,6 +10,7 @@ export const en: TranslationDictionary = {
     description: "Explore Levanta's engineering capabilities: custom web platforms, native iOS/Android mobile apps, autonomous business automation with n8n, and enterprise WhatsApp AI agents. 100% IP ownership."
   },
   nav: {
+    home: "Home",
     services: "Services",
     work: "Projects",
     estimator: "Calculator",
@@ -389,7 +390,8 @@ export const en: TranslationDictionary = {
     title: "Tell us what you're building.",
     desc: "Answer a few quick questions to receive a clear architectural roadmap and realistic delivery estimate within one business day.",
     steps: {
-      step_count: "Step {current} of 4",
+      step: "Step",
+      step_count: "Step",
       s1_label: "01 Focus",
       s1_title: "What type of project are you building?",
       s1_sub: "Choose the primary engineering focus for your product.",

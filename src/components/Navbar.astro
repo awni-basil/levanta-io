@@ -17,6 +17,7 @@ const phoneRaw = "905332570383";
 
     <!-- Primary Navigation (Uncluttered & Focused) -->
     <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="/" class={`nav-link ${activePath === '/' ? 'active' : ''}`} data-i18n="nav.home">Home</a>
       <a href="/services" class={`nav-link ${activePath === '/services' ? 'active' : ''}`} data-i18n="nav.services">Services</a>
       <a href="/projects" class={`nav-link ${activePath === '/projects' ? 'active' : ''}`} data-i18n="nav.work">Projects</a>
       <a href="/about"    class={`nav-link ${activePath === '/about' ? 'active' : ''}`} data-i18n="nav.about">About</a>
@@ -145,12 +146,13 @@ const phoneRaw = "905332570383";
   }
 
   .brand-wordmark {
-    font-family: var(--display);
+    font-family: 'Cinzel', 'Cormorant Garamond', 'Baskerville', 'Times New Roman', serif;
     font-size: 1.35rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
+    font-weight: 600;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
     color: #0f172a;
-    transition: color 0.2s ease;
+    transition: color 0.2s ease, letter-spacing 0.2s ease;
   }
 
   .brand-anchor:hover .brand-wordmark {

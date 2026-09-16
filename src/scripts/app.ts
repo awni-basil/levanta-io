@@ -204,11 +204,11 @@ export function initApp(): void {
     if (stepPill) {
       const lang = document.documentElement.lang || 'en';
       if (lang === 'ar') {
-        stepPill.textContent = `الخطوة ${currentStep} من ${totalSteps}`;
+        stepPill.textContent = 'الخطوة';
       } else if (lang === 'tr') {
-        stepPill.textContent = `Adım ${currentStep} / ${totalSteps}`;
+        stepPill.textContent = 'Adım';
       } else {
-        stepPill.textContent = `Step ${currentStep} of ${totalSteps}`;
+        stepPill.textContent = 'Step';
       }
     }
 
