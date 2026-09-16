@@ -96,9 +96,9 @@ export const tr: TranslationDictionary = {
     }
   },
   estimator: {
-    eyebrow: "İnteraktif Hesaplayıcı",
-    title: "Projenizi Hesaplayın",
-    desc: "Proje türünü ve gerekli özellikleri seçin, tahmini süreyi ve kapsamı anında görün.",
+    eyebrow: "Kapsam ve Zaman Çizelgesi",
+    title: "Proje Kapsamı ve Zaman Çizelgesi Tahmin Aracı",
+    desc: "Aşağıdan platformunuzu ve gerekli özellikleri seçerek tahmini sprint aşamalarını, teknik karmaşıklığı ve teslimat takvimini görüntüleyin.",
     step1: "01. Proje türünüz nedir?",
     step2: "02. Hangi özelliklere ihtiyacınız var?",
     types: {
@@ -108,7 +108,7 @@ export const tr: TranslationDictionary = {
       ai:         { name: "Akıllı Asistan",             desc: "WhatsApp veya web sitenizde akıllı asistan" }
     },
     summary: {
-      label:         "Proje Özeti",
+      label:         "Kapsam ve Aşamalar",
       timeline:      "Tahmini Süre:",
       ownership:     "Mülkiyet:",
       hosting:       "Barındırma:",
@@ -116,7 +116,7 @@ export const tr: TranslationDictionary = {
       ownership_val: "%100 Sizin",
       hosting_val:   "Tamamen Kurulmuş",
       security_val:  "Dahili",
-      cta:           "Ücretsiz Teklif Alın →"
+      cta:           "Bu Kapsam İçin Teklif Alın →"
     },
     tiers: {
       web:        { quick: "Özel Web Sitesi",          full: "Tam Web Platformu" },
@@ -383,21 +383,56 @@ export const tr: TranslationDictionary = {
       mobile: "Mobil Uygulama",
       automation: "İş Otomasyonu",
       ai: "Akıllı Asistan",
-      full: "Tam Paket"
+      full: "Tam Paket / Hizmet Sözleşmesi"
     },
     eyebrow: "Proje Başlatın",
     title: "Ne inşa ettiğinizi anlatın.",
-    desc: "Mesaj gönderin, bir mühendis bir iş günü içinde net bir plan ve gerçekçi bir teklifle size dönecektir.",
+    desc: "Birkaç kısa soruyu yanıtlayın; bir iş günü içinde net bir mimari yol haritası ve gerçekçi teslimat planı alın.",
+    steps: {
+      step_count: "Adım {current} / 4",
+      s1_label: "01 Odak",
+      s1_title: "Ne tür bir proje inşa ediyorsunuz?",
+      s1_sub: "Ürününüz için ana mühendislik odağını seçin.",
+      s2_label: "02 Takvim",
+      s2_title: "Hedeflenen lansman takviminiz nedir?",
+      s2_sub: "Yol haritanıza en uygun teslimat hızını seçin.",
+      s3_label: "03 Kapsam",
+      s3_title: "Proje vizyonunuz ve hedefleriniz neler?",
+      s3_sub: "Gereken özellikleri, entegrasyonları veya çözülmesini istediğiniz darboğazları belirtin.",
+      s4_label: "04 İletişim",
+      s4_title: "Teknik mimari planınızı nereye gönderelim?",
+      s4_sub: "Kıdemli bir mühendis gereksinimlerinizi inceleyerek yapılandırılmış bir sprint planı sunacaktır.",
+      next: "Sonraki Adım →",
+      back: "← Geri",
+      submit: "Teknik Mimari Planı İste",
+      chat_wa: "WhatsApp ile Doğrudan Yazın",
+      timeline_urgent: "Hızlı Sprint Lansmanı (2 – 4 Hafta)",
+      timeline_urgent_sub: "Pazara hızla çıkmak için öncelikli geliştirme.",
+      timeline_std: "Standart Aşamalı Teslimat (1 – 2 Ay)",
+      timeline_std_sub: "Canlı test sürümleriyle yapılandırılmış haftalık sprintler.",
+      timeline_retainer: "Sürekli Mühendislik Hizmeti (Retainer)",
+      timeline_retainer_sub: "Sürekli geliştirme, optimizasyon ve SLA için kıdemli ekip.",
+      timeline_discovery: "Erken Kapsam Keşfi / Esnek",
+      timeline_discovery_sub: "Teknik mimari, fizibilite ve ön kapsam değerlendirmesi.",
+      quick_tag_label: "Sık kullanılan gereksinimleri ekleyin:",
+      tag_wa: "+ WhatsApp Cloud API",
+      tag_i18n: "+ Çok Dilli (Arapça / İngilizce / Türkçe)",
+      tag_pay: "+ Çevrimiçi Ödeme Entegrasyonu",
+      tag_crm: "+ CRM ve E-Fatura Entegrasyonu",
+      tag_auth: "+ Kullanıcı Hesapları ve Rol Yönetimi"
+    },
     form: {
       serviceLabel: "Proje Türünü Seçin",
       name: "Ad Soyad",
-      email: "E-posta Adresi",
-      message: "Proje Detayları",
-      namePlaceholder: "Adınız",
-      emailPlaceholder: "eposta@adresiniz.com",
-      messagePlaceholder: "Projeniz, zaman çizelgeniz ve hedefleriniz hakkında bilgi verin...",
-      submit: "Mesaj Gönder",
-      success: "Mesajınız alındı. En geç bir iş günü içinde sizinle iletişime geçeceğiz.",
+      email: "İş E-posta Adresi",
+      phone: "Telefon / WhatsApp (İsteğe Bağlı)",
+      message: "Proje Detayları ve Kapsamı",
+      namePlaceholder: "Adınız Soyadınız",
+      emailPlaceholder: "adiniz@sirketiniz.com",
+      phonePlaceholder: "+90 ... / +966 ... / +971 ...",
+      messagePlaceholder: "Sistemin yapması gerekenleri, kullanıcı akışlarını veya bağlanacak araçları anlatın...",
+      submit: "Teknik Planı İsteyin",
+      success: "Talebiniz alındı! Kıdemli bir mühendis kapsamınızı inceleyip en geç bir iş günü içinde size dönecektir.",
       error: "Bir hata oluştu. Lütfen tekrar deneyin veya doğrudan e-posta gönderin.",
       rateLimit: "Lütfen başka bir mesaj göndermeden önce biraz bekleyin."
     },
@@ -779,6 +814,29 @@ export const tr: TranslationDictionary = {
       desc: "Bugün doğrudan bir kıdemli mühendisle görüşün. 24 saat içinde mimari plan, net takvim ve şeffaf yatırım kapsamınızı alın.",
       btn_contact: "Bir Mühendisle Görüşün",
       btn_whatsapp: "WhatsApp'tan Doğrudan Yazın"
+    }
+  },
+  projects_page: {
+    hero: {
+      eyebrow: "Üretim Seviyesi Vaka Analizleri",
+      title: "Ölçeklenebilirlik ve Somut İş Sonuçları İçin Geliştirilmiş Yazılımlar",
+      subtitle: "İstanbul, Amman, Riyad ve Dubai'de şirketler için geliştirilmiş, canlıya alınmış ve ölçeklendirilmiş web platformlarını, mobil uygulamaları, özel otomasyon sistemlerini ve yapay zeka asistanlarını keşfedin.",
+      stat1_val: "%100",
+      stat1_lbl: "Müşteriye Ait Fikri Mülkiyet",
+      stat2_val: "< 0.8s",
+      stat2_lbl: "Ortalama Platform Hızı",
+      stat3_val: "32+ Saat",
+      stat3_lbl: "Haftalık Tasarruf Edilen Süre"
+    },
+    filter_all: "Tüm Projeler",
+    filter_web: "Web Platformları",
+    filter_mobile: "Mobil Uygulamalar",
+    filter_automation: "İş Otomasyonu",
+    filter_ai: "Yapay Zeka Asistanları",
+    cta_banner: {
+      title: "Geliştirmek istediğiniz bir proje mi var?",
+      desc: "Ne inşa ettiğinizi bize anlatın. Kıdemli bir mühendis gereksinimlerinizi inceleyerek 24 saat içinde mimari yol haritanızı göndersin.",
+      btn: "Projenizi Başlatın"
     }
   }
 };

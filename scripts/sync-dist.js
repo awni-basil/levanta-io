@@ -13,7 +13,7 @@ if (!fs.existsSync(distDir)) {
 }
 
 // Copy dist files and folders to root so both '.' and './dist' work unconditionally for Cloudflare
-const itemsToSync = ['_astro', 'about', 'services', 'privacy', 'terms', 'index.html', '_redirects', '_headers', 'sitemap.xml', 'robots.txt'];
+const itemsToSync = ['_astro', 'about', 'services', 'projects', 'privacy', 'terms', 'index.html', '_redirects', '_headers', 'sitemap.xml', 'robots.txt'];
 
 for (const item of itemsToSync) {
   const src = path.join(distDir, item);

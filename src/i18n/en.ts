@@ -96,9 +96,9 @@ export const en: TranslationDictionary = {
     }
   },
   estimator: {
-    eyebrow: "Interactive Calculator",
-    title: "Estimate Your Project",
-    desc: "Choose your project type and required features below to see an estimated timeline and scope in real time.",
+    eyebrow: "Scope & Timeline",
+    title: "Project Scope & Timeline Estimator",
+    desc: "Select your platform and required capabilities below to view estimated sprint milestones, complexity, and delivery schedule.",
     step1: "01. What type of project?",
     step2: "02. What features do you need?",
     types: {
@@ -108,7 +108,7 @@ export const en: TranslationDictionary = {
       ai:         { name: "AI Assistant",           desc: "Smart assistant on WhatsApp or your website" }
     },
     summary: {
-      label:         "Project Summary",
+      label:         "Scope & Milestones",
       timeline:      "Estimated Timeline:",
       ownership:     "Ownership:",
       hosting:       "Hosting:",
@@ -116,7 +116,7 @@ export const en: TranslationDictionary = {
       ownership_val: "100% Yours",
       hosting_val:   "Fully Set Up",
       security_val:  "Built In",
-      cta:           "Get a Free Estimate →"
+      cta:           "Inquire About This Scope →"
     },
     tiers: {
       web:        { quick: "Custom Website",        full: "Complete Web Platform" },
@@ -383,21 +383,56 @@ export const en: TranslationDictionary = {
       mobile: "Mobile App",
       automation: "Business Automation",
       ai: "AI Assistant",
-      full: "Full Package"
+      full: "Full Package / Retainer"
     },
     eyebrow: "Start a Project",
     title: "Tell us what you're building.",
-    desc: "Send us a message and an engineer will reply within one business day with a clear plan and a realistic estimate.",
+    desc: "Answer a few quick questions to receive a clear architectural roadmap and realistic delivery estimate within one business day.",
+    steps: {
+      step_count: "Step {current} of 4",
+      s1_label: "01 Focus",
+      s1_title: "What type of project are you building?",
+      s1_sub: "Choose the primary engineering focus for your product.",
+      s2_label: "02 Timeline",
+      s2_title: "What is your target launch schedule?",
+      s2_sub: "Select the delivery pace that matches your roadmap.",
+      s3_label: "03 Scope",
+      s3_title: "Tell us about your project vision.",
+      s3_sub: "Share any specific features, integrations, or operational goals.",
+      s4_label: "04 Details",
+      s4_title: "Where should we send your technical blueprint?",
+      s4_sub: "A senior engineer will review your scope and provide a structured milestone breakdown.",
+      next: "Next Step →",
+      back: "← Back",
+      submit: "Request Technical Blueprint",
+      chat_wa: "Chat on WhatsApp Direct",
+      timeline_urgent: "Fast-Track Sprint (2 – 4 Weeks)",
+      timeline_urgent_sub: "Priority release for rapid time-to-market.",
+      timeline_std: "Standard Milestone Delivery (1 – 2 Months)",
+      timeline_std_sub: "Structured weekly sprints with live staging previews.",
+      timeline_retainer: "Dedicated Retainer / Continuous",
+      timeline_retainer_sub: "Dedicated senior team for ongoing engineering & SLA.",
+      timeline_discovery: "Early Scope Discovery / Flexible",
+      timeline_discovery_sub: "Exploring technical architecture, feasibility & preliminary scope.",
+      quick_tag_label: "Quick add common needs:",
+      tag_wa: "+ WhatsApp Cloud API",
+      tag_i18n: "+ Arabic / English / Turkish",
+      tag_pay: "+ Payment Gateway Integration",
+      tag_crm: "+ CRM & Invoicing Sync",
+      tag_auth: "+ User Accounts & Roles"
+    },
     form: {
       serviceLabel: "Choose a Project Type",
       name: "Full Name",
-      email: "Email Address",
-      message: "Project Details",
-      namePlaceholder: "Your name",
-      emailPlaceholder: "your@email.com",
-      messagePlaceholder: "Tell us about your project, timeline, and goals...",
-      submit: "Send Message",
-      success: "Message received. We'll be in touch within one business day.",
+      email: "Work Email Address",
+      phone: "Phone / WhatsApp (Optional)",
+      message: "Project Scope & Details",
+      namePlaceholder: "Your full name",
+      emailPlaceholder: "your@company.com",
+      phonePlaceholder: "+90 ... / +962 ... / +966 ...",
+      messagePlaceholder: "Describe what the system should do, user flows, or tools to connect...",
+      submit: "Request Technical Blueprint",
+      success: "Inquiry received! A senior engineer will review your scope and follow up within one business day.",
       error: "Something went wrong. Please try again or email us directly.",
       rateLimit: "Please wait a moment before sending another message."
     },
@@ -779,6 +814,29 @@ export const en: TranslationDictionary = {
       desc: "Speak directly with a senior engineer today. Receive an architectural blueprint, realistic timeline, and transparent investment scope within 24 hours.",
       btn_contact: "Start a Conversation",
       btn_whatsapp: "Chat on WhatsApp Direct"
+    }
+  },
+  projects_page: {
+    hero: {
+      eyebrow: "Production Case Studies",
+      title: "Software Engineered for Scale & Real Business Results",
+      subtitle: "Explore production web platforms, cross-platform mobile apps, self-hosted automation, and bilingual AI agents deployed across Istanbul, Amman, Riyadh, and Dubai.",
+      stat1_val: "100%",
+      stat1_lbl: "Client IP Ownership",
+      stat2_val: "< 0.8s",
+      stat2_lbl: "Average Platform Speed",
+      stat3_val: "32+ Hrs",
+      stat3_lbl: "Weekly Time Saved Per Client"
+    },
+    filter_all: "All Projects",
+    filter_web: "Web Platforms",
+    filter_mobile: "Mobile Apps",
+    filter_automation: "Business Automation",
+    filter_ai: "AI Assistants",
+    cta_banner: {
+      title: "Ready to build your next product?",
+      desc: "Tell us what you're building. A senior engineer will review your scope and send a technical roadmap within 24 hours.",
+      btn: "Start Your Project"
     }
   }
 };

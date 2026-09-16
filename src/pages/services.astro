@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactForm from '../components/ContactForm.astro';
 const phoneRaw = "905332570383";
 ---
 
@@ -475,7 +476,7 @@ const phoneRaw = "905332570383";
               <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m1_f4">30-day post-launch warranty and bug-fix SLA</span></li>
             </ul>
             <div class="model-action">
-              <button type="button" class="btn btn-outline" data-open-contact data-i18n="services_page.models.m1_cta">
+              <button type="button" class="btn btn-outline js-magnetic" data-open-contact data-service="web" data-timeline="urgent" data-i18n="services_page.models.m1_cta">
                 Inquire About Fixed Project
               </button>
             </div>
@@ -497,7 +498,7 @@ const phoneRaw = "905332570383";
               <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m2_f4">Direct Slack, WhatsApp, and weekly architectural reviews</span></li>
             </ul>
             <div class="model-action">
-              <button type="button" class="btn btn-primary" data-open-contact data-i18n="services_page.models.m2_cta">
+              <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-service="full" data-timeline="retainer" data-i18n="services_page.models.m2_cta">
                 Inquire About Engineering Retainer
               </button>
             </div>
@@ -588,6 +589,9 @@ const phoneRaw = "905332570383";
         </div>
       </div>
     </section>
+
+    <!-- INTEGRATED MULTI-QUESTION CONTACT QUESTIONNAIRE ──────────────── -->
+    <ContactForm />
 
   </main>
 </BaseLayout>

@@ -1,0 +1,866 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactForm from '../components/ContactForm.astro';
+---
+
+<BaseLayout
+  title="Projects & Case Studies — Custom Software, Mobile Apps & AI | Levanta"
+  description="Explore production web platforms, mobile apps, business automation, and AI concierges engineered for companies in Istanbul, Amman, Riyadh, and Dubai."
+  canonical="https://levanta-io.com/projects"
+  activePath="/projects"
+>
+  <main id="main-content" role="main">
+
+    <!-- PROJECTS HERO ────────────────────────────────────────────────── -->
+    <section class="projects-hero-section" aria-labelledby="projects-hero-title">
+      <div class="container">
+        <div class="hero-badge-wrap reveal">
+          <span class="hero-eyebrow-pill" data-i18n="projects_page.hero.eyebrow">
+            Case Studies &amp; Production Systems
+          </span>
+        </div>
+        <h1 id="projects-hero-title" class="projects-headline reveal" data-i18n="projects_page.hero.title">
+          Software Engineered for Scale &amp; Real Business Results
+        </h1>
+        <p class="projects-hero-sub reveal" data-i18n="projects_page.hero.subtitle">
+          Explore production web platforms, cross-platform mobile apps, self-hosted automation, and bilingual AI agents deployed across Istanbul, Amman, Riyadh, and Dubai.
+        </p>
+
+        <!-- Benchmark Statistics Strip -->
+        <div class="projects-stats-strip reveal">
+          <div class="stat-cell">
+            <span class="stat-number" data-i18n="projects_page.hero.stat1_val">100%</span>
+            <span class="stat-caption" data-i18n="projects_page.hero.stat1_lbl">Client IP Ownership</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-number" data-i18n="projects_page.hero.stat2_val">&lt; 0.8s</span>
+            <span class="stat-caption" data-i18n="projects_page.hero.stat2_lbl">Average Platform Speed</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-number" data-i18n="projects_page.hero.stat3_val">32+ Hrs</span>
+            <span class="stat-caption" data-i18n="projects_page.hero.stat3_lbl">Weekly Time Saved Per Client</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-number">0%</span>
+            <span class="stat-caption">Monthly Platform Rent</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES SHOWCASE WITH CATEGORY FILTERS ────────────────────── -->
+    <section class="content-section projects-grid-section" id="case-studies" aria-label="Projects Showcase">
+      <div class="container">
+        
+        <!-- Interactive Category Filters -->
+        <div class="category-filters-container reveal">
+          <div class="category-filters" role="tablist" aria-label="Filter case studies">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects_page.filter_all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="web" data-i18n="projects_page.filter_web">Web Platforms</button>
+            <button type="button" class="filter-btn" data-filter="mobile" data-i18n="projects_page.filter_mobile">Mobile Apps</button>
+            <button type="button" class="filter-btn" data-filter="automation" data-i18n="projects_page.filter_automation">Business Automation</button>
+            <button type="button" class="filter-btn" data-filter="ai" data-i18n="projects_page.filter_ai">AI Assistants</button>
+          </div>
+        </div>
+
+        <!-- Featured Case Study (Top Highlight) -->
+        <article class="featured-case-card reveal" data-category="web">
+          <div class="featured-media-col">
+            <div class="featured-image-wrap">
+              <img src="/assets/images/cases/ecommerce.jpg" alt="Istanbul E-Commerce Platform Rebuild" class="featured-card-img" loading="lazy" />
+              <span class="card-badge featured-badge" data-i18n="work.featured_badge">Featured Story</span>
+            </div>
+          </div>
+          <div class="featured-content-col">
+            <div class="card-meta-row">
+              <span class="meta-date">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                <span data-i18n="work.c1.date">August 2026</span>
+              </span>
+              <span class="meta-dot">·</span>
+              <span class="meta-read" data-i18n="work.c1.read_time">4 min read</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-client">Istanbul Retail Group</span>
+            </div>
+            
+            <h2 class="featured-title" data-i18n="work.c1.title">
+              Rebuilding an Istanbul Retail Store for 3× Peak Traffic and 0.7s Load Times
+            </h2>
+            
+            <p class="featured-excerpt" data-i18n="work.c1.desc">
+              A high-volume Turkish fashion brand was losing sales due to slow loading speeds and paying expensive platform fees. We rebuilt their storefront from scratch with instant search, sub-second checkout, and automated multi-warehouse sync.
+            </p>
+
+            <blockquote class="featured-quote">
+              <p data-i18n="work.c1.quote">"Load times dropped from 4.2 seconds down to 0.7 seconds. During our peak seasonal sale, the storefront handled 3× higher traffic without a single error."</p>
+              <cite data-i18n="work.c1.author">Burak Demir · CTO, Istanbul Retail Group</cite>
+            </blockquote>
+
+            <div class="card-tags-row">
+              <span class="tag-chip">#Loads in 0.7s</span>
+              <span class="tag-chip">#Zero Platform Fees</span>
+              <span class="tag-chip">#Next.js + Postgres</span>
+              <span class="tag-chip">#Istanbul</span>
+            </div>
+
+            <div class="featured-action-row">
+              <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-service="web">
+                <span>Start a Similar Project</span>
+                <span class="arr" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Complete Projects Grid -->
+        <div class="cards-grid" id="project-cards-grid">
+
+          <!-- Card 1: Real Estate Automation -->
+          <article class="project-card reveal" data-category="automation">
+            <div class="card-img-box">
+              <img src="/assets/images/cases/realestate.jpg" alt="Riyadh Commercial Real Estate Automation" class="card-thumb" loading="lazy" />
+              <span class="card-badge" data-i18n="work.c2.badge">Automation</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="meta-date" data-i18n="work.c2.date">July 2026</span>
+                <span class="meta-dot">·</span>
+                <span class="meta-read" data-i18n="work.c2.read_time">3 min read</span>
+              </div>
+              <h3 class="card-title" data-i18n="work.c2.title">
+                Automating Commercial Property Leases to Save a Riyadh Firm 32+ Hours Weekly
+              </h3>
+              <p class="card-text" data-i18n="work.c2.desc">
+                Connected their CRM, SADAD banking, and automated contract renewals so leases, invoices, and tenant follow-ups execute automatically without spreadsheets or manual entry.
+              </p>
+
+              <blockquote class="card-quote">
+                <p data-i18n="work.c2.quote">"Connecting our leasing pipelines and WhatsApp reminders eliminated 32+ hours of manual data entry every week."</p>
+                <cite data-i18n="work.c2.author">Faisal Al-Otaibi · Managing Partner, Riyadh Assets</cite>
+              </blockquote>
+
+              <div class="card-tech-strip">
+                <span class="card-tech-tag">n8n Self-Hosted</span>
+                <span class="card-tech-tag">SADAD API</span>
+                <span class="card-tech-tag">PostgreSQL</span>
+              </div>
+
+              <footer class="card-footer">
+                <button type="button" class="link-card-action" data-open-contact data-service="automation">
+                  <span>Start Similar Project</span>
+                  <span class="arr" aria-hidden="true">→</span>
+                </button>
+                <span class="card-client-pill" data-i18n="work.c2.client">Riyadh Assets</span>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 2: Healthcare WhatsApp AI -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="card-img-box">
+              <img src="/assets/images/cases/clinic.jpg" alt="Amman Healthcare WhatsApp AI" class="card-thumb" loading="lazy" />
+              <span class="card-badge badge-ai" data-i18n="work.c3.badge">AI Assistant</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="meta-date" data-i18n="work.c3.date">June 2026</span>
+                <span class="meta-dot">·</span>
+                <span class="meta-read" data-i18n="work.c3.read_time">2 min read</span>
+              </div>
+              <h3 class="card-title" data-i18n="work.c3.title">
+                Bilingual WhatsApp AI Concierge That Resolves 92% of Patient Inquiries 24/7
+              </h3>
+              <p class="card-text" data-i18n="work.c3.desc">
+                Deployed an intelligent WhatsApp assistant for a premier medical clinic in Amman. Handles appointment bookings, doctor schedules, and patient FAQs in Arabic and English around the clock.
+              </p>
+
+              <blockquote class="card-quote">
+                <p data-i18n="work.c3.quote">"Our patients receive instant responses at midnight in fluent Arabic and English. Bookings increased by 40% in our first quarter."</p>
+                <cite data-i18n="work.c3.author">Dr. Layla Haddad · Clinic Director, Amman Specialty Care</cite>
+              </blockquote>
+
+              <div class="card-tech-strip">
+                <span class="card-tech-tag">WhatsApp Cloud API</span>
+                <span class="card-tech-tag">RAG Embeddings</span>
+                <span class="card-tech-tag">Arabic NLU</span>
+              </div>
+
+              <footer class="card-footer">
+                <button type="button" class="link-card-action" data-open-contact data-service="ai">
+                  <span>Start Similar Project</span>
+                  <span class="arr" aria-hidden="true">→</span>
+                </button>
+                <span class="card-client-pill" data-i18n="work.c3.client">Amman Specialty Care</span>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 3: Cross-Border Logistics Fleet Dispatcher -->
+          <article class="project-card reveal" data-category="web">
+            <div class="card-img-box">
+              <img src="/assets/images/cases/logistics.jpg" alt="Logistics Fleet Dispatcher" class="card-thumb" loading="lazy" />
+              <span class="card-badge" data-i18n="work.c4.badge">Web Platform</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="meta-date" data-i18n="work.c4.date">May 2026</span>
+                <span class="meta-dot">·</span>
+                <span class="meta-read" data-i18n="work.c4.read_time">4 min read</span>
+              </div>
+              <h3 class="card-title" data-i18n="work.c4.title">
+                Cross-Border Fleet Dispatcher Tracking 1,200+ Freight Containers in Real Time
+              </h3>
+              <p class="card-text" data-i18n="work.c4.desc">
+                Engineered a live tracking portal and automated customs manifest generator for a regional shipping operator, reducing 3-hour customs paperwork down to 4 minutes.
+              </p>
+
+              <blockquote class="card-quote">
+                <p data-i18n="work.c4.quote">"Manifest processing that took 3 hours per convoy now executes in 4 minutes. A game-changing acceleration in our dispatch velocity."</p>
+                <cite data-i18n="work.c4.author">Selim Yılmaz · VP of Logistics, Bosphorus Trans</cite>
+              </blockquote>
+
+              <div class="card-tech-strip">
+                <span class="card-tech-tag">FastAPI</span>
+                <span class="card-tech-tag">WebSockets</span>
+                <span class="card-tech-tag">PostGIS</span>
+              </div>
+
+              <footer class="card-footer">
+                <button type="button" class="link-card-action" data-open-contact data-service="web">
+                  <span>Start Similar Project</span>
+                  <span class="arr" aria-hidden="true">→</span>
+                </button>
+                <span class="card-client-pill" data-i18n="work.c4.client">Bosphorus Trans</span>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 4: Mobile Wholesale Ordering App -->
+          <article class="project-card reveal" data-category="mobile">
+            <div class="card-img-box">
+              <img src="/assets/images/cases/ecommerce.jpg" alt="Wholesale Mobile Ordering" class="card-thumb" loading="lazy" />
+              <span class="card-badge badge-mobile" data-i18n="work.c6.badge">Mobile App</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="meta-date" data-i18n="work.c6.date">April 2026</span>
+                <span class="meta-dot">·</span>
+                <span class="meta-read" data-i18n="work.c6.read_time">3 min read</span>
+              </div>
+              <h3 class="card-title" data-i18n="work.c6.title">
+                B2B Wholesale Ordering App Serving 350+ Restaurants with Zero Order Errors
+              </h3>
+              <p class="card-text" data-i18n="work.c6.desc">
+                Replaced four disjointed SaaS tools with one dedicated ordering app. Restaurant orders flow directly to kitchen dispatch with real-time inventory locking and route optimization.
+              </p>
+
+              <blockquote class="card-quote">
+                <p data-i18n="work.c6.quote">"We replaced four disjointed SaaS tools with one platform built specifically for us. Order errors dropped to zero and weekly volume is up 45%."</p>
+                <cite data-i18n="work.c6.author">Omar Al-Khatib · Head of Distribution, Zaytouna Foods</cite>
+              </blockquote>
+
+              <div class="card-tech-strip">
+                <span class="card-tech-tag">React Native</span>
+                <span class="card-tech-tag">Offline Sync</span>
+                <span class="card-tech-tag">PostgreSQL</span>
+              </div>
+
+              <footer class="card-footer">
+                <button type="button" class="link-card-action" data-open-contact data-service="mobile">
+                  <span>Start Similar Project</span>
+                  <span class="arr" aria-hidden="true">→</span>
+                </button>
+                <span class="card-client-pill" data-i18n="work.c6.client">Zaytouna Foods</span>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 5: FinTech & Private Wealth Portal -->
+          <article class="project-card reveal" data-category="web">
+            <div class="card-img-box">
+              <img src="/assets/images/cases/realestate.jpg" alt="Dubai Wealth Portal" class="card-thumb" loading="lazy" />
+              <span class="card-badge" data-i18n="work.c5.badge">Web Platform</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="meta-date" data-i18n="work.c5.date">March 2026</span>
+                <span class="meta-dot">·</span>
+                <span class="meta-read" data-i18n="work.c5.read_time">3 min read</span>
+              </div>
+              <h3 class="card-title" data-i18n="work.c5.title">
+                Institutional Client Portal &amp; Encrypted Document Vault for a Dubai Wealth Firm
+              </h3>
+              <p class="card-text" data-i18n="work.c5.desc">
+                Architected a secure private banking portal with AES-256 encrypted document vaults, automated quarterly PDF performance reports, and biometric login compliant with DIFC standards.
+              </p>
+
+              <blockquote class="card-quote">
+                <p data-i18n="work.c5.quote">"Cleared DIFC compliance audits on first review. It provides our high-net-worth investors with an elite, private banking grade digital experience."</p>
+                <cite data-i18n="work.c5.author">Karim Mansoor · Managing Partner, Apex MENA Capital</cite>
+              </blockquote>
+
+              <div class="card-tech-strip">
+                <span class="card-tech-tag">AES-256</span>
+                <span class="card-tech-tag">DIFC Compliant</span>
+                <span class="card-tech-tag">Node.js + Postgres</span>
+              </div>
+
+              <footer class="card-footer">
+                <button type="button" class="link-card-action" data-open-contact data-service="web">
+                  <span>Start Similar Project</span>
+                  <span class="arr" aria-hidden="true">→</span>
+                </button>
+                <span class="card-client-pill" data-i18n="work.c5.client">Apex MENA Capital</span>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 6: Multi-Entity Electronic Billing -->
+          <article class="project-card reveal" data-category="automation">
+            <div class="card-img-box">
+              <img src="/assets/images/cases/clinic.jpg" alt="Multi-Entity Electronic Invoicing" class="card-thumb" loading="lazy" />
+              <span class="card-badge" data-i18n="work.c7.badge">Automation</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="meta-date" data-i18n="work.c7.date">February 2026</span>
+                <span class="meta-dot">·</span>
+                <span class="meta-read" data-i18n="work.c7.read_time">3 min read</span>
+              </div>
+              <h3 class="card-title" data-i18n="work.c7.title">
+                Automated Multi-Entity VAT &amp; Electronic Billing Engine Across KSA &amp; Jordan
+              </h3>
+              <p class="card-text" data-i18n="work.c7.desc">
+                Built an automated billing hub for a regional holding company, eliminating manual tax reporting discrepancies and syncing multi-currency sales ledgers automatically.
+              </p>
+
+              <blockquote class="card-quote">
+                <p data-i18n="work.c7.quote">"ZATCA clearance was approved on day one without a single audit issue. It unified all four of our regional subsidiaries into one fast ledger."</p>
+                <cite data-i18n="work.c7.author">Tariq Al-Ghamdi · Financial Controller, Horizon Gulf Holdings</cite>
+              </blockquote>
+
+              <div class="card-tech-strip">
+                <span class="card-tech-tag">ZATCA Compliant</span>
+                <span class="card-tech-tag">Multi-Currency</span>
+                <span class="card-tech-tag">n8n + Postgres</span>
+              </div>
+
+              <footer class="card-footer">
+                <button type="button" class="link-card-action" data-open-contact data-service="automation">
+                  <span>Start Similar Project</span>
+                  <span class="arr" aria-hidden="true">→</span>
+                </button>
+                <span class="card-client-pill" data-i18n="work.c7.client">Horizon Gulf</span>
+              </footer>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEGRATED MULTI-QUESTION CONTACT QUESTIONNAIRE ──────────────── -->
+    <ContactForm />
+
+  </main>
+</BaseLayout>
+
+<style>
+  /* ══════════════════════════════════════════════════════════════════
+     PROJECTS PAGE LUXURY STYLING
+     ══════════════════════════════════════════════════════════════════ */
+  .projects-hero-section {
+    padding: 100px 0 60px;
+    background: radial-gradient(circle at 50% 0%, rgba(217, 119, 6, 0.04) 0%, transparent 70%);
+    border-bottom: 1px solid var(--line);
+    text-align: center;
+  }
+
+  .hero-badge-wrap {
+    margin-bottom: 20px;
+  }
+
+  .hero-eyebrow-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 16px;
+    background: var(--raised);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--gold);
+    font-family: var(--sans);
+  }
+
+  .projects-headline {
+    font-family: var(--serif);
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.12;
+    color: var(--text-1);
+    max-width: 900px;
+    margin: 0 auto 20px;
+    font-weight: 300;
+  }
+
+  .projects-hero-sub {
+    font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+    line-height: 1.65;
+    color: var(--text-2);
+    max-width: 680px;
+    margin: 0 auto 40px;
+  }
+
+  /* Benchmark Statistics Strip */
+  .projects-stats-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding: 32px 24px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    max-width: 960px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  }
+
+  .stat-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .stat-number {
+    font-family: var(--serif);
+    font-size: 2.2rem;
+    color: var(--gold);
+    line-height: 1;
+    font-weight: 400;
+  }
+
+  .stat-caption {
+    font-size: 0.78rem;
+    color: var(--text-3);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-family: var(--sans);
+    margin-top: 6px;
+  }
+
+  /* Category Filters Bar */
+  .projects-grid-section {
+    padding: 60px 0 100px;
+    background: #fbfbfb;
+  }
+
+  .category-filters-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 48px;
+  }
+
+  .category-filters {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #ffffff;
+    padding: 6px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .filter-btn {
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    font-family: var(--sans);
+    color: var(--text-2);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all 0.22s ease;
+  }
+
+  .filter-btn:hover {
+    color: var(--text-1);
+    background: var(--raised);
+  }
+
+  .filter-btn.active {
+    background: var(--gold);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(184, 134, 11, 0.25);
+  }
+
+  /* Featured Case Hero Card */
+  .featured-case-card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 48px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 48px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.04);
+  }
+
+  .featured-media-col {
+    position: relative;
+    background: #000;
+  }
+
+  .featured-image-wrap {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+  }
+
+  .featured-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .card-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 6px 14px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-family: var(--sans);
+  }
+
+  [dir="rtl"] .card-badge {
+    left: auto;
+    right: 20px;
+  }
+
+  .featured-badge {
+    background: var(--gold);
+    color: #ffffff;
+  }
+
+  .featured-content-col {
+    padding: 44px 44px 44px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  [dir="rtl"] .featured-content-col {
+    padding: 44px 0 44px 44px;
+  }
+
+  .card-meta-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    color: var(--text-3);
+    font-family: var(--sans);
+    margin-bottom: 14px;
+  }
+
+  .meta-dot {
+    color: var(--line);
+  }
+
+  .meta-client {
+    font-weight: 600;
+    color: var(--gold);
+  }
+
+  .featured-title {
+    font-family: var(--serif);
+    font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+    line-height: 1.25;
+    color: var(--text-1);
+    font-weight: 400;
+    margin-bottom: 16px;
+  }
+
+  .featured-excerpt {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--text-2);
+    margin-bottom: 20px;
+    font-family: var(--sans);
+  }
+
+  .featured-quote {
+    padding: 16px 20px;
+    border-left: 3px solid var(--gold);
+    background: var(--raised);
+    border-radius: 0 8px 8px 0;
+    margin: 0 0 20px 0;
+    font-style: italic;
+    color: var(--text-2);
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  [dir="rtl"] .featured-quote {
+    border-left: none;
+    border-right: 3px solid var(--gold);
+    border-radius: 8px 0 0 8px;
+  }
+
+  .featured-quote cite {
+    display: block;
+    margin-top: 8px;
+    font-style: normal;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-1);
+    font-family: var(--sans);
+  }
+
+  .card-tags-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .tag-chip {
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: var(--raised);
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: var(--text-2);
+    font-family: var(--sans);
+  }
+
+  .featured-action-row {
+    display: flex;
+    align-items: center;
+  }
+
+  /* 3-Column Cards Grid */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .project-card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+
+  .project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+    border-color: rgba(184, 134, 11, 0.4);
+  }
+
+  .card-img-box {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: #000;
+    overflow: hidden;
+  }
+
+  .card-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+
+  .project-card:hover .card-thumb {
+    transform: scale(1.04);
+  }
+
+  .card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .card-title {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--text-1);
+    line-height: 1.35;
+    margin-bottom: 12px;
+  }
+
+  .card-text {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: var(--text-2);
+    font-family: var(--sans);
+    margin-bottom: 16px;
+    flex: 1;
+  }
+
+  .card-quote {
+    padding: 12px 14px;
+    border-left: 2px solid var(--gold);
+    background: var(--raised);
+    border-radius: 0 6px 6px 0;
+    margin: 0 0 16px 0;
+    font-style: italic;
+    color: var(--text-2);
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+
+  [dir="rtl"] .card-quote {
+    border-left: none;
+    border-right: 2px solid var(--gold);
+    border-radius: 6px 0 0 6px;
+  }
+
+  .card-quote cite {
+    display: block;
+    margin-top: 6px;
+    font-style: normal;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-1);
+    font-family: var(--sans);
+  }
+
+  .card-tech-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+
+  .card-tech-tag {
+    font-size: 0.68rem;
+    padding: 3px 8px;
+    background: var(--raised);
+    border-radius: 4px;
+    color: var(--text-3);
+    font-family: var(--sans);
+  }
+
+  .card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+
+  .link-card-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--gold);
+    font-size: 0.82rem;
+    font-weight: 600;
+    font-family: var(--sans);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+
+  .link-card-action:hover {
+    transform: translateX(3px);
+  }
+
+  [dir="rtl"] .link-card-action:hover {
+    transform: translateX(-3px);
+  }
+
+  .card-client-pill {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-3);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-family: var(--sans);
+  }
+
+  /* Responsive Breakpoints */
+  @media (max-width: 1024px) {
+    .cards-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .featured-case-card {
+      grid-template-columns: 1fr;
+    }
+    .featured-content-col {
+      padding: 32px;
+    }
+    [dir="rtl"] .featured-content-col {
+      padding: 32px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .projects-stats-strip {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .cards-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .projects-stats-strip {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script>
+  // Category Filtering Logic for Projects Page
+  const filterBtns = document.querySelectorAll<HTMLElement>('.filter-btn');
+  const projectCards = document.querySelectorAll<HTMLElement>('.cards-grid .project-card, .featured-case-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filter = btn.getAttribute('data-filter') || 'all';
+
+      projectCards.forEach(card => {
+        const cat = card.getAttribute('data-category');
+        if (filter === 'all' || cat === filter) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+</script>

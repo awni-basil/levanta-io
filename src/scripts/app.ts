@@ -164,118 +164,109 @@ export function initApp(): void {
     });
   }
 
-  // Contact Form
+  // ══════════════════════════════════════════════════════════════════
+  // Progressive Multi-Question Contact Flow Controller
+  // ══════════════════════════════════════════════════════════════════
   const contactForm = document.getElementById('contact-form') as HTMLFormElement | null;
+  const stepPanels = document.querySelectorAll<HTMLElement>('[data-step-panel]');
+  const stepBreadcrumbs = document.querySelectorAll<HTMLElement>('[data-step-crumb]');
+  const progressBarFill = document.getElementById('progress-bar-fill');
+  const stepPill = document.getElementById('step-pill');
+  const serviceInput = document.getElementById('selected-service-input') as HTMLInputElement | null;
+  const timelineInput = document.getElementById('selected-timeline-input') as HTMLInputElement | null;
+  const summaryServiceVal = document.getElementById('summary-service-val');
+  const summaryTimelineVal = document.getElementById('summary-timeline-val');
   const contactFeedback = document.getElementById('contact-form-feedback');
   const contactSubmit = document.getElementById('contact-submit') as HTMLButtonElement | null;
-
-  if (contactForm) {
-    contactForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-
-      // Honeypot
-      if (security.isHoneypotTriggered(contactForm)) return;
-
-      // Rate limit
-      if (!security.tryConsume().allowed) {
-        showFeedback(contactFeedback, 'Please wait before sending another message.', 'error');
-        return;
-      }
-
-      // Email validation
-      const emailEl = document.getElementById('contact-email') as HTMLInputElement | null;
-      if (emailEl && !security.validateEmail(emailEl.value)) {
-        showFeedback(contactFeedback, 'Please enter a valid email address.', 'error');
-        return;
-      }
-
-      // Loading
-      if (contactSubmit) {
-        contactSubmit.disabled = true;
-        contactSubmit.textContent = '—';
-      }
-
-      try {
-        if (FORM_ENDPOINT) {
-          const payload = {
-            name: (document.getElementById('contact-name') as HTMLInputElement)?.value || '',
-            email: emailEl?.value || '',
-            service: (document.getElementById('selected-service-input') as HTMLInputElement)?.value || '',
-            message: (document.getElementById('contact-message') as HTMLTextAreaElement)?.value || ''
-          };
-          const res = await fetch(FORM_ENDPOINT, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-          if (!res.ok) throw new Error('send_failed');
-          showFeedback(contactFeedback, 'Message received. We\'ll be in touch within one business day.', 'success');
-          contactForm.reset();
-        } else {
-          // Fallback: open mail client with pre-filled message
-          const name = (document.getElementById('contact-name') as HTMLInputElement)?.value || '';
-          const service = (document.getElementById('selected-service-input') as HTMLInputElement)?.value || 'Project';
-          const message = (document.getElementById('contact-message') as HTMLTextAreaElement)?.value || '';
-          const subject = encodeURIComponent(`${service} Inquiry — ${name}`);
-          const body = encodeURIComponent(`Hi Levanta,\n\n${message}\n\nBest,\n${name}\n${emailEl?.value || ''}`);
-          window.open(`mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`, '_blank');
-          showFeedback(contactFeedback, 'Opening your mail client. We\'ll respond within one business day.', 'success');
-        }
-      } catch {
-        showFeedback(contactFeedback, `Something went wrong. Email us directly at ${CONTACT_EMAIL}`, 'error');
-      }
-
-      if (contactSubmit) {
-        contactSubmit.disabled = false;
-        contactSubmit.textContent = 'Send Message';
-      }
-    });
-
-    // Send via WhatsApp direct button
-    const contactWhatsAppBtn = document.getElementById('contact-whatsapp-btn');
-    if (contactWhatsAppBtn) {
-      contactWhatsAppBtn.addEventListener('click', () => {
-        const name = (document.getElementById('contact-name') as HTMLInputElement)?.value || '';
-        const service = (document.getElementById('selected-service-input') as HTMLInputElement)?.value || 'General Inquiry';
-        const message = (document.getElementById('contact-message') as HTMLTextAreaElement)?.value || '';
-        const lang = document.documentElement.lang || 'en';
-
-        let msg = '';
-        if (lang === 'ar') {
-          msg = `مرحباً ليفانتا،\nالاسم: ${name || 'غير محدد'}\nنوع المشروع: ${service}\nالتفاصيل: ${message || 'أود مناقشة متطلبات مشروعي'}`;
-        } else if (lang === 'tr') {
-          msg = `Merhaba Levanta,\nİsim: ${name || 'Belirtilmedi'}\nProje: ${service}\nDetaylar: ${message || 'Projem hakkında görüşmek istiyorum'}`;
-        } else {
-          msg = `Hello Levanta,\nName: ${name || 'Not provided'}\nProject Type: ${service}\nDetails: ${message || 'I would like to discuss my project requirements'}`;
-        }
-
-        window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`, '_blank');
-      });
-    }
-  }
-
-  // Service Selector & 1-Tap Inquire
-  const serviceChips = document.querySelectorAll<HTMLElement>('[data-service-chip]');
-  const serviceInput = document.getElementById('selected-service-input') as HTMLInputElement | null;
-  const serviceInquireBtns = document.querySelectorAll<HTMLElement>('[data-select-service]');
   const messageInput = document.getElementById('contact-message') as HTMLTextAreaElement | null;
 
-  const selectService = (key: string, autoFocus = false) => {
+  let currentStep = 1;
+  const totalSteps = 4;
+
+  const updateStepUI = (step: number) => {
+    currentStep = Math.max(1, Math.min(step, totalSteps));
+
+    stepPanels.forEach(panel => {
+      const panelStep = parseInt(panel.getAttribute('data-step-panel') || '1', 10);
+      panel.classList.toggle('active', panelStep === currentStep);
+    });
+
+    stepBreadcrumbs.forEach(crumb => {
+      const crumbStep = parseInt(crumb.getAttribute('data-step-crumb') || '1', 10);
+      crumb.classList.toggle('active', crumbStep <= currentStep);
+    });
+
+    if (progressBarFill) {
+      const pct = (currentStep / totalSteps) * 100;
+      progressBarFill.style.width = `${pct}%`;
+    }
+
+    if (stepPill) {
+      const lang = document.documentElement.lang || 'en';
+      if (lang === 'ar') {
+        stepPill.textContent = `الخطوة ${currentStep} من ${totalSteps}`;
+      } else if (lang === 'tr') {
+        stepPill.textContent = `Adım ${currentStep} / ${totalSteps}`;
+      } else {
+        stepPill.textContent = `Step ${currentStep} of ${totalSteps}`;
+      }
+    }
+
+    if (currentStep === 4) {
+      if (summaryServiceVal && serviceInput) {
+        summaryServiceVal.textContent = serviceInput.value || 'Website or Web App';
+      }
+      if (summaryTimelineVal && timelineInput) {
+        summaryTimelineVal.textContent = timelineInput.value || 'Standard Delivery';
+      }
+    }
+  };
+
+  // Next and Back navigation buttons
+  document.querySelectorAll<HTMLElement>('[data-next-btn]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      updateStepUI(currentStep + 1);
+    });
+  });
+
+  document.querySelectorAll<HTMLElement>('[data-prev-btn]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      updateStepUI(currentStep - 1);
+    });
+  });
+
+  // Breadcrumb step jumping
+  stepBreadcrumbs.forEach(crumb => {
+    crumb.addEventListener('click', () => {
+      const crumbStep = parseInt(crumb.getAttribute('data-step-crumb') || '1', 10);
+      if (crumbStep <= currentStep) {
+        updateStepUI(crumbStep);
+      }
+    });
+  });
+
+  // Service Selection Chips (Step 1)
+  const serviceChips = document.querySelectorAll<HTMLElement>('[data-service-chip]');
+  const selectService = (key: string, autoScroll = false) => {
+    let foundLabel = '';
     serviceChips.forEach(chip => {
       const isMatch = chip.getAttribute('data-service-chip') === key;
       chip.classList.toggle('active', isMatch);
-      if (isMatch && serviceInput) {
-        serviceInput.value = chip.textContent?.trim() || '';
+      chip.setAttribute('aria-checked', isMatch ? 'true' : 'false');
+      if (isMatch) {
+        foundLabel = chip.querySelector('.option-name')?.textContent?.trim() || chip.textContent?.trim() || key;
       }
     });
 
-    if (autoFocus) {
+    if (serviceInput && foundLabel) {
+      serviceInput.value = foundLabel;
+    }
+    if (summaryServiceVal && foundLabel) {
+      summaryServiceVal.textContent = foundLabel;
+    }
+
+    if (autoScroll) {
       document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-      setTimeout(() => {
-        if (messageInput) {
-          messageInput.focus();
-        }
-      }, 400);
     }
   };
 
@@ -286,12 +277,144 @@ export function initApp(): void {
     });
   });
 
-  serviceInquireBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const sKey = btn.getAttribute('data-select-service');
-      if (sKey) selectService(sKey, true);
+  // Timeline Selection Chips (Step 2)
+  const timelineChips = document.querySelectorAll<HTMLElement>('[data-timeline-chip]');
+  const selectTimeline = (key: string) => {
+    let foundLabel = '';
+    timelineChips.forEach(chip => {
+      const isMatch = chip.getAttribute('data-timeline-chip') === key;
+      chip.classList.toggle('active', isMatch);
+      chip.setAttribute('aria-checked', isMatch ? 'true' : 'false');
+      if (isMatch) {
+        foundLabel = chip.querySelector('.option-name')?.textContent?.trim() || chip.textContent?.trim() || key;
+      }
+    });
+
+    if (timelineInput && foundLabel) {
+      timelineInput.value = foundLabel;
+    }
+    if (summaryTimelineVal && foundLabel) {
+      summaryTimelineVal.textContent = foundLabel;
+    }
+  };
+
+  timelineChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const key = chip.getAttribute('data-timeline-chip');
+      if (key) selectTimeline(key);
     });
   });
+
+  // Quick Scope Tag Chips (Step 3)
+  document.querySelectorAll<HTMLElement>('[data-append-tag]').forEach(chip => {
+    chip.addEventListener('click', () => {
+      const tag = chip.getAttribute('data-append-tag');
+      if (messageInput && tag) {
+        const currentVal = messageInput.value.trim();
+        if (currentVal) {
+          messageInput.value = `${currentVal}\n• ${tag}`;
+        } else {
+          messageInput.value = `• ${tag}`;
+        }
+        chip.style.borderColor = 'var(--gold)';
+        chip.style.background = 'rgba(184, 134, 11, 0.1)';
+      }
+    });
+  });
+
+  // Form submission
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      if (security.isHoneypotTriggered(contactForm)) return;
+
+      if (!security.tryConsume().allowed) {
+        showFeedback(contactFeedback, 'Please wait before sending another message.', 'error');
+        return;
+      }
+
+      const emailEl = document.getElementById('contact-email') as HTMLInputElement | null;
+      const nameEl = document.getElementById('contact-name') as HTMLInputElement | null;
+      const phoneEl = document.getElementById('contact-phone') as HTMLInputElement | null;
+
+      if (!nameEl?.value.trim()) {
+        showFeedback(contactFeedback, 'Please provide your full name.', 'error');
+        nameEl?.focus();
+        return;
+      }
+
+      if (emailEl && !security.validateEmail(emailEl.value)) {
+        showFeedback(contactFeedback, 'Please enter a valid business email address.', 'error');
+        emailEl.focus();
+        return;
+      }
+
+      if (contactSubmit) {
+        contactSubmit.disabled = true;
+        contactSubmit.textContent = '—';
+      }
+
+      try {
+        const payload = {
+          name: nameEl?.value.trim() || '',
+          email: emailEl?.value.trim() || '',
+          phone: phoneEl?.value.trim() || '',
+          service: serviceInput?.value || 'Website or Web App',
+          timeline: timelineInput?.value || 'Standard Delivery',
+          message: messageInput?.value || ''
+        };
+
+        if (FORM_ENDPOINT) {
+          const res = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error('send_failed');
+          showFeedback(contactFeedback, 'Inquiry received! A senior engineer will review your scope and follow up within one business day.', 'success');
+          contactForm.reset();
+          updateStepUI(1);
+        } else {
+          const subject = encodeURIComponent(`${payload.service} Inquiry (${payload.timeline}) — ${payload.name}`);
+          const body = encodeURIComponent(`Hi Levanta Team,\n\nI would like to request a technical blueprint and scope estimate for the following project:\n\n• Project Focus: ${payload.service}\n• Target Timeline: ${payload.timeline}\n• Name: ${payload.name}\n• Work Email: ${payload.email}\n• Phone/WhatsApp: ${payload.phone || 'N/A'}\n\nProject Scope & Requirements:\n${payload.message || 'Standard requirements'}\n\nBest regards,\n${payload.name}`);
+          window.open(`mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`, '_blank');
+          showFeedback(contactFeedback, 'Opening your mail client. We will respond with your blueprint within one business day.', 'success');
+        }
+      } catch {
+        showFeedback(contactFeedback, `Something went wrong. You can also chat with us directly via WhatsApp.`, 'error');
+      }
+
+      if (contactSubmit) {
+        contactSubmit.disabled = false;
+        contactSubmit.textContent = 'Request Technical Blueprint';
+      }
+    });
+
+    // Send via WhatsApp direct button (Prefilled with all 4 steps answers)
+    const contactWhatsAppBtn = document.getElementById('contact-whatsapp-btn');
+    if (contactWhatsAppBtn) {
+      contactWhatsAppBtn.addEventListener('click', () => {
+        const name = (document.getElementById('contact-name') as HTMLInputElement)?.value.trim() || '';
+        const service = serviceInput?.value || 'Website or Web App';
+        const timeline = timelineInput?.value || 'Standard Delivery';
+        const phoneVal = (document.getElementById('contact-phone') as HTMLInputElement)?.value.trim() || '';
+        const message = messageInput?.value.trim() || '';
+        const lang = document.documentElement.lang || 'en';
+
+        let msg = '';
+        if (lang === 'ar') {
+          msg = `مرحباً ليفانتا، أود طلب مخطط هندسي لمشروعي:\n\n• نوع المشروع: ${service}\n• الجدول الزمني المستهدف: ${timeline}\n• الاسم: ${name || 'غير محدد'}\n• الهاتف: ${phoneVal || 'غير محدد'}\n\nتفاصيل المشروع:\n${message || 'أود مناقشة متطلبات المشروع وبدء العمل.'}`;
+        } else if (lang === 'tr') {
+          msg = `Merhaba Levanta, projem için teknik mimari plan ve teklif almak istiyorum:\n\n• Proje Türü: ${service}\n• Hedef Takvim: ${timeline}\n• İsim: ${name || 'Belirtilmedi'}\n• Telefon: ${phoneVal || 'Belirtilmedi'}\n\nProje Detayları:\n${message || 'Proje gereksinimlerini görüşmek istiyorum.'}`;
+        } else {
+          msg = `Hello Levanta, I would like to request a technical blueprint for my project:\n\n• Project Focus: ${service}\n• Target Timeline: ${timeline}\n• Name: ${name || 'Not provided'}\n• Phone: ${phoneVal || 'Not provided'}\n\nProject Scope:\n${message || 'I would like to discuss my project requirements.'}`;
+        }
+
+        window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`, '_blank');
+      });
+    }
+  }
 
   // Mobile Sticky Conversion Bar
   const stickyBar = document.getElementById('mobile-sticky-bar');
@@ -456,10 +579,8 @@ export function initApp(): void {
         messageInput.value = prepopulatedMsg;
       }
 
+      updateStepUI(3);
       document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-      setTimeout(() => {
-        document.getElementById('contact-name')?.focus();
-      }, 500);
     });
   }
 
@@ -527,12 +648,56 @@ export function initApp(): void {
     });
   });
 
-  // Scroll to contact on any [data-open-contact] click
+  // Scroll to contact on any [data-open-contact] click (with cross-page redirect fallback)
   document.querySelectorAll<HTMLElement>('[data-open-contact]').forEach(btn => {
     btn.addEventListener('click', () => {
-      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+      const targetService = btn.getAttribute('data-service') || btn.getAttribute('data-select-service') || '';
+      const targetTimeline = btn.getAttribute('data-timeline') || '';
+      const contactEl = document.getElementById('contact');
+
+      if (contactEl) {
+        if (targetService) selectService(targetService);
+        if (targetTimeline) selectTimeline(targetTimeline);
+        contactEl.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        const params = new URLSearchParams();
+        if (targetService) params.set('service', targetService);
+        if (targetTimeline) params.set('timeline', targetTimeline);
+        const q = params.toString();
+        window.location.href = q ? `/?${q}#contact` : '/#contact';
+      }
     });
   });
+
+  // Check URL query and hash on load for deep linking to contact
+  try {
+    const urlParams = new URLSearchParams(window.location.search);
+    const preService = urlParams.get('service');
+    const preTimeline = urlParams.get('timeline');
+    const preModel = urlParams.get('model');
+
+    if (preService) {
+      selectService(preService);
+    }
+    if (preTimeline) {
+      selectTimeline(preTimeline);
+    }
+    if (preModel === 'retainer') {
+      selectService('full');
+      selectTimeline('retainer');
+    } else if (preModel === 'fixed') {
+      selectService('web');
+      selectTimeline('urgent');
+    }
+
+    if (window.location.hash === '#contact') {
+      setTimeout(() => {
+        document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+      }, 400);
+    }
+  } catch {
+    // Fallback if URLSearchParams unavailable
+  }
 
   // Cookie Consent Banner
   const banner = document.getElementById('cookie-consent-banner');
