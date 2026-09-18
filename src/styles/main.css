@@ -1320,9 +1320,10 @@ body.intro-done .hero-actions {
   padding-right: 18px;
 }
 .metric-value {
-  font-family: var(--serif);
-  font-size: 2.25rem;
-  font-weight: 300;
+  font-family: var(--sans);
+  font-size: 2.15rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   color: var(--text-1);
   line-height: 1;
 }

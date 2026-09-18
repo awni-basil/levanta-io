@@ -24,7 +24,7 @@ export const en: TranslationDictionary = {
     title: "Websites, Mobile Apps & AI That Grow Your Business.",
     subtitle: "We build high-speed websites, custom mobile apps, and 24/7 WhatsApp AI assistants that run your business on autopilot. 100% owned by you — with zero monthly platform fees.",
     cta: "Start a Project",
-    secondary: "Calculate Timeline & Scope"
+    secondary: "Explore Services"
   },
   metrics: {
     ownership: {
@@ -216,10 +216,11 @@ export const en: TranslationDictionary = {
     m3: "Business Automation",
     m4: "Istanbul",
     m5: "Amman",
-    m6: "Riyadh & Dubai",
-    m7: "AI Assistants",
-    m8: "WhatsApp Integration",
-    m9: "100% Code Ownership"
+    m6: "Riyadh",
+    m7: "Dubai",
+    m8: "AI Assistants",
+    m9: "WhatsApp Integration",
+    m10: "100% Code Ownership"
   },
   markets: {
     eyebrow: "Where We Work",
@@ -689,7 +690,12 @@ export const en: TranslationDictionary = {
       m2_val: "0%",
       m2_lbl: "Platform Transaction Fees",
       m3_val: "100%",
-      m3_lbl: "Complete Code Ownership"
+      m3_lbl: "Complete Code Ownership",
+      proof_tag: "Verified Client Benchmark",
+      proof_client: "Istanbul Retail Group",
+      proof_metric: "0.7s TTFB · 3× Peak Load",
+      proof_desc: "Migrated from Shopify Plus to a custom headless platform. Cut global page load from 3.4s to 0.7s, handled 3× Black Friday traffic with 0 downtime, and eliminated $18,000/yr in recurring platform & plugin rent.",
+      cta_btn: "Engineer Your Web Platform →"
     },
     s2_mobile: {
       num: "02",
@@ -713,7 +719,12 @@ export const en: TranslationDictionary = {
       m2_val: "100%",
       m2_lbl: "Store Compliance Passed",
       m3_val: "1 Codebase",
-      m3_lbl: "Covers Both iOS & Android"
+      m3_lbl: "Covers Both iOS & Android",
+      proof_tag: "Verified Client Benchmark",
+      proof_client: "Zaytouna Foods Regional Dispatch",
+      proof_metric: "45% Faster Delivery · 350+ Hubs",
+      proof_desc: "Unified cross-platform driver and courier routing app deployed across 350+ regional restaurant partners; cut dispatch latency and order fulfillment time by 45%.",
+      cta_btn: "Engineer Your Mobile App →"
     },
     s3_automation: {
       num: "03",
@@ -737,7 +748,12 @@ export const en: TranslationDictionary = {
       m2_val: "$0",
       m2_lbl: "Per-Task Execution Fees",
       m3_val: "< 2s",
-      m3_lbl: "Real-Time Trigger Latency"
+      m3_lbl: "Real-Time Trigger Latency",
+      proof_tag: "Verified Client Benchmark",
+      proof_client: "Riyadh Real Estate & Asset Group",
+      proof_metric: "32+ Hrs Saved / Wk · Zero Missed Leads",
+      proof_desc: "Self-hosted private n8n automation hub connecting WhatsApp, lease contracts, and ZATCA Phase-2 e-invoicing. Saved 32+ operational hours weekly with 100% data sovereignty.",
+      cta_btn: "Automate Your Operations →"
     },
     s4_ai: {
       num: "04",
@@ -761,7 +777,40 @@ export const en: TranslationDictionary = {
       m2_val: "88–94%",
       m2_lbl: "First-Contact Resolution Rate",
       m3_val: "< 3s",
-      m3_lbl: "Average Response Time"
+      m3_lbl: "Average Response Time",
+      proof_tag: "Verified Client Benchmark",
+      proof_client: "Amman Specialty Care Network",
+      proof_metric: "92% Automated Resolution · 410 Bookings/mo",
+      proof_desc: "Bilingual Arabic/English WhatsApp AI concierge triaged 1,800+ monthly patient inquiries, booked 410 appointments directly, and resolved 92% of first-contact questions automatically.",
+      cta_btn: "Deploy Your AI Concierge →"
+    },
+    comparison: {
+      eyebrow: "Investment & Ownership Analysis",
+      title: "Custom Engineering vs. Off-The-Shelf SaaS",
+      subtitle: "Why regional market leaders choose owned software assets over perpetual platform subscriptions.",
+      col_dimension: "Core Dimension",
+      col_levanta: "Levanta Custom Architecture",
+      col_saas: "Generic SaaS (Shopify / WordPress / Zapier)",
+      badge_levanta: "100% Owned Asset",
+      badge_saas: "Perpetual Rent",
+      r1_dim: "Code & IP Ownership",
+      r1_levanta: "100% Client Ownership. Full Git repository, cloud accounts, and database credentials transferred directly to you.",
+      r1_saas: "Rented access only. Zero equity. If you cancel your monthly subscription, your platform and workflows are shut down.",
+      r2_dim: "Monthly Platform Rent",
+      r2_levanta: "$0 Platform Fees. You only pay raw cloud infrastructure at bare hosting cost (~$15–$50/mo).",
+      r2_saas: "$200 to $2,500+/mo in recurring app subscriptions, user seat licenses, and payment cut percentages.",
+      r3_dim: "Speed & Edge Latency",
+      r3_levanta: "< 0.8s Global Edge TTFB. Zero bloated plugins, modern edge routing, and clean lightweight code.",
+      r3_saas: "3.0s+ sluggish load times caused by 20+ conflicting third-party plugins and tracking scripts.",
+      r4_dim: "Data Sovereignty & Privacy",
+      r4_levanta: "100% Private database hosted in your designated region (KSA, UAE, EU) complying with local privacy laws.",
+      r4_saas: "Shared multi-tenant database. Your confidential client and sales data sits on third-party servers outside your control.",
+      r5_dim: "Custom Logic & ERP Integration",
+      r5_levanta: "Infinite flexibility. Built to your exact operational workflows, ZATCA Phase-2 e-invoicing, and proprietary APIs.",
+      r5_saas: "Rigid templates. Limited by vendor app stores, rate limits, and fragile third-party connectors.",
+      r6_dim: "Long-Term Balance Sheet Value",
+      r6_levanta: "Appreciating capital asset that increases company valuation and enterprise equity.",
+      r6_saas: "Perpetual operating expense that produces zero equity value on your balance sheet."
     },
     process: {
       eyebrow: "Our Delivery Standard",
@@ -782,22 +831,32 @@ export const en: TranslationDictionary = {
     },
     models: {
       eyebrow: "Engagement Structure",
-      title: "Transparent Engagement Models",
-      subtitle: "Choose the collaboration model that fits your operational roadmap.",
-      m1_title: "Fixed-Scope Project",
-      m1_desc: "Best for greenfield web applications, mobile apps, or automation integrations with clearly defined deliverables.",
+      title: "Transparent Delivery Frameworks",
+      subtitle: "Choose the collaboration framework that matches your timeline and business goals.",
+      m1_badge: "2–4 Weeks",
+      m1_title: "Fast-Track Sprint",
+      m1_desc: "Best for high-impact MVPs, digital flagships, or targeted automation pipelines that require immediate deployment.",
       m1_f1: "Guaranteed fixed investment and strict timeline",
       m1_f2: "Delivered in rapid 2 to 4 weekly sprints",
       m1_f3: "100% source code & IP handover upon launch",
       m1_f4: "30-day post-launch warranty and bug-fix SLA",
-      m1_cta: "Inquire About Fixed Project",
-      m2_title: "Dedicated Engineering Retainer",
-      m2_desc: "Best for established businesses that require continuous feature development, systems maintenance, and ongoing optimization.",
-      m2_f1: "Dedicated senior engineering team allocated to your product",
-      m2_f2: "Bi-weekly sprint releases and prioritized feature backlog",
-      m2_f3: "Continuous performance, database, and security monitoring",
-      m2_f4: "Direct Slack, WhatsApp, and weekly architectural reviews",
-      m2_cta: "Inquire About Engineering Retainer"
+      m1_cta: "Inquire About Fast-Track Sprint",
+      m2_badge: "4–8 Weeks · Most Common",
+      m2_title: "Full Platform Architecture",
+      m2_desc: "Best for comprehensive custom web platforms, multi-role client portals, or cross-platform iOS & Android apps.",
+      m2_f1: "End-to-end database, API, and UI architecture",
+      m2_f2: "Enterprise security hardening and automated test coverage",
+      m2_f3: "Payment gateways, CRM, and ZATCA compliance integration",
+      m2_f4: "Full deployment to your private cloud with documented handover",
+      m2_cta: "Inquire About Full Platform",
+      m3_badge: "Monthly Retainer",
+      m3_title: "Dedicated Engineering Retainer",
+      m3_desc: "Best for established businesses that require continuous feature development, systems maintenance, and ongoing optimization.",
+      m3_f1: "Dedicated senior engineering team allocated to your product",
+      m3_f2: "Bi-weekly sprint releases and prioritized feature backlog",
+      m3_f3: "Continuous performance, database, and security monitoring",
+      m3_f4: "Direct Slack, WhatsApp, and weekly architectural reviews",
+      m3_cta: "Inquire About Engineering Retainer"
     },
     faq: {
       eyebrow: "Services FAQ",

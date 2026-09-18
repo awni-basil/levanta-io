@@ -24,7 +24,7 @@ export const tr: TranslationDictionary = {
     title: "İşiniz İçin Özel Yazılım ve Yapay Zeka.",
     subtitle: "Web platformları, mobil uygulamalar, iş akışı otomasyonu ve 7/24 müşterilerinizle ilgilenen yapay zeka asistanları geliştiriyoruz — ekibiniz büyümeye odaklanırken.",
     cta: "Projeyi Başlatın",
-    secondary: "Proje Maliyetini Hesaplayın"
+    secondary: "Hizmetlerimizi İnceleyin"
   },
   metrics: {
     ownership: {
@@ -216,10 +216,11 @@ export const tr: TranslationDictionary = {
     m3: "İş Otomasyonu",
     m4: "İstanbul",
     m5: "Amman",
-    m6: "Riyad ve Dubai",
-    m7: "Yapay Zeka Asistanları",
-    m8: "WhatsApp Entegrasyonu",
-    m9: "Kodun %100'ü Size Ait"
+    m6: "Riyad",
+    m7: "Dubai",
+    m8: "Yapay Zeka Asistanları",
+    m9: "WhatsApp Entegrasyonu",
+    m10: "Kodun %100'ü Size Ait"
   },
   markets: {
     eyebrow: "Nerede Çalışıyoruz",
@@ -689,7 +690,12 @@ export const tr: TranslationDictionary = {
       m2_val: "%0",
       m2_lbl: "Platform Komisyon Kesintisi",
       m3_val: "%100",
-      m3_lbl: "Kaynak Kodu Mülkiyeti"
+      m3_lbl: "Kaynak Kodu Mülkiyeti",
+      proof_tag: "Doğrulanmış Üretim Kriteri",
+      proof_client: "İstanbul Perakende Grubu",
+      proof_metric: "0.7 sn TTFB · 3× Zirve Trafik",
+      proof_desc: "Shopify Plus'tan özel headless mimariye geçiş. Yüklenme süresi 3.4 saniyeden 0.7 saniyeye indi, Black Friday zirve trafiği sıfır kesintiyle karşılandı ve yıllık 18.000 USD platform & eklenti kirası sıfırlandı.",
+      cta_btn: "Web Platformunuzu Geliştirin →"
     },
     s2_mobile: {
       num: "02",
@@ -713,7 +719,12 @@ export const tr: TranslationDictionary = {
       m2_val: "%100",
       m2_lbl: "Mağaza Standartlarına Uyum",
       m3_val: "Tek Kod",
-      m3_lbl: "Hem iOS Hem Android İçin"
+      m3_lbl: "Hem iOS Hem Android İçin",
+      proof_tag: "Doğrulanmış Üretim Kriteri",
+      proof_client: "Zaytouna Foods Bölgesel Sevkiyat",
+      proof_metric: "%45 Daha Hızlı Teslimat · 350+ Şube",
+      proof_desc: "350'den fazla restoran ortağında kullanılan kurye ve filo yönlendirme uygulaması; sipariş karşılama ve operasyon süresini %45 kısalttı.",
+      cta_btn: "Mobil Uygulamanızı Geliştirin →"
     },
     s3_automation: {
       num: "03",
@@ -737,7 +748,12 @@ export const tr: TranslationDictionary = {
       m2_val: "0 TL",
       m2_lbl: "Görev Başına Ek Maliyet",
       m3_val: "< 2 sn",
-      m3_lbl: "Uçtan Uca Tetikleme Hızı"
+      m3_lbl: "Uçtan Uca Tetikleme Hızı",
+      proof_tag: "Doğrulanmış Üretim Kriteri",
+      proof_client: "Riyad Gayrimenkul ve Varlık Yönetimi",
+      proof_metric: "Haftada 32+ Saat Tasarruf · Sıfır Kayıp Talep",
+      proof_desc: "WhatsApp, kira sözleşmeleri ve ZATCA 2. Faz e-faturayı birbirine bağlayan özel n8n otomasyonu. Tam veri gizliliğiyle haftada 32+ saat idari iş yükü tasarrufu sağladı.",
+      cta_btn: "Operasyonlarınızı Otomatikleştirin →"
     },
     s4_ai: {
       num: "04",
@@ -761,7 +777,40 @@ export const tr: TranslationDictionary = {
       m2_val: "%88–94",
       m2_lbl: "İlk Mesajda Çözüm Oranı",
       m3_val: "< 3 sn",
-      m3_lbl: "Ortalama Yanıt Süresi"
+      m3_lbl: "Ortalama Yanıt Süresi",
+      proof_tag: "Doğrulanmış Üretim Kriteri",
+      proof_client: "Amman İhtisas Sağlık Ağı",
+      proof_metric: "%92 Otomatik Çözüm · Ayda 410 Randevu",
+      proof_desc: "Çift dilli WhatsApp yapay zeka asistanı ayda 1.800+ hasta sorusunu yanıtladı, 410 randevuyu otomatik oluşturdu ve soruların %92'sini insan müdahalesi olmadan çözdü.",
+      cta_btn: "Yapay Zeka Ajanınızı Başlatın →"
+    },
+    comparison: {
+      eyebrow: "Yatırım ve Mülkiyet Analizi",
+      title: "Özel Mühendislik vs. Hazır SaaS Çözümleri",
+      subtitle: "Bölgesel pazar liderlerinin neden kalıcı abonelikler yerine tamamen sahip oldukları yazılım varlıklarını tercih ettiği burada saklı.",
+      col_dimension: "Temel Kriter",
+      col_levanta: "Levanta Özel Mimarisi",
+      col_saas: "Hazır SaaS (Shopify / WordPress / Zapier)",
+      badge_levanta: "%100 Sahip Olunan Varlık",
+      badge_saas: "Kalıcı Kira",
+      r1_dim: "Kod ve Fikri Mülkiyet",
+      r1_levanta: "%100 Müşteri Mülkiyeti. Tüm Git deposu, bulut hesapları ve veri tabanı yetkileri doğrudan şirketinize devredilir.",
+      r1_saas: "Yalnızca kiralık erişim. Sıfır mülkiyet. Aboneliği iptal ettiğiniz anda tüm platformunuz ve iş akışlarınız kapanır.",
+      r2_dim: "Aylık Platform Kirası",
+      r2_levanta: "0 TL Platform Lisans Ücreti. Yalnızca yalın bulut sunucu altyapı maliyetini ödersiniz (~15–50 USD/ay).",
+      r2_saas: "Ayda 200 ila 2.500+ USD tekrarlayan eklenti ücretleri, kullanıcı lisansları ve işlem komisyonları.",
+      r3_dim: "Hız ve Küresel Gecikme",
+      r3_levanta: "< 0.8 sn Küresel Edge TTFB. Şişkin eklentiler yok, modern uç yönlendirme ve hafif optimize kod.",
+      r3_saas: "20+ eklenti ve takip kodunun birikmesi nedeniyle 3.0+ saniye hantal açılış süreleri.",
+      r4_dim: "Veri Egemenliği ve Gizlilik",
+      r4_levanta: "Seçtiğiniz coğrafi bölgede (KSA, BAE, AB) barındırılan, yerel mevzuata tam uyumlu %100 özel veri tabanı.",
+      r4_saas: "Paylaşımlı çok kiracılı veri tabanı. Müşteri ve ciro verileriniz kontrolünüz dışındaki yabancı sunucularda saklanır.",
+      r5_dim: "Özel Mantık ve ERP Entegrasyonu",
+      r5_levanta: "Sonsuz esneklik. Tamamen sizin operasyonel iş akışlarınıza, yerel e-fatura ve ERP altyapınıza göre inşa edilir.",
+      r5_saas: "Katı şablonlar. Mağaza kısıtlamaları, hız sınırları ve kırılgan üçüncü taraf bağlayıcılarla sınırlı.",
+      r6_dim: "Bilanço Değeri",
+      r6_levanta: "Şirketinizin değerlemesini ve sermaye değerini artıran değer kazanan dijital bir duran varlık.",
+      r6_saas: "Şirket değerine hiçbir katkısı olmayan sürekli ve batık bir işletme gideri."
     },
     process: {
       eyebrow: "Teslimat Standartlarımız",
@@ -784,20 +833,30 @@ export const tr: TranslationDictionary = {
       eyebrow: "İş Birliği Modelleri",
       title: "Şeffaf Çalışma Modelleri",
       subtitle: "İşletmenizin hedeflerine ve büyüme hızına en uygun modeli seçin.",
-      m1_title: "Sabit Kapsamlı Proje",
-      m1_desc: "Net teslimatları ve sınırları belirlenmiş yeni web platformları, mobil uygulamalar veya otomasyon projeleri için idealdir.",
+      m1_badge: "2–4 Hafta",
+      m1_title: "Hızlı Lansman Sprinti (Fast-Track)",
+      m1_desc: "Yüksek etkili MVP ürünleri, amiral gemisi platformlar veya acil otomasyon hatları için idealdir.",
       m1_f1: "Sabit fiyat ve bağlayıcı takvim garantisi",
-      m1_f2: "2 ila 4 haftalık hızlı sprintlerle teslimat",
+      m1_f2: "Haftalık sprintler ve sürekli canlı test bağlantıları",
       m1_f3: "Canlıya geçişle birlikte %100 kaynak kod devri",
       m1_f4: "Canlı sonrası 30 gün garanti ve hata düzeltme desteği",
-      m1_cta: "Sabit Proje Hakkında Bilgi Alın",
-      m2_title: "Özel Mühendislik Hizmeti (Retainer)",
-      m2_desc: "Sürekli özellik geliştirme, altyapı bakımı ve hızlı mühendislik kapasitesi arayan yerleşik şirketler için idealdir.",
-      m2_f1: "Ürününüze ayrılmış kıdemli yazılım mühendisleri",
-      m2_f2: "İki haftada bir canlıya alma ve esnek önceliklendirme",
-      m2_f3: "Sürekli performans, veri tabanı ve güvenlik izleme",
-      m2_f4: "Slack ve WhatsApp üzerinden doğrudan mühendis erişimi",
-      m2_cta: "Mühendislik Hizmeti Hakkında Bilgi Alın"
+      m1_cta: "Hızlı Sprint Hakkında Bilgi Alın",
+      m2_badge: "4–8 Hafta · En Çok Tercih Edilen",
+      m2_title: "Kapsamlı Platform Mimarisi",
+      m2_desc: "Uçtan uca özel web platformları, çok rollü müşteri portalları veya çapraz platform iOS & Android uygulamaları.",
+      m2_f1: "Uçtan uca veri tabanı, API ve modern kullanıcı arayüzü mimarisi",
+      m2_f2: "Kurumsal güvenlik sıkılaştırması ve otomatik test kapsamı",
+      m2_f3: "Ödeme altyapıları, CRM ve e-fatura sistem entegrasyonu",
+      m2_f4: "Özel bulutunuza eksiksiz kurulum ve teknik dokümantasyon devri",
+      m2_cta: "Kapsamlı Platform Hakkında Bilgi Alın",
+      m3_badge: "Aylık Hizmet",
+      m3_title: "Özel Mühendislik Hizmeti (Retainer)",
+      m3_desc: "Sürekli özellik geliştirme, altyapı bakımı ve hızlı mühendislik kapasitesi arayan yerleşik şirketler için idealdir.",
+      m3_f1: "Ürününüzün yol haritasına atanmış kıdemli yazılım mühendisleri",
+      m3_f2: "İki haftada bir canlıya alma ve esnek önceliklendirme",
+      m3_f3: "7/24 kesintisiz performans, veri tabanı ve güvenlik izleme",
+      m3_f4: "Slack ve WhatsApp üzerinden doğrudan baş mimarlarla iletişim",
+      m3_cta: "Mühendislik Hizmeti Hakkında Bilgi Alın"
     },
     faq: {
       eyebrow: "Hizmetler SSS",
