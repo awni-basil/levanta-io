@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Estimator from '../components/Estimator.astro';
 import ContactForm from '../components/ContactForm.astro';
 const phoneRaw = "905332570383";
 ---
@@ -23,7 +22,7 @@ const phoneRaw = "905332570383";
           Simple, Custom Software Built for Your Business.
         </h1>
         <p class="services-hero-sub" data-i18n="services_page.hero.subtitle">
-          Select a service below to view how we build it step-by-step. Clean, transparent engineering with 100% code ownership.
+          Select a service below to see how we build it step-by-step and the realistic timeline it takes from blueprint to live launch.
         </p>
       </div>
     </section>
@@ -38,44 +37,68 @@ const phoneRaw = "905332570383";
           <button type="button" class="service-choice-card active" data-service-target="web" role="tab" aria-selected="true" aria-controls="panel-web" id="tab-web">
             <div class="choice-card-top">
               <span class="choice-num">01</span>
-              <span class="choice-badge">Web</span>
+              <span class="choice-timeline-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                2 – 4 Weeks
+              </span>
             </div>
             <h2 class="choice-title">Websites &amp; Web Apps</h2>
             <p class="choice-desc">Custom client portals, online stores, and high-speed web apps with zero monthly platform rent.</p>
-            <span class="choice-indicator">View Steps ↓</span>
+            <span class="choice-indicator">View Steps &amp; Timeline ↓</span>
           </button>
 
           <!-- Card 2: Mobile -->
           <button type="button" class="service-choice-card" data-service-target="mobile" role="tab" aria-selected="false" aria-controls="panel-mobile" id="tab-mobile">
             <div class="choice-card-top">
               <span class="choice-num">02</span>
-              <span class="choice-badge">Mobile</span>
+              <span class="choice-timeline-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                3 – 5 Weeks
+              </span>
             </div>
             <h2 class="choice-title">Mobile Apps (iOS &amp; Android)</h2>
             <p class="choice-desc">Fast, modern iPhone and Android apps published to the App Store and Google Play.</p>
-            <span class="choice-indicator">View Steps ↓</span>
+            <span class="choice-indicator">View Steps &amp; Timeline ↓</span>
           </button>
 
           <!-- Card 3: Automation -->
           <button type="button" class="service-choice-card" data-service-target="automation" role="tab" aria-selected="false" aria-controls="panel-automation" id="tab-automation">
             <div class="choice-card-top">
               <span class="choice-num">03</span>
-              <span class="choice-badge">Automation</span>
+              <span class="choice-timeline-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                1 – 2 Weeks
+              </span>
             </div>
             <h2 class="choice-title">Business Automation</h2>
             <p class="choice-desc">Connect WhatsApp, spreadsheets, CRM, and invoicing so your operations run on autopilot.</p>
-            <span class="choice-indicator">View Steps ↓</span>
+            <span class="choice-indicator">View Steps &amp; Timeline ↓</span>
           </button>
 
           <!-- Card 4: AI -->
           <button type="button" class="service-choice-card" data-service-target="ai" role="tab" aria-selected="false" aria-controls="panel-ai" id="tab-ai">
             <div class="choice-card-top">
               <span class="choice-num">04</span>
-              <span class="choice-badge">AI Systems</span>
+              <span class="choice-timeline-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                1 – 2 Weeks
+              </span>
             </div>
             <h2 class="choice-title">AI &amp; WhatsApp Assistants</h2>
             <p class="choice-desc">24/7 smart bilingual assistants trained on your business data to handle customer inquiries.</p>
-            <span class="choice-indicator">View Steps ↓</span>
+            <span class="choice-indicator">View Steps &amp; Timeline ↓</span>
           </button>
         </div>
 
@@ -85,8 +108,17 @@ const phoneRaw = "905332570383";
           <!-- 01: WEB MULTI-STEP PANEL -->
           <div class="service-detail-panel active" id="panel-web" role="tabpanel" aria-labelledby="tab-web">
             <div class="panel-header">
-              <div>
-                <span class="panel-eyebrow">Delivery Blueprint</span>
+              <div class="panel-header-left">
+                <div class="panel-eyebrow-row">
+                  <span class="panel-eyebrow">Delivery Blueprint</span>
+                  <span class="panel-timeline-pill">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    Estimated Delivery: <strong>2 – 4 Weeks</strong>
+                  </span>
+                </div>
                 <h3 class="panel-title">How We Build Your Web Platform in 3 Steps</h3>
               </div>
               <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="web">
@@ -97,19 +129,19 @@ const phoneRaw = "905332570383";
             <!-- 3 Simple Steps -->
             <div class="panel-steps-grid">
               <div class="panel-step-card">
-                <span class="step-badge">Step 01</span>
+                <span class="step-badge">Step 01 · Week 1</span>
                 <h4 class="step-title">Requirements &amp; Architecture</h4>
                 <p class="step-desc">We map your user flows, database structures, and performance goals. You receive a clear scope with fixed delivery milestones in plain language.</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 02</span>
+                <span class="step-badge">Step 02 · Weeks 2–3</span>
                 <h4 class="step-title">Custom Development</h4>
                 <p class="step-desc">We engineer your bespoke frontend and fast backend APIs. Designed specifically for your workflow with no bloated themes or plugin limits.</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 03</span>
+                <span class="step-badge">Step 03 · Week 4</span>
                 <h4 class="step-title">Launch &amp; Code Handover</h4>
                 <p class="step-desc">Deployed directly onto your private cloud servers. Every file, database, and credential is transferred to your accounts with zero monthly rent.</p>
               </div>
@@ -153,8 +185,17 @@ const phoneRaw = "905332570383";
           <!-- 02: MOBILE MULTI-STEP PANEL -->
           <div class="service-detail-panel" id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile" hidden>
             <div class="panel-header">
-              <div>
-                <span class="panel-eyebrow">Delivery Blueprint</span>
+              <div class="panel-header-left">
+                <div class="panel-eyebrow-row">
+                  <span class="panel-eyebrow">Delivery Blueprint</span>
+                  <span class="panel-timeline-pill">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    Estimated Delivery: <strong>3 – 5 Weeks</strong>
+                  </span>
+                </div>
                 <h3 class="panel-title">How We Build Your Mobile App in 3 Steps</h3>
               </div>
               <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="mobile">
@@ -165,19 +206,19 @@ const phoneRaw = "905332570383";
             <!-- 3 Simple Steps -->
             <div class="panel-steps-grid">
               <div class="panel-step-card">
-                <span class="step-badge">Step 01</span>
+                <span class="step-badge">Step 01 · Week 1</span>
                 <h4 class="step-title">UX &amp; Prototype Blueprint</h4>
                 <p class="step-desc">We map the mobile customer journey, offline requirements, and native hardware features (Face ID, Push Notifications, Camera, GPS).</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 02</span>
+                <span class="step-badge">Step 02 · Weeks 2–4</span>
                 <h4 class="step-title">Cross-Platform Build</h4>
                 <p class="step-desc">We engineer smooth 60 FPS native iOS and Android apps using a single clean codebase, saving you 50% in long-term maintenance costs.</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 03</span>
+                <span class="step-badge">Step 03 · Week 5</span>
                 <h4 class="step-title">Store Publishing &amp; Handover</h4>
                 <p class="step-desc">We manage full App Store and Google Play submissions under your developer accounts. You receive full source code and release builds.</p>
               </div>
@@ -219,8 +260,17 @@ const phoneRaw = "905332570383";
           <!-- 03: AUTOMATION MULTI-STEP PANEL -->
           <div class="service-detail-panel" id="panel-automation" role="tabpanel" aria-labelledby="tab-automation" hidden>
             <div class="panel-header">
-              <div>
-                <span class="panel-eyebrow">Delivery Blueprint</span>
+              <div class="panel-header-left">
+                <div class="panel-eyebrow-row">
+                  <span class="panel-eyebrow">Delivery Blueprint</span>
+                  <span class="panel-timeline-pill">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    Estimated Delivery: <strong>1 – 2 Weeks</strong>
+                  </span>
+                </div>
                 <h3 class="panel-title">How We Automate Your Operations in 3 Steps</h3>
               </div>
               <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="automation">
@@ -231,19 +281,19 @@ const phoneRaw = "905332570383";
             <!-- 3 Simple Steps -->
             <div class="panel-steps-grid">
               <div class="panel-step-card">
-                <span class="step-badge">Step 01</span>
+                <span class="step-badge">Step 01 · Days 1–3</span>
                 <h4 class="step-title">Friction &amp; Logic Audit</h4>
                 <p class="step-desc">We analyze your daily repetitive tasks — copying customer data, sending invoices, WhatsApp notifications — and design automated triggers.</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 02</span>
+                <span class="step-badge">Step 02 · Week 1</span>
                 <h4 class="step-title">Private n8n Setup</h4>
                 <p class="step-desc">We set up enterprise n8n pipelines on a private cloud server you own. No monthly Zapier fees, no per-task costs, and total data security.</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 03</span>
+                <span class="step-badge">Step 03 · Week 2</span>
                 <h4 class="step-title">Live Testing &amp; Monitoring</h4>
                 <p class="step-desc">We test edge cases, configure error alerts to your team, and deploy workflows that run 24/7 without anyone clicking buttons.</p>
               </div>
@@ -286,8 +336,17 @@ const phoneRaw = "905332570383";
           <!-- 04: AI MULTI-STEP PANEL -->
           <div class="service-detail-panel" id="panel-ai" role="tabpanel" aria-labelledby="tab-ai" hidden>
             <div class="panel-header">
-              <div>
-                <span class="panel-eyebrow">Delivery Blueprint</span>
+              <div class="panel-header-left">
+                <div class="panel-eyebrow-row">
+                  <span class="panel-eyebrow">Delivery Blueprint</span>
+                  <span class="panel-timeline-pill">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    Estimated Delivery: <strong>1 – 2 Weeks</strong>
+                  </span>
+                </div>
                 <h3 class="panel-title">How We Deploy Your AI Assistant in 3 Steps</h3>
               </div>
               <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="ai">
@@ -298,19 +357,19 @@ const phoneRaw = "905332570383";
             <!-- 3 Simple Steps -->
             <div class="panel-steps-grid">
               <div class="panel-step-card">
-                <span class="step-badge">Step 01</span>
+                <span class="step-badge">Step 01 · Days 1–4</span>
                 <h4 class="step-title">Knowledge Training</h4>
                 <p class="step-desc">We ingest your catalog, pricing, policies, and FAQs so the AI deeply understands your company in Arabic, English, and Turkish.</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 02</span>
+                <span class="step-badge">Step 02 · Week 1</span>
                 <h4 class="step-title">WhatsApp &amp; Web Integration</h4>
                 <p class="step-desc">Connected directly via official WhatsApp Business API or website widget. Answers inquiries, qualifies leads, and books appointments.</p>
               </div>
 
               <div class="panel-step-card">
-                <span class="step-badge">Step 03</span>
+                <span class="step-badge">Step 03 · Week 2</span>
                 <h4 class="step-title">Human Fallback &amp; Go-Live</h4>
                 <p class="step-desc">Tested for guardrails and accurate responses. Configured with seamless hand-off to your human staff when a VIP client needs it.</p>
               </div>
@@ -352,9 +411,6 @@ const phoneRaw = "905332570383";
         </div>
       </div>
     </section>
-
-    <!-- ESTIMATOR SECTION ────────────────────────────────────────────── -->
-    <Estimator />
 
     <!-- FAST DIRECT CONTACT STRIP ────────────────────────────────────── -->
     <section class="services-fast-cta">
@@ -540,15 +596,18 @@ const phoneRaw = "905332570383";
     color: var(--gold);
   }
 
-  .choice-badge {
-    font-size: 0.7rem;
+  .choice-timeline-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.72rem;
     font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-3);
-    background: var(--raised);
-    padding: 3px 8px;
+    color: var(--gold-dk);
+    background: rgba(179, 139, 71, 0.1);
+    border: 1px solid rgba(179, 139, 71, 0.25);
+    padding: 4px 8px;
     border-radius: 999px;
+    letter-spacing: 0.02em;
   }
 
   .choice-title {
@@ -606,14 +665,46 @@ const phoneRaw = "905332570383";
     margin-bottom: 28px;
   }
 
+  .panel-header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .panel-eyebrow-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
   .panel-eyebrow {
     font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--gold);
-    display: block;
-    margin-bottom: 6px;
+  }
+
+  .panel-timeline-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    color: var(--text-2);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 10px;
+  }
+
+  .panel-timeline-pill svg {
+    color: var(--gold-dk);
+  }
+
+  .panel-timeline-pill strong {
+    color: var(--text-1);
+    font-weight: 600;
   }
 
   .panel-title {
@@ -622,6 +713,7 @@ const phoneRaw = "905332570383";
     font-weight: 600;
     color: var(--text-1);
     line-height: 1.2;
+    margin-top: 4px;
   }
 
   /* 3 Steps Grid */
@@ -642,13 +734,17 @@ const phoneRaw = "905332570383";
   }
 
   .step-badge {
-    font-size: 0.7rem;
+    font-size: 0.72rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
     color: var(--gold-dk);
-    margin-bottom: 10px;
+    background: rgba(179, 139, 71, 0.1);
+    border-radius: 6px;
+    padding: 3px 8px;
+    margin-bottom: 12px;
     display: inline-block;
+    width: fit-content;
   }
 
   .step-title {
