@@ -7,7 +7,7 @@ const phoneRaw = "905332570383";
 
 <BaseLayout
   title="Our Services — Custom Software, Mobile Apps & AI Systems | Levanta"
-  description="Explore Levanta's engineering capabilities: custom web platforms, native iOS/Android mobile apps, autonomous business automation with n8n, and enterprise WhatsApp AI agents. 100% IP ownership."
+  description="Explore Levanta's core capabilities: custom web platforms, native iOS/Android mobile apps, business automation, and WhatsApp AI agents. 100% IP ownership."
   canonical="https://levanta-io.com/services"
   activePath="/services"
 >
@@ -15,1236 +15,830 @@ const phoneRaw = "905332570383";
 
     <!-- SERVICES HERO ─────────────────────────────────────────────────── -->
     <section class="services-hero-section" aria-labelledby="services-hero-title">
-      <div class="container">
-        <div class="hero-badge-wrap">
-          <span class="hero-eyebrow-pill" data-i18n="services_page.hero.eyebrow">
-            Engineering Capabilities & Core Services
-          </span>
-        </div>
+      <div class="container text-center">
+        <span class="eyebrow" data-i18n="services_page.hero.eyebrow">
+          Core Capabilities
+        </span>
         <h1 id="services-hero-title" class="services-headline" data-i18n="services_page.hero.title">
-          Systems built for scale, speed, and complete code ownership.
+          Simple, Custom Software Built for Your Business.
         </h1>
         <p class="services-hero-sub" data-i18n="services_page.hero.subtitle">
-          From high-throughput web platforms and native mobile apps to autonomous business automation and WhatsApp AI agents. Every solution is custom-engineered with zero monthly platform rent.
+          Select a service below to view how we build it step-by-step. Clean, transparent engineering with 100% code ownership.
         </p>
+      </div>
+    </section>
 
-        <div class="services-hero-actions">
-          <button type="button" class="btn btn-primary btn-lg js-magnetic" data-open-contact data-i18n="services_page.hero.cta_discuss">
-            Start a Conversation
+    <!-- INTERACTIVE SERVICE SELECTOR & MULTI-STEP FLOW ──────────────── -->
+    <section class="content-section services-interactive-section" id="capabilities">
+      <div class="container">
+
+        <!-- 4 Simple Service Cards -->
+        <div class="services-selector-grid" role="tablist" aria-label="Select a Service">
+          <!-- Card 1: Web -->
+          <button type="button" class="service-choice-card active" data-service-target="web" role="tab" aria-selected="true" aria-controls="panel-web" id="tab-web">
+            <div class="choice-card-top">
+              <span class="choice-num">01</span>
+              <span class="choice-badge">Web</span>
+            </div>
+            <h2 class="choice-title">Websites &amp; Web Apps</h2>
+            <p class="choice-desc">Custom client portals, online stores, and high-speed web apps with zero monthly platform rent.</p>
+            <span class="choice-indicator">View Steps ↓</span>
           </button>
-          <a href="#estimator" class="btn-arrow">
-            <span data-i18n="services_page.hero.cta_calc">Calculate Timeline & Scope</span>
-            <i class="arr" aria-hidden="true">→</i>
-          </a>
+
+          <!-- Card 2: Mobile -->
+          <button type="button" class="service-choice-card" data-service-target="mobile" role="tab" aria-selected="false" aria-controls="panel-mobile" id="tab-mobile">
+            <div class="choice-card-top">
+              <span class="choice-num">02</span>
+              <span class="choice-badge">Mobile</span>
+            </div>
+            <h2 class="choice-title">Mobile Apps (iOS &amp; Android)</h2>
+            <p class="choice-desc">Fast, modern iPhone and Android apps published to the App Store and Google Play.</p>
+            <span class="choice-indicator">View Steps ↓</span>
+          </button>
+
+          <!-- Card 3: Automation -->
+          <button type="button" class="service-choice-card" data-service-target="automation" role="tab" aria-selected="false" aria-controls="panel-automation" id="tab-automation">
+            <div class="choice-card-top">
+              <span class="choice-num">03</span>
+              <span class="choice-badge">Automation</span>
+            </div>
+            <h2 class="choice-title">Business Automation</h2>
+            <p class="choice-desc">Connect WhatsApp, spreadsheets, CRM, and invoicing so your operations run on autopilot.</p>
+            <span class="choice-indicator">View Steps ↓</span>
+          </button>
+
+          <!-- Card 4: AI -->
+          <button type="button" class="service-choice-card" data-service-target="ai" role="tab" aria-selected="false" aria-controls="panel-ai" id="tab-ai">
+            <div class="choice-card-top">
+              <span class="choice-num">04</span>
+              <span class="choice-badge">AI Systems</span>
+            </div>
+            <h2 class="choice-title">AI &amp; WhatsApp Assistants</h2>
+            <p class="choice-desc">24/7 smart bilingual assistants trained on your business data to handle customer inquiries.</p>
+            <span class="choice-indicator">View Steps ↓</span>
+          </button>
         </div>
 
-        <!-- Quick Jump Navigation Pills -->
-        <nav class="services-jump-nav" aria-label="Services Navigation">
-          <a href="#web" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.web">Web Platforms</span></a>
-          <a href="#mobile" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.mobile">Mobile Apps</span></a>
-          <a href="#automation" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.automation">Business Automation</span></a>
-          <a href="#ai" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.ai">AI & WhatsApp Agents</span></a>
-          <a href="#process" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.process">Engineering Process</span></a>
-          <a href="#models" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.models">Engagement Models</span></a>
-          <a href="#estimator" class="jump-pill"><span class="jp-dot"></span><span data-i18n="nav.estimator">Estimator</span></a>
-          <a href="#faq" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.faq">FAQ</span></a>
-        </nav>
-      </div>
-    </section>
+        <!-- DYNAMIC MULTI-STEP PANELS ───────────────────────────────── -->
+        <div class="service-panels-container">
 
-    <!-- CORE SERVICE PILLARS ─────────────────────────────────────────── -->
-    <section class="pillars-section">
-      <div class="container pillars-stack">
-
-        <!-- 01: WEB PLATFORMS & ARCHITECTURE -->
-        <article class="pillar-card reveal" id="web">
-          <header class="pillar-card-header">
-            <div class="pillar-header-left">
-              <span class="pillar-num" data-i18n="services_page.s1_web.num">01</span>
+          <!-- 01: WEB MULTI-STEP PANEL -->
+          <div class="service-detail-panel active" id="panel-web" role="tabpanel" aria-labelledby="tab-web">
+            <div class="panel-header">
               <div>
-                <span class="pillar-badge" data-i18n="services_page.s1_web.badge">Digital Architecture & Web</span>
-                <h2 class="pillar-title" data-i18n="services_page.s1_web.title">Custom Web Platforms & Client Portals</h2>
+                <span class="panel-eyebrow">Delivery Blueprint</span>
+                <h3 class="panel-title">How We Build Your Web Platform in 3 Steps</h3>
               </div>
-            </div>
-            <button type="button" class="btn-service-inquire" data-select-service="web">
-              <span>Inquire</span> <i class="arr">→</i>
-            </button>
-          </header>
-
-          <p class="pillar-lead" data-i18n="services_page.s1_web.lead">
-            High-performance web applications, customer portals, and e-commerce platforms engineered from the ground up for maximum speed, security, and enterprise resilience.
-          </p>
-
-          <!-- Problem vs Solution 2-Column Comparison -->
-          <div class="contrast-grid">
-            <div class="contrast-box problem-box">
-              <div class="box-icon-title">
-                <span class="status-indicator red"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s1_web.problem_title">The Problem with Generic Platforms</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s1_web.problem_desc">
-                Off-the-shelf builders like Shopify and WordPress burden growing businesses with recurring transaction fees, fragile plugin dependencies, sluggish load speeds, and rigid limitations that prevent custom features.
-              </p>
-            </div>
-
-            <div class="contrast-box solution-box">
-              <div class="box-icon-title">
-                <span class="status-indicator green"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s1_web.solution_title">Our Architectural Standard</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s1_web.solution_desc">
-                We engineer dedicated web systems with modern headless frameworks, sub-second edge routing, and dedicated databases. Every feature is built specifically for your workflow with zero monthly platform rent.
-              </p>
-            </div>
-          </div>
-
-          <!-- Deliverables & Tech -->
-          <div class="pillar-details-grid">
-            <div class="deliverables-col">
-              <h3 class="subsection-title" data-i18n="services_page.s1_web.deliverables_title">What We Deliver</h3>
-              <ul class="deliverables-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s1_web.d1">Custom B2B & B2C Web Applications</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s1_web.d2">Secure Client & Partner Self-Service Portals</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s1_web.d3">Headless High-Performance E-Commerce Stores</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s1_web.d4">Operational Dashboards & Internal ERP Tools</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s1_web.d5">100% Source Code Git Repository Handover</span></li>
-              </ul>
-            </div>
-
-            <div class="tech-col">
-              <h3 class="subsection-title" data-i18n="services_page.s1_web.tech_title">Core Technologies</h3>
-              <div class="tech-tags-cloud">
-                <span class="tech-badge">Next.js</span>
-                <span class="tech-badge">Astro</span>
-                <span class="tech-badge">TypeScript</span>
-                <span class="tech-badge">Node.js</span>
-                <span class="tech-badge">PostgreSQL</span>
-                <span class="tech-badge">Redis Cache</span>
-                <span class="tech-badge">Cloudflare Edge</span>
-                <span class="tech-badge">Docker</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Benchmark Metrics Strip -->
-          <footer class="pillar-metrics-strip">
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s1_web.m1_val">&lt; 0.8s</span>
-              <span class="p-lbl" data-i18n="services_page.s1_web.m1_lbl">Global Page Load Time</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s1_web.m2_val">0%</span>
-              <span class="p-lbl" data-i18n="services_page.s1_web.m2_lbl">Platform Transaction Fees</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s1_web.m3_val">100%</span>
-              <span class="p-lbl" data-i18n="services_page.s1_web.m3_lbl">Complete Code Ownership</span>
-            </div>
-          </footer>
-        </article>
-
-
-        <!-- 02: MOBILE APPS (iOS & Android) -->
-        <article class="pillar-card reveal" id="mobile">
-          <header class="pillar-card-header">
-            <div class="pillar-header-left">
-              <span class="pillar-num" data-i18n="services_page.s2_mobile.num">02</span>
-              <div>
-                <span class="pillar-badge" data-i18n="services_page.s2_mobile.badge">Native & Cross-Platform</span>
-                <h2 class="pillar-title" data-i18n="services_page.s2_mobile.title">High-Performance Mobile Applications</h2>
-              </div>
-            </div>
-            <button type="button" class="btn-service-inquire" data-select-service="mobile">
-              <span>Inquire</span> <i class="arr">→</i>
-            </button>
-          </header>
-
-          <p class="pillar-lead" data-i18n="services_page.s2_mobile.lead">
-            Smooth, intuitive iOS and Android applications built for high daily engagement, mission-critical stability, and seamless offline functionality.
-          </p>
-
-          <div class="contrast-grid">
-            <div class="contrast-box problem-box">
-              <div class="box-icon-title">
-                <span class="status-indicator red"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s2_mobile.problem_title">The Pitfalls of Sluggish Webwrappers</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s2_mobile.problem_desc">
-                Cheap hybrid webwrappers crash frequently, feel unresponsive on mobile screens, struggle with offline data, and often get rejected by App Store review guidelines.
-              </p>
-            </div>
-
-            <div class="contrast-box solution-box">
-              <div class="box-icon-title">
-                <span class="status-indicator green"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s2_mobile.solution_title">Unified Native Engineering</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s2_mobile.solution_desc">
-                We build with React Native and Flutter, compiling directly to native machine code on iOS and Android. You get 60fps native responsiveness and access to all device hardware with a single, efficient codebase.
-              </p>
-            </div>
-          </div>
-
-          <div class="pillar-details-grid">
-            <div class="deliverables-col">
-              <h3 class="subsection-title" data-i18n="services_page.s2_mobile.deliverables_title">What We Deliver</h3>
-              <ul class="deliverables-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s2_mobile.d1">Unified iOS and Android Mobile Apps</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s2_mobile.d2">Offline-First Sync & Local Cache Engine</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s2_mobile.d3">Biometric Login & Apple/Google Pay Integration</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s2_mobile.d4">Push Notification Delivery Infrastructure</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s2_mobile.d5">End-to-End App Store & Google Play Publishing</span></li>
-              </ul>
-            </div>
-
-            <div class="tech-col">
-              <h3 class="subsection-title" data-i18n="services_page.s2_mobile.tech_title">Core Technologies</h3>
-              <div class="tech-tags-cloud">
-                <span class="tech-badge">React Native</span>
-                <span class="tech-badge">Flutter</span>
-                <span class="tech-badge">Swift</span>
-                <span class="tech-badge">Kotlin</span>
-                <span class="tech-badge">SQLite</span>
-                <span class="tech-badge">Firebase / Supabase</span>
-                <span class="tech-badge">Apple Pay</span>
-                <span class="tech-badge">Google Pay</span>
-              </div>
-            </div>
-          </div>
-
-          <footer class="pillar-metrics-strip">
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s2_mobile.m1_val">60 FPS</span>
-              <span class="p-lbl" data-i18n="services_page.s2_mobile.m1_lbl">Smooth Native Frame Rate</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s2_mobile.m2_val">100%</span>
-              <span class="p-lbl" data-i18n="services_page.s2_mobile.m2_lbl">Store Compliance Passed</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s2_mobile.m3_val">1 Codebase</span>
-              <span class="p-lbl" data-i18n="services_page.s2_mobile.m3_lbl">Covers Both iOS & Android</span>
-            </div>
-          </footer>
-        </article>
-
-
-        <!-- 03: BUSINESS AUTOMATION & INTEGRATION -->
-        <article class="pillar-card reveal" id="automation">
-          <header class="pillar-card-header">
-            <div class="pillar-header-left">
-              <span class="pillar-num" data-i18n="services_page.s3_automation.num">03</span>
-              <div>
-                <span class="pillar-badge" data-i18n="services_page.s3_automation.badge">Business Automation & n8n</span>
-                <h2 class="pillar-title" data-i18n="services_page.s3_automation.title">Autonomous Workflow & Systems Integration</h2>
-              </div>
-            </div>
-            <button type="button" class="btn-service-inquire" data-select-service="automation">
-              <span>Inquire</span> <i class="arr">→</i>
-            </button>
-          </header>
-
-          <p class="pillar-lead" data-i18n="services_page.s3_automation.lead">
-            Connect your CRM, WhatsApp, invoicing, banking, and inventory into automated pipelines that eliminate manual data entry and save 20+ hours per week.
-          </p>
-
-          <div class="contrast-grid">
-            <div class="contrast-box problem-box">
-              <div class="box-icon-title">
-                <span class="status-indicator red"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s3_automation.problem_title">The Drain of Disconnected Systems</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s3_automation.problem_desc">
-                When staff spend hours manually copying data between WhatsApp, emails, spreadsheets, and accounting tools, costly errors occur, orders stall, and customer response times drag.
-              </p>
-            </div>
-
-            <div class="contrast-box solution-box">
-              <div class="box-icon-title">
-                <span class="status-indicator green"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s3_automation.solution_title">Private Self-Hosted Integration Hub</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s3_automation.solution_desc">
-                We deploy private, self-hosted n8n automation instances on your own servers. You enjoy unlimited automated task runs with zero per-task Zapier/Make fees, end-to-end encryption, and full regional data sovereignty.
-              </p>
-            </div>
-          </div>
-
-          <div class="pillar-details-grid">
-            <div class="deliverables-col">
-              <h3 class="subsection-title" data-i18n="services_page.s3_automation.deliverables_title">What We Deliver</h3>
-              <ul class="deliverables-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s3_automation.d1">CRM & Lead Pipeline Automation Pipelines</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s3_automation.d2">Instant WhatsApp & Email Event-Driven Triggers</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s3_automation.d3">Automated Invoicing & Electronic VAT Ledgers (ZATCA/KSA & Jordan)</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s3_automation.d4">Warehouse, Multi-Store & Inventory Synchronization</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s3_automation.d5">Dedicated Server Setup, Backups & Health Monitoring</span></li>
-              </ul>
-            </div>
-
-            <div class="tech-col">
-              <h3 class="subsection-title" data-i18n="services_page.s3_automation.tech_title">Core Technologies</h3>
-              <div class="tech-tags-cloud">
-                <span class="tech-badge">n8n Self-Hosted</span>
-                <span class="tech-badge">Webhooks</span>
-                <span class="tech-badge">REST & GraphQL</span>
-                <span class="tech-badge">WhatsApp Cloud API</span>
-                <span class="tech-badge">ZATCA Compliant</span>
-                <span class="tech-badge">PostgreSQL</span>
-                <span class="tech-badge">RabbitMQ</span>
-                <span class="tech-badge">Docker</span>
-              </div>
-            </div>
-          </div>
-
-          <footer class="pillar-metrics-strip">
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s3_automation.m1_val">20–40 Hrs</span>
-              <span class="p-lbl" data-i18n="services_page.s3_automation.m1_lbl">Hours Saved Weekly Per Team</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s3_automation.m2_val">$0</span>
-              <span class="p-lbl" data-i18n="services_page.s3_automation.m2_lbl">Per-Task Execution Fees</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s3_automation.m3_val">&lt; 2s</span>
-              <span class="p-lbl" data-i18n="services_page.s3_automation.m3_lbl">Real-Time Trigger Latency</span>
-            </div>
-          </footer>
-        </article>
-
-
-        <!-- 04: ENTERPRISE AI ASSISTANTS & WHATSAPP AGENTS -->
-        <article class="pillar-card reveal" id="ai">
-          <header class="pillar-card-header">
-            <div class="pillar-header-left">
-              <span class="pillar-num" data-i18n="services_page.s4_ai.num">04</span>
-              <div>
-                <span class="pillar-badge" data-i18n="services_page.s4_ai.badge">Intelligent Agents & LLMs</span>
-                <h2 class="pillar-title" data-i18n="services_page.s4_ai.title">Enterprise AI Assistants & WhatsApp Agents</h2>
-              </div>
-            </div>
-            <button type="button" class="btn-service-inquire" data-select-service="ai">
-              <span>Inquire</span> <i class="arr">→</i>
-            </button>
-          </header>
-
-          <p class="pillar-lead" data-i18n="services_page.s4_ai.lead">
-            Context-aware AI assistants trained on your internal documentation, products, and policies — resolving inquiries, booking appointments, and qualifying leads 24/7 in Arabic and English.
-          </p>
-
-          <div class="contrast-grid">
-            <div class="contrast-box problem-box">
-              <div class="box-icon-title">
-                <span class="status-indicator red"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s4_ai.problem_title">The Failure of Rigid Decision Trees</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s4_ai.problem_desc">
-                Traditional chatbots with rigid buttons frustrate customers with 'Sorry, I didn't get that', while human support teams cannot provide instant 24/7 overnight responses without unsustainable payroll costs.
-              </p>
-            </div>
-
-            <div class="contrast-box solution-box">
-              <div class="box-icon-title">
-                <span class="status-indicator green"></span>
-                <h3 class="contrast-title" data-i18n="services_page.s4_ai.solution_title">Domain-Trained Agent Architecture</h3>
-              </div>
-              <p class="contrast-text" data-i18n="services_page.s4_ai.solution_desc">
-                We connect modern Large Language Models to your live product databases and knowledge bases. Our agents converse naturally in Levantine, Gulf, and Modern Standard Arabic dialects as well as English, triggering real operational actions in your CRM.
-              </p>
-            </div>
-          </div>
-
-          <div class="pillar-details-grid">
-            <div class="deliverables-col">
-              <h3 class="subsection-title" data-i18n="services_page.s4_ai.deliverables_title">What We Deliver</h3>
-              <ul class="deliverables-list">
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s4_ai.d1">Official WhatsApp Business Cloud API Verification & Setup</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s4_ai.d2">Domain-Trained Multi-Dialect Arabic & English AI Models</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s4_ai.d3">Automated Appointment Scheduling & Lead Qualification</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s4_ai.d4">Instant Human Agent Handover for High-Value Leads</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.s4_ai.d5">Strict Enterprise Data Privacy & Zero Model Leakage</span></li>
-              </ul>
-            </div>
-
-            <div class="tech-col">
-              <h3 class="subsection-title" data-i18n="services_page.s4_ai.tech_title">Core Technologies</h3>
-              <div class="tech-tags-cloud">
-                <span class="tech-badge">WhatsApp Cloud API</span>
-                <span class="tech-badge">GPT-4o / Claude 3.5</span>
-                <span class="tech-badge">Vector DB (Pinecone)</span>
-                <span class="tech-badge">RAG Embeddings</span>
-                <span class="tech-badge">Arabic Dialect NLU</span>
-                <span class="tech-badge">FastAPI</span>
-                <span class="tech-badge">Telegram Bot API</span>
-                <span class="tech-badge">PostgreSQL</span>
-              </div>
-            </div>
-          </div>
-
-          <footer class="pillar-metrics-strip">
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s4_ai.m1_val">24/7/365</span>
-              <span class="p-lbl" data-i18n="services_page.s4_ai.m1_lbl">Uninterrupted Availability</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s4_ai.m2_val">88–94%</span>
-              <span class="p-lbl" data-i18n="services_page.s4_ai.m2_lbl">First-Contact Resolution Rate</span>
-            </div>
-            <div class="p-metric">
-              <span class="p-val" data-i18n="services_page.s4_ai.m3_val">&lt; 3s</span>
-              <span class="p-lbl" data-i18n="services_page.s4_ai.m3_lbl">Average Response Time</span>
-            </div>
-          </footer>
-        </article>
-
-      </div>
-    </section>
-
-
-    <!-- 4-STEP ENGINEERING LIFECYCLE ─────────────────────────────────── -->
-    <section class="content-section process-section" id="process" aria-labelledby="process-title">
-      <div class="container">
-        <div class="section-header-center reveal">
-          <span class="eyebrow" data-i18n="services_page.process.eyebrow">Our Delivery Standard</span>
-          <h2 id="process-title" class="display-m" data-i18n="services_page.process.title">The 4-Step Engineering Lifecycle</h2>
-          <p class="body-m header-subtext" data-i18n="services_page.process.subtitle">
-            A structured, transparent sprint process that transforms requirements into production software in weeks, not quarters.
-          </p>
-        </div>
-
-        <div class="process-grid">
-          <div class="process-card reveal">
-            <span class="step-badge" data-i18n="services_page.process.step1_num">01</span>
-            <h3 class="step-title" data-i18n="services_page.process.step1_title">Architectural Blueprint & Scope</h3>
-            <p class="step-desc" data-i18n="services_page.process.step1_desc">
-              We analyze your workflows, user personas, API contracts, and database architecture to produce a fixed-scope technical blueprint before writing a single line of code.
-            </p>
-          </div>
-
-          <div class="process-card reveal">
-            <span class="step-badge" data-i18n="services_page.process.step2_num">02</span>
-            <h3 class="step-title" data-i18n="services_page.process.step2_title">Weekly Sprints & Staging Demos</h3>
-            <p class="step-desc" data-i18n="services_page.process.step2_desc">
-              We build in focused 7-day milestones. Every week, you receive a working staging preview to test features and give direct feedback to our senior engineers.
-            </p>
-          </div>
-
-          <div class="process-card reveal">
-            <span class="step-badge" data-i18n="services_page.process.step3_num">03</span>
-            <h3 class="step-title" data-i18n="services_page.process.step3_title">Security Hardening & Edge Testing</h3>
-            <p class="step-desc" data-i18n="services_page.process.step3_desc">
-              Before launch, we conduct automated end-to-end tests, penetration audits, database indexing, and edge CDN routing optimization for sub-second global speed.
-            </p>
-          </div>
-
-          <div class="process-card reveal">
-            <span class="step-badge" data-i18n="services_page.process.step4_num">04</span>
-            <h3 class="step-title" data-i18n="services_page.process.step4_title">100% IP Transfer & Handover</h3>
-            <p class="step-desc" data-i18n="services_page.process.step4_desc">
-              We transfer complete ownership: Git repository, cloud infrastructure credentials, architectural documentation, and provide 30 days of post-launch warranty support.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ENGAGEMENT & PRICING MODELS ──────────────────────────────────── -->
-    <section class="content-section models-section" id="models" aria-labelledby="models-title">
-      <div class="container">
-        <div class="section-header-center reveal">
-          <span class="eyebrow" data-i18n="services_page.models.eyebrow">Engagement Structure</span>
-          <h2 id="models-title" class="display-m" data-i18n="services_page.models.title">Transparent Engagement Models</h2>
-          <p class="body-m header-subtext" data-i18n="services_page.models.subtitle">
-            Choose the collaboration model that fits your operational roadmap.
-          </p>
-        </div>
-
-        <div class="models-grid">
-          <!-- Model 1: Fixed Scope -->
-          <div class="model-card reveal">
-            <div class="model-top">
-              <span class="model-tag">Single Project</span>
-              <h3 class="model-title" data-i18n="services_page.models.m1_title">Fixed-Scope Project</h3>
-              <p class="model-desc" data-i18n="services_page.models.m1_desc">
-                Best for greenfield web applications, mobile apps, or automation integrations with clearly defined deliverables.
-              </p>
-            </div>
-            <ul class="model-features">
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m1_f1">Guaranteed fixed investment and strict timeline</span></li>
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m1_f2">Delivered in rapid 2 to 4 weekly sprints</span></li>
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m1_f3">100% source code & IP handover upon launch</span></li>
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m1_f4">30-day post-launch warranty and bug-fix SLA</span></li>
-            </ul>
-            <div class="model-action">
-              <button type="button" class="btn btn-outline js-magnetic" data-open-contact data-service="web" data-timeline="urgent" data-i18n="services_page.models.m1_cta">
-                Inquire About Fixed Project
+              <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="web">
+                Inquire About Web Platforms →
               </button>
             </div>
+
+            <!-- 3 Simple Steps -->
+            <div class="panel-steps-grid">
+              <div class="panel-step-card">
+                <span class="step-badge">Step 01</span>
+                <h4 class="step-title">Requirements &amp; Architecture</h4>
+                <p class="step-desc">We map your user flows, database structures, and performance goals. You receive a clear scope with fixed delivery milestones in plain language.</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 02</span>
+                <h4 class="step-title">Custom Development</h4>
+                <p class="step-desc">We engineer your bespoke frontend and fast backend APIs. Designed specifically for your workflow with no bloated themes or plugin limits.</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 03</span>
+                <h4 class="step-title">Launch &amp; Code Handover</h4>
+                <p class="step-desc">Deployed directly onto your private cloud servers. Every file, database, and credential is transferred to your accounts with zero monthly rent.</p>
+              </div>
+            </div>
+
+            <!-- Progressive Disclosure: View More Details -->
+            <div class="details-accordion-wrap">
+              <button type="button" class="details-toggle-btn" aria-expanded="false" data-toggle-details="details-web">
+                <span class="toggle-text">View Technical Specifications &amp; Deliverables</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="details-content" id="details-web" hidden>
+                <div class="details-inner-grid">
+                  <div class="details-box">
+                    <h5 class="details-heading">What We Deliver</h5>
+                    <ul class="details-list">
+                      <li>Bespoke B2B and B2C Web Applications</li>
+                      <li>Secure Client &amp; Partner Portals</li>
+                      <li>High-Speed E-Commerce Platforms</li>
+                      <li>Custom ERP &amp; Operational Dashboards</li>
+                      <li>100% Source Code &amp; IP Ownership</li>
+                    </ul>
+                  </div>
+                  <div class="details-box">
+                    <h5 class="details-heading">Technologies &amp; Benchmarks</h5>
+                    <div class="tech-pills-row">
+                      <span class="tech-pill">Next.js</span>
+                      <span class="tech-pill">TypeScript</span>
+                      <span class="tech-pill">Tailwind/CSS</span>
+                      <span class="tech-pill">Node.js</span>
+                      <span class="tech-pill">PostgreSQL</span>
+                      <span class="tech-pill">Cloudflare Edge</span>
+                    </div>
+                    <p class="details-metric">Speed: <strong>&lt; 0.8s Global Load</strong> · Platform Fees: <strong>0%</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <!-- Model 2: Retainer -->
-          <div class="model-card featured-model reveal">
-            <div class="model-top">
-              <span class="model-tag tag-featured">Continuous Engineering</span>
-              <h3 class="model-title" data-i18n="services_page.models.m2_title">Dedicated Engineering Retainer</h3>
-              <p class="model-desc" data-i18n="services_page.models.m2_desc">
-                Best for established businesses that require continuous feature development, systems maintenance, and ongoing optimization.
-              </p>
-            </div>
-            <ul class="model-features">
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m2_f1">Dedicated senior engineering team allocated to your product</span></li>
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m2_f2">Bi-weekly sprint releases and prioritized feature backlog</span></li>
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m2_f3">Continuous performance, database, and security monitoring</span></li>
-              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="services_page.models.m2_f4">Direct Slack, WhatsApp, and weekly architectural reviews</span></li>
-            </ul>
-            <div class="model-action">
-              <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-service="full" data-timeline="retainer" data-i18n="services_page.models.m2_cta">
-                Inquire About Engineering Retainer
+          <!-- 02: MOBILE MULTI-STEP PANEL -->
+          <div class="service-detail-panel" id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile" hidden>
+            <div class="panel-header">
+              <div>
+                <span class="panel-eyebrow">Delivery Blueprint</span>
+                <h3 class="panel-title">How We Build Your Mobile App in 3 Steps</h3>
+              </div>
+              <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="mobile">
+                Inquire About Mobile Apps →
               </button>
             </div>
+
+            <!-- 3 Simple Steps -->
+            <div class="panel-steps-grid">
+              <div class="panel-step-card">
+                <span class="step-badge">Step 01</span>
+                <h4 class="step-title">UX &amp; Prototype Blueprint</h4>
+                <p class="step-desc">We map the mobile customer journey, offline requirements, and native hardware features (Face ID, Push Notifications, Camera, GPS).</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 02</span>
+                <h4 class="step-title">Cross-Platform Build</h4>
+                <p class="step-desc">We engineer smooth 60 FPS native iOS and Android apps using a single clean codebase, saving you 50% in long-term maintenance costs.</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 03</span>
+                <h4 class="step-title">Store Publishing &amp; Handover</h4>
+                <p class="step-desc">We manage full App Store and Google Play submissions under your developer accounts. You receive full source code and release builds.</p>
+              </div>
+            </div>
+
+            <!-- Progressive Disclosure: View More Details -->
+            <div class="details-accordion-wrap">
+              <button type="button" class="details-toggle-btn" aria-expanded="false" data-toggle-details="details-mobile">
+                <span class="toggle-text">View Technical Specifications &amp; Deliverables</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="details-content" id="details-mobile" hidden>
+                <div class="details-inner-grid">
+                  <div class="details-box">
+                    <h5 class="details-heading">What We Deliver</h5>
+                    <ul class="details-list">
+                      <li>Native iOS &amp; Android Cross-Platform Application</li>
+                      <li>Offline-First Caching &amp; Synchronous Data</li>
+                      <li>Biometric Login &amp; Apple Pay / Google Pay</li>
+                      <li>Reliable Push Notification Systems</li>
+                      <li>Full App Store &amp; Google Play Launch Management</li>
+                    </ul>
+                  </div>
+                  <div class="details-box">
+                    <h5 class="details-heading">Technologies &amp; Benchmarks</h5>
+                    <div class="tech-pills-row">
+                      <span class="tech-pill">React Native</span>
+                      <span class="tech-pill">Flutter</span>
+                      <span class="tech-pill">Firebase</span>
+                      <span class="tech-pill">REST / GraphQL</span>
+                    </div>
+                    <p class="details-metric">Performance: <strong>60 FPS Native Fluidity</strong> · Stores: <strong>100% Guaranteed Approval</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
+
+          <!-- 03: AUTOMATION MULTI-STEP PANEL -->
+          <div class="service-detail-panel" id="panel-automation" role="tabpanel" aria-labelledby="tab-automation" hidden>
+            <div class="panel-header">
+              <div>
+                <span class="panel-eyebrow">Delivery Blueprint</span>
+                <h3 class="panel-title">How We Automate Your Operations in 3 Steps</h3>
+              </div>
+              <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="automation">
+                Inquire About Automation →
+              </button>
+            </div>
+
+            <!-- 3 Simple Steps -->
+            <div class="panel-steps-grid">
+              <div class="panel-step-card">
+                <span class="step-badge">Step 01</span>
+                <h4 class="step-title">Friction &amp; Logic Audit</h4>
+                <p class="step-desc">We analyze your daily repetitive tasks — copying customer data, sending invoices, WhatsApp notifications — and design automated triggers.</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 02</span>
+                <h4 class="step-title">Private n8n Setup</h4>
+                <p class="step-desc">We set up enterprise n8n pipelines on a private cloud server you own. No monthly Zapier fees, no per-task costs, and total data security.</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 03</span>
+                <h4 class="step-title">Live Testing &amp; Monitoring</h4>
+                <p class="step-desc">We test edge cases, configure error alerts to your team, and deploy workflows that run 24/7 without anyone clicking buttons.</p>
+              </div>
+            </div>
+
+            <!-- Progressive Disclosure: View More Details -->
+            <div class="details-accordion-wrap">
+              <button type="button" class="details-toggle-btn" aria-expanded="false" data-toggle-details="details-automation">
+                <span class="toggle-text">View Technical Specifications &amp; Deliverables</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="details-content" id="details-automation" hidden>
+                <div class="details-inner-grid">
+                  <div class="details-box">
+                    <h5 class="details-heading">What We Deliver</h5>
+                    <ul class="details-list">
+                      <li>CRM &amp; Sales Pipeline Syncing</li>
+                      <li>Automated E-Invoicing &amp; Payment Receipts</li>
+                      <li>Multi-Channel WhatsApp &amp; Email Notifications</li>
+                      <li>Inventory &amp; Shipping Real-Time Updates</li>
+                      <li>Self-Hosted Server Setup with Zero Per-Task Rent</li>
+                    </ul>
+                  </div>
+                  <div class="details-box">
+                    <h5 class="details-heading">Technologies &amp; Benchmarks</h5>
+                    <div class="tech-pills-row">
+                      <span class="tech-pill">n8n Enterprise</span>
+                      <span class="tech-pill">Docker</span>
+                      <span class="tech-pill">PostgreSQL</span>
+                      <span class="tech-pill">Webhooks</span>
+                      <span class="tech-pill">REST APIs</span>
+                    </div>
+                    <p class="details-metric">Time Saved: <strong>20–40 Hours / Week</strong> · Task Cost: <strong>$0 / Month</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04: AI MULTI-STEP PANEL -->
+          <div class="service-detail-panel" id="panel-ai" role="tabpanel" aria-labelledby="tab-ai" hidden>
+            <div class="panel-header">
+              <div>
+                <span class="panel-eyebrow">Delivery Blueprint</span>
+                <h3 class="panel-title">How We Deploy Your AI Assistant in 3 Steps</h3>
+              </div>
+              <button type="button" class="btn btn-primary js-magnetic" data-open-contact data-select-service="ai">
+                Inquire About AI Assistants →
+              </button>
+            </div>
+
+            <!-- 3 Simple Steps -->
+            <div class="panel-steps-grid">
+              <div class="panel-step-card">
+                <span class="step-badge">Step 01</span>
+                <h4 class="step-title">Knowledge Training</h4>
+                <p class="step-desc">We ingest your catalog, pricing, policies, and FAQs so the AI deeply understands your company in Arabic, English, and Turkish.</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 02</span>
+                <h4 class="step-title">WhatsApp &amp; Web Integration</h4>
+                <p class="step-desc">Connected directly via official WhatsApp Business API or website widget. Answers inquiries, qualifies leads, and books appointments.</p>
+              </div>
+
+              <div class="panel-step-card">
+                <span class="step-badge">Step 03</span>
+                <h4 class="step-title">Human Fallback &amp; Go-Live</h4>
+                <p class="step-desc">Tested for guardrails and accurate responses. Configured with seamless hand-off to your human staff when a VIP client needs it.</p>
+              </div>
+            </div>
+
+            <!-- Progressive Disclosure: View More Details -->
+            <div class="details-accordion-wrap">
+              <button type="button" class="details-toggle-btn" aria-expanded="false" data-toggle-details="details-ai">
+                <span class="toggle-text">View Technical Specifications &amp; Deliverables</span>
+                <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="details-content" id="details-ai" hidden>
+                <div class="details-inner-grid">
+                  <div class="details-box">
+                    <h5 class="details-heading">What We Deliver</h5>
+                    <ul class="details-list">
+                      <li>Official Meta WhatsApp Business Cloud API Setup</li>
+                      <li>Trained Bilingual AI Models (Arabic, English, Turkish)</li>
+                      <li>Automated Booking &amp; Lead Capture Workflows</li>
+                      <li>Live Agent Handover System</li>
+                      <li>Guaranteed Enterprise Data Privacy (No data leaks)</li>
+                    </ul>
+                  </div>
+                  <div class="details-box">
+                    <h5 class="details-heading">Technologies &amp; Benchmarks</h5>
+                    <div class="tech-pills-row">
+                      <span class="tech-pill">Claude 3.5 / GPT-4o</span>
+                      <span class="tech-pill">WhatsApp Cloud API</span>
+                      <span class="tech-pill">Vector DB</span>
+                      <span class="tech-pill">LangChain</span>
+                    </div>
+                    <p class="details-metric">Availability: <strong>24/7/365</strong> · Resolution: <strong>88–94% First Message</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
 
-    <!-- ESTIMATOR COMPONENT (MOVED FROM HOME FOR CLEAN STREAMLINED EXPERIENCE) -->
+    <!-- ESTIMATOR SECTION ────────────────────────────────────────────── -->
     <Estimator />
 
-    <!-- SERVICES FAQ ACCORDION ───────────────────────────────────────── -->
-    <section class="content-section services-faq-section" id="faq" aria-labelledby="faq-title">
-      <div class="container">
-        <div class="reveal">
-          <span class="eyebrow" data-i18n="services_page.faq.eyebrow">Services FAQ</span>
-          <h2 id="faq-title" class="display-m" data-i18n="services_page.faq.title">Frequently Asked Questions</h2>
-        </div>
-
-        <div class="faq-list reveal">
-          <div class="faq-item is-open">
-            <button type="button" class="faq-question">
-              <span data-i18n="services_page.faq.q1">How does custom software reduce long-term operational costs?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer" data-i18n="services_page.faq.a1">
-              Commercial SaaS platforms charge monthly user seat fees, transaction fees, and require paid add-on plugins. As your transaction volume grows, your subscription costs skyrocket. Custom software has zero monthly licensing fees, runs on modern cloud servers costing a fraction of SaaS, and becomes an appreciating intellectual asset on your balance sheet.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question">
-              <span data-i18n="services_page.faq.q2">How do you guarantee that our company owns 100% of the code?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer" data-i18n="services_page.faq.a2">
-              All intellectual property rights are explicitly transferred to your company under contract. Code is developed in your private Git repository, cloud accounts are established in your corporate name, and database credentials are held solely by you. There are zero licensing barriers or proprietary vendor locks.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question">
-              <span data-i18n="services_page.faq.q3">Can we implement business automation before rebuilding our website or mobile app?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer" data-i18n="services_page.faq.a3">
-              Absolutely. Many clients begin by automating high-friction bottlenecks — such as connecting WhatsApp inquiries to their CRM or automating accounting invoices — to achieve immediate operational ROI, and later commission custom platforms as their requirements expand.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question">
-              <span data-i18n="services_page.faq.q4">What is the typical timeline for an end-to-end delivery?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer" data-i18n="services_page.faq.a4">
-              Standalone automation workflows and WhatsApp AI agents are typically live within 1 to 2 weeks. Comprehensive custom web applications and cross-platform mobile apps generally take 3 to 5 weeks from architecture blueprint to production launch.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- HIGH-CONVERTING BOTTOM CTA ───────────────────────────────────── -->
-    <section class="services-cta-strip">
+    <!-- FAST DIRECT CONTACT STRIP ────────────────────────────────────── -->
+    <section class="services-fast-cta">
       <div class="container text-center reveal">
-        <h2 class="display-m" data-i18n="services_page.cta_banner.title">
-          Ready to build a software asset your business truly owns?
-        </h2>
-        <p class="body-l cta-strip-sub" data-i18n="services_page.cta_banner.desc">
-          Speak directly with a senior engineer today. Receive an architectural blueprint, realistic timeline, and transparent investment scope within 24 hours.
-        </p>
-        <div class="cta-strip-actions">
-          <button type="button" class="btn btn-primary btn-lg js-magnetic" data-open-contact data-i18n="services_page.cta_banner.btn_contact">
+        <h3 class="display-m">Have a specific project in mind?</h3>
+        <p class="body-m cta-sub">Speak directly with an engineer. Receive an architectural roadmap and realistic timeline within 24 hours.</p>
+        <div class="cta-actions">
+          <button type="button" class="btn btn-primary btn-lg js-magnetic" data-open-contact>
             Start a Conversation
           </button>
           <a
             href={`https://wa.me/${phoneRaw}`}
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn-outline btn-lg js-magnetic wa-cta-outline"
+            class="btn btn-outline btn-lg wa-cta"
             data-whatsapp-link
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
             </svg>
-            <span data-i18n="services_page.cta_banner.btn_whatsapp">Chat on WhatsApp Direct</span>
+            <span>Chat on WhatsApp Direct</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- INTEGRATED MULTI-QUESTION CONTACT QUESTIONNAIRE ──────────────── -->
+    <!-- INTEGRATED CONTACT QUESTIONNAIRE MODAL -->
     <ContactForm />
 
   </main>
 </BaseLayout>
 
+<script>
+  // Interactive Service Selector & Details Toggle
+  function initServiceSelector() {
+    const choiceButtons = document.querySelectorAll<HTMLButtonElement>('.service-choice-card');
+    const panels = document.querySelectorAll<HTMLElement>('.service-detail-panel');
+
+    function selectService(serviceId: string) {
+      choiceButtons.forEach(btn => {
+        const isActive = btn.getAttribute('data-service-target') === serviceId;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+
+      panels.forEach(panel => {
+        const isMatch = panel.id === `panel-${serviceId}`;
+        if (isMatch) {
+          panel.removeAttribute('hidden');
+          panel.classList.add('active');
+        } else {
+          panel.setAttribute('hidden', '');
+          panel.classList.remove('active');
+        }
+      });
+    }
+
+    choiceButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-service-target');
+        if (target) {
+          selectService(target);
+          const panel = document.getElementById(`panel-${target}`);
+          if (panel && window.innerWidth < 768) {
+            panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+    });
+
+    // Toggle details accordions
+    const toggleBtns = document.querySelectorAll<HTMLButtonElement>('[data-toggle-details]');
+    toggleBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetId = btn.getAttribute('data-toggle-details');
+        if (!targetId) return;
+        const targetContent = document.getElementById(targetId);
+        if (!targetContent) return;
+
+        const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+        if (isExpanded) {
+          btn.setAttribute('aria-expanded', 'false');
+          targetContent.setAttribute('hidden', '');
+          btn.classList.remove('open');
+        } else {
+          btn.setAttribute('aria-expanded', 'true');
+          targetContent.removeAttribute('hidden');
+          btn.classList.add('open');
+        }
+      });
+    });
+
+    // Check hash on load
+    const hash = window.location.hash.replace('#', '');
+    if (['web', 'mobile', 'automation', 'ai'].includes(hash)) {
+      selectService(hash);
+    }
+  }
+
+  // Run on page load
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initServiceSelector);
+  } else {
+    initServiceSelector();
+  }
+</script>
+
 <style>
-  /* ══════════════════════════════════════════════════════════════════
-     SERVICES PAGE LUXURY STYLING
-     ══════════════════════════════════════════════════════════════════ */
   .services-hero-section {
-    padding: 100px 0 60px;
-    background: radial-gradient(circle at 50% 0%, rgba(217, 119, 6, 0.04) 0%, transparent 70%);
-    border-bottom: 1px solid var(--line);
-    text-align: center;
-  }
-
-  .hero-badge-wrap {
-    margin-bottom: 20px;
-  }
-
-  .hero-eyebrow-pill {
-    display: inline-block;
-    padding: 6px 16px;
-    border-radius: 9999px;
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    font-size: 0.78rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--gold-dk, #b45309);
+    padding: 72px 0 40px;
+    background: var(--bg);
   }
 
   .services-headline {
     font-family: var(--display);
-    font-size: clamp(2.4rem, 5vw, 4.2rem);
-    font-weight: 700;
-    line-height: 1.12;
-    color: var(--text-1);
-    max-width: 960px;
-    margin: 0 auto 24px;
-    letter-spacing: -0.02em;
-  }
-
-  .services-hero-sub {
-    font-size: 1.15rem;
-    line-height: 1.65;
-    color: var(--text-2);
-    max-width: 740px;
-    margin: 0 auto 36px;
-  }
-
-  .services-hero-actions {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-    margin-bottom: 48px;
-  }
-
-  /* Quick Jump Navigation */
-  .services-jump-nav {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    padding-top: 24px;
-    border-top: 1px solid rgba(226, 232, 240, 0.6);
-  }
-
-  .jump-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 6px 14px;
-    border-radius: 9999px;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    font-size: 0.8125rem;
+    font-size: clamp(2.2rem, 4.2vw, 3.6rem);
     font-weight: 600;
-    color: var(--text-2);
-    text-decoration: none;
-    transition: all 0.2s ease;
-  }
-
-  .jump-pill:hover {
-    border-color: #0f172a;
-    color: #0f172a;
-    transform: translateY(-1px);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-  }
-
-  .jp-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 9999px;
-    background: var(--gold, #d97706);
-  }
-
-  /* ── PILLARS STACK ── */
-  .pillars-section {
-    padding: 80px 0;
-  }
-
-  .pillars-stack {
-    display: flex;
-    flex-direction: column;
-    gap: 64px;
-  }
-
-  .pillar-card {
-    background: #ffffff;
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    padding: 44px;
-    box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.04);
-    scroll-margin-top: 90px;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease;
-  }
-
-  .pillar-card:hover {
-    border-color: #cbd5e1;
-    box-shadow: 0 16px 36px -4px rgba(15, 23, 42, 0.08);
-  }
-
-  .pillar-card-header {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 20px;
-    padding-bottom: 24px;
-    border-bottom: 1px solid var(--line);
-    margin-bottom: 24px;
-  }
-
-  .pillar-header-left {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-  }
-
-  .pillar-num {
-    font-family: var(--display);
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: var(--gold);
-    line-height: 1;
-  }
-
-  .pillar-badge {
-    display: inline-block;
-    font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--gold-dk, #b45309);
-    margin-bottom: 4px;
-  }
-
-  .pillar-title {
-    font-family: var(--display);
-    font-size: clamp(1.4rem, 3vw, 1.85rem);
-    font-weight: 700;
+    line-height: 1.15;
     color: var(--text-1);
+    max-width: 820px;
+    margin: 14px auto 16px;
     letter-spacing: -0.01em;
   }
 
-  .pillar-lead {
-    font-size: 1.0625rem;
-    line-height: 1.65;
+  .services-hero-sub {
+    font-size: 1.05rem;
     color: var(--text-2);
-    margin-bottom: 32px;
-    max-width: 900px;
-  }
-
-  /* Contrast Grid: Problem vs Solution */
-  .contrast-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-bottom: 36px;
-  }
-
-  .contrast-box {
-    padding: 24px;
-    border-radius: 12px;
-  }
-
-  .problem-box {
-    background: #fef2f2;
-    border: 1px solid #fee2e2;
-  }
-
-  .solution-box {
-    background: #f0fdf4;
-    border: 1px solid #dcfce7;
-  }
-
-  .box-icon-title {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 10px;
-  }
-
-  .status-indicator {
-    width: 8px;
-    height: 8px;
-    border-radius: 9999px;
-  }
-
-  .status-indicator.red {
-    background: #ef4444;
-  }
-
-  .status-indicator.green {
-    background: #22c55e;
-  }
-
-  .contrast-title {
-    font-size: 0.95rem;
-    font-weight: 700;
-    color: var(--text-1);
-  }
-
-  .contrast-text {
-    font-size: 0.8875rem;
+    max-width: 620px;
+    margin: 0 auto;
     line-height: 1.6;
-    color: var(--text-2);
   }
 
-  /* Pillar Details Grid (Deliverables & Tech) */
-  .pillar-details-grid {
+  .services-interactive-section {
+    padding: 20px 0 70px;
+  }
+
+  /* 4 Choice Cards Grid */
+  .services-selector-grid {
     display: grid;
-    grid-template-columns: 1.3fr 0.9fr;
-    gap: 32px;
-    padding: 28px 0;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .service-choice-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px 20px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.28s cubic-bezier(0.25, 0, 0, 1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  }
+
+  .service-choice-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(179, 139, 71, 0.1);
+  }
+
+  .service-choice-card.active {
+    background: #ffffff;
+    border-color: var(--gold);
+    box-shadow: 0 12px 28px rgba(179, 139, 71, 0.16);
+    outline: 2px solid rgba(179, 139, 71, 0.35);
+  }
+
+  .choice-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .choice-num {
+    font-family: var(--display);
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--gold);
+  }
+
+  .choice-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-3);
+    background: var(--raised);
+    padding: 3px 8px;
+    border-radius: 999px;
+  }
+
+  .choice-title {
+    font-family: var(--display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-1);
+    line-height: 1.25;
+    margin-bottom: 8px;
+  }
+
+  .choice-desc {
+    font-size: 0.8125rem;
+    color: var(--text-2);
+    line-height: 1.5;
+    margin-bottom: 16px;
+    flex: 1;
+  }
+
+  .choice-indicator {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--gold-dk);
+    letter-spacing: 0.04em;
+    transition: transform 0.2s ease;
+  }
+
+  .service-choice-card.active .choice-indicator {
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  /* Multi-Step Detail Panel */
+  .service-detail-panel {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 36px 36px 32px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
+    animation: fadeIn 0.3s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line-lt, #F2E8DF);
     margin-bottom: 28px;
   }
 
-  .subsection-title {
-    font-size: 0.84rem;
-    font-weight: 700;
+  .panel-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #64748b;
-    margin-bottom: 16px;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 6px;
   }
 
-  .deliverables-list {
+  .panel-title {
+    font-family: var(--display);
+    font-size: 1.85rem;
+    font-weight: 600;
+    color: var(--text-1);
+    line-height: 1.2;
+  }
+
+  /* 3 Steps Grid */
+  .panel-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+
+  .panel-step-card {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .step-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gold-dk);
+    margin-bottom: 10px;
+    display: inline-block;
+  }
+
+  .step-title {
+    font-family: var(--display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-1);
+    margin-bottom: 8px;
+    line-height: 1.25;
+  }
+
+  .step-desc {
+    font-size: 0.8125rem;
+    color: var(--text-2);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* Progressive Disclosure Accordion */
+  .details-accordion-wrap {
+    border-top: 1px solid var(--line-lt, #F2E8DF);
+    padding-top: 20px;
+  }
+
+  .details-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--text-2);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .details-toggle-btn:hover {
+    border-color: var(--gold);
+    color: var(--gold-dk);
+    background: #ffffff;
+  }
+
+  .details-toggle-btn .toggle-icon {
+    transition: transform 0.25s ease;
+  }
+
+  .details-toggle-btn.open .toggle-icon {
+    transform: rotate(180deg);
+  }
+
+  .details-content {
+    margin-top: 20px;
+    padding: 24px;
+    background: var(--bg);
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    animation: fadeIn 0.25s ease;
+  }
+
+  .details-inner-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 28px;
+  }
+
+  .details-heading {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-3);
+    margin-bottom: 12px;
+  }
+
+  .details-list {
     list-style: none;
     padding: 0;
     margin: 0;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 8px;
   }
 
-  .deliverables-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-size: 0.925rem;
-    font-weight: 500;
-    color: var(--text-1);
+  .details-list li {
+    font-size: 0.8125rem;
+    color: var(--text-2);
+    position: relative;
+    padding-left: 16px;
     line-height: 1.4;
   }
 
-  .deliverables-list li svg {
-    color: #16a34a;
-    flex-shrink: 0;
-    margin-top: 2px;
+  .details-list li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
   }
 
-  .tech-tags-cloud {
+  .tech-pills-row {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+    margin-bottom: 16px;
   }
 
-  .tech-badge {
-    padding: 5px 11px;
-    border-radius: 6px;
-    background: #f1f5f9;
-    font-size: 0.78rem;
-    font-weight: 600;
-    color: #334155;
-    border: 1px solid #e2e8f0;
-  }
-
-  /* Pillar Metrics Strip */
-  .pillar-metrics-strip {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    background: #f8fafc;
-    border-radius: 12px;
-    padding: 18px 24px;
-  }
-
-  .p-metric {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .p-val {
-    font-family: var(--display);
-    font-size: 1.45rem;
-    font-weight: 700;
-    color: var(--text-1);
-    line-height: 1.2;
-  }
-
-  .p-lbl {
-    font-size: 0.78rem;
-    color: var(--text-3);
-    margin-top: 2px;
-  }
-
-  /* ── 4-STEP PROCESS ── */
-  .process-section {
-    background: #f8fafc;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    padding: 88px 0;
-  }
-
-  .section-header-center {
-    text-align: center;
-    max-width: 720px;
-    margin: 0 auto 52px;
-  }
-
-  .header-subtext {
-    color: var(--text-2);
-    margin-top: 14px;
-  }
-
-  .process-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 24px;
-  }
-
-  .process-card {
-    background: #ffffff;
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 28px 22px;
-    position: relative;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  .process-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
-  }
-
-  .step-badge {
-    display: inline-block;
-    font-family: var(--display);
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--gold);
-    margin-bottom: 14px;
-  }
-
-  .step-title {
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: var(--text-1);
-    margin-bottom: 10px;
-    line-height: 1.3;
-  }
-
-  .step-desc {
-    font-size: 0.85rem;
-    line-height: 1.6;
-    color: var(--text-2);
-  }
-
-  /* ── ENGAGEMENT MODELS ── */
-  .models-section {
-    padding: 88px 0;
-  }
-
-  .models-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 32px;
-    max-width: 980px;
-    margin: 0 auto;
-  }
-
-  .model-card {
-    background: #ffffff;
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 36px 32px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: all 0.2s ease;
-  }
-
-  .model-card.featured-model {
-    border-color: #0f172a;
-    box-shadow: 0 12px 36px -4px rgba(15, 23, 42, 0.08);
-  }
-
-  .model-tag {
-    display: inline-block;
-    padding: 4px 12px;
-    border-radius: 9999px;
-    background: #f1f5f9;
+  .tech-pill {
     font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
+    font-weight: 500;
     color: var(--text-2);
-    margin-bottom: 12px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 4px 8px;
   }
 
-  .tag-featured {
-    background: #0f172a;
-    color: #ffffff;
+  .details-metric {
+    font-size: 0.8125rem;
+    color: var(--text-3);
   }
 
-  .model-title {
-    font-size: 1.4rem;
-    font-weight: 700;
+  .details-metric strong {
     color: var(--text-1);
-    margin-bottom: 10px;
   }
 
-  .model-desc {
-    font-size: 0.9rem;
-    line-height: 1.6;
-    color: var(--text-2);
-    margin-bottom: 24px;
-  }
-
-  .model-features {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 32px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  /* Fast Direct CTA */
+  .services-fast-cta {
+    padding: 60px 0;
     border-top: 1px solid var(--line);
-    padding-top: 20px;
+    background: #ffffff;
   }
 
-  .model-features li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-size: 0.8875rem;
-    color: var(--text-1);
-    line-height: 1.45;
+  .cta-sub {
+    color: var(--text-3);
+    max-width: 580px;
+    margin: 10px auto 24px;
   }
 
-  .model-features li svg {
-    color: #16a34a;
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-
-  .model-action button {
-    width: 100%;
-  }
-
-  /* ── BOTTOM CTA STRIP ── */
-  .services-cta-strip {
-    padding: 96px 0;
-    background: #0f172a;
-    color: #ffffff;
-  }
-
-  .services-cta-strip h2 {
-    color: #ffffff;
-    max-width: 800px;
-    margin: 0 auto 16px;
-  }
-
-  .cta-strip-sub {
-    color: #94a3b8;
-    max-width: 660px;
-    margin: 0 auto 36px;
-  }
-
-  .cta-strip-actions {
+  .cta-actions {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 16px;
+    gap: 14px;
     flex-wrap: wrap;
   }
 
-  .wa-cta-outline {
+  .wa-cta {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    border-color: #334155;
-    color: #ffffff;
+    color: #15803d;
+    border-color: rgba(34, 197, 94, 0.4);
   }
 
-  .wa-cta-outline:hover {
+  .wa-cta:hover {
+    background: #f0fdf4;
     border-color: #22c55e;
-    color: #22c55e;
   }
 
-  /* Responsive Rules */
   @media (max-width: 1024px) {
-    .contrast-grid {
-      grid-template-columns: 1fr;
-    }
-    .pillar-details-grid {
-      grid-template-columns: 1fr;
-    }
-    .process-grid {
+    .services-selector-grid {
       grid-template-columns: repeat(2, 1fr);
-    }
-    .models-grid {
-      grid-template-columns: 1fr;
     }
   }
 
   @media (max-width: 768px) {
-    .pillar-card {
-      padding: 24px 20px;
-      border-radius: 14px;
-    }
-    .pillar-card-header {
+    .panel-header {
       flex-direction: column;
       align-items: flex-start;
-      gap: 16px;
     }
-    .pillar-header-left {
-      gap: 14px;
-    }
-    .pillar-num {
-      font-size: 1.75rem;
-    }
-    .pillar-title {
-      font-size: 1.25rem;
-    }
-    .pillar-badge {
-      font-size: 0.68rem;
-    }
-    .pillar-lead {
-      font-size: 0.9375rem;
-      margin-bottom: 24px;
-    }
-    .pillar-metrics-strip {
-      grid-template-columns: 1fr;
-      gap: 14px;
-      padding: 16px 18px;
-    }
-    .contrast-box {
-      padding: 18px;
-    }
-    .process-grid {
+
+    .panel-steps-grid {
       grid-template-columns: 1fr;
     }
-    .process-card {
+
+    .details-inner-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .service-detail-panel {
       padding: 24px 20px;
-    }
-    .services-hero-section {
-      padding: 60px 0 40px;
-    }
-    .services-headline {
-      font-size: clamp(1.8rem, 5.5vw, 3rem);
-    }
-    .services-hero-sub {
-      font-size: 0.9375rem;
-    }
-    .model-card {
-      padding: 28px 24px;
-    }
-    .models-section {
-      padding: 64px 0;
-    }
-    .pillars-section {
-      padding: 56px 0;
-    }
-    .pillars-stack {
-      gap: 40px;
     }
   }
 
-  @media (max-width: 640px) {
-    .services-jump-nav {
-      display: flex;
-      flex-wrap: nowrap;
-      justify-content: flex-start;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-      margin: 0 -24px;
-      padding: 24px 24px 8px;
-      gap: 8px;
-    }
-    .services-jump-nav::-webkit-scrollbar {
-      display: none;
-    }
-    .jump-pill {
-      flex-shrink: 0;
-      padding: 6px 12px;
-      font-size: 0.75rem;
-    }
-    .services-hero-actions {
-      flex-direction: column;
-      align-items: stretch;
-      gap: 14px;
-      margin-bottom: 0;
-    }
-    .services-hero-actions .btn-lg {
-      width: 100%;
-      justify-content: center;
-    }
-    .services-hero-actions .btn-arrow {
-      justify-content: center;
-    }
-    .services-cta-strip {
-      padding: 64px 0;
-    }
-    .cta-strip-actions {
-      flex-direction: column;
-      align-items: stretch;
-    }
-    .cta-strip-actions .btn {
-      width: 100%;
-      justify-content: center;
-    }
-    .deliverables-list li {
-      font-size: 0.875rem;
-    }
-    .subsection-title {
-      font-size: 0.78rem;
-    }
-    .p-val {
-      font-size: 1.25rem;
-    }
-    .p-lbl {
-      font-size: 0.72rem;
+  @media (max-width: 540px) {
+    .services-selector-grid {
+      grid-template-columns: 1fr;
     }
   }
 </style>
