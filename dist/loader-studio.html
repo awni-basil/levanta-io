@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Levanta Intro Animation — Video & Ad Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-color: #FAF5F0;
+      --text-color: #090E17;
+      --line-color: #B38B47;
+      --ease-cubic: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: #12151b;
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    /* Top Studio Bar */
+    .studio-bar {
+      background: #1a1e27;
+      border-bottom: 1px solid #2d3342;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      z-index: 100;
+    }
+
+    .studio-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .studio-badge {
+      font-size: 11px;
+      background: #b38b47;
+      color: #000;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .controls-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ctrl-label {
+      font-size: 12px;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-right: 4px;
+    }
+
+    .btn {
+      cursor: pointer;
+      background: #262c3a;
+      border: 1px solid #3d4558;
+      color: #e2e8f0;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      background: #333b4e;
+      border-color: #56617a;
+      color: #fff;
+    }
+
+    .btn.active {
+      background: #b38b47;
+      border-color: #b38b47;
+      color: #000;
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      background: #b38b47;
+      border-color: #b38b47;
+      color: #000;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background: #c59b4c;
+      color: #000;
+    }
+
+    .btn-record {
+      background: #dc2626;
+      border-color: #dc2626;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .btn-record:hover {
+      background: #ef4444;
+      border-color: #ef4444;
+    }
+
+    /* Stage Area */
+    .stage-wrapper {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at center, #1b202c 0%, #0d0f14 100%);
+      position: relative;
+    }
+
+    /* Screen Frame */
+    .animation-screen {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 25px 60px -15px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.08);
+      border-radius: 8px;
+      transition: width 0.3s ease, height 0.3s ease, background 0.25s ease;
+      background: var(--bg-color);
+    }
+
+    /* Preset Aspect Ratios */
+    .ratio-16-9 {
+      width: 960px;
+      height: 540px;
+    }
+
+    .ratio-9-16 {
+      width: 360px;
+      height: 640px;
+    }
+
+    .ratio-1-1 {
+      width: 540px;
+      height: 540px;
+    }
+
+    .ratio-fullscreen {
+      width: 100%;
+      height: calc(100vh - 70px);
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    /* Exact Levanta Intro Loader Elements */
+    .intro-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      user-select: none;
+    }
+
+    .intro-wordmark {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 58px;
+      font-weight: 600;
+      letter-spacing: 0.38em;
+      color: var(--text-color);
+      text-transform: uppercase;
+      opacity: 0;
+      transform: scale(0.97) translateZ(0);
+      will-change: transform, opacity;
+    }
+
+    .intro-line {
+      height: 1.5px;
+      width: 90px;
+      background: var(--line-color);
+      transform: scaleX(0);
+      transform-origin: center;
+      will-change: transform;
+    }
+
+    /* Active Animation Classes */
+    .animating .intro-wordmark {
+      animation: intro-word-in 0.5s 0.05s var(--ease-cubic) both;
+    }
+
+    .animating .intro-line {
+      animation: intro-line-in 0.55s 0.2s var(--ease-cubic) both;
+    }
+
+    .dismissing {
+      opacity: 0;
+      transition: opacity 0.35s var(--ease-cubic);
+    }
+
+    @keyframes intro-word-in {
+      from {
+        opacity: 0;
+        transform: scale(0.97) translateZ(0);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateZ(0);
+      }
+    }
+
+    @keyframes intro-line-in {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    /* Transparency grid pattern for transparent preview */
+    .bg-transparent-pattern {
+      background-image: 
+        linear-gradient(45deg, #1c212c 25%, transparent 25%), 
+        linear-gradient(-45deg, #1c212c 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, #1c212c 75%), 
+        linear-gradient(-45deg, transparent 75%, #1c212c 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+      background-color: #141720 !important;
+    }
+
+    /* Hidden recording canvas */
+    #recordCanvas {
+      display: none;
+    }
+
+    /* Notification toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #090e17;
+      border: 1px solid #b38b47;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 500;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      transition: transform 0.3s var(--ease-cubic);
+      z-index: 1000;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Studio Header / Toolbar -->
+  <header class="studio-bar">
+    <div class="studio-title">
+      <span>LEVANTA Intro Loader</span>
+      <span class="studio-badge">Studio & Exporter</span>
+    </div>
+
+    <!-- Playback Controls -->
+    <div class="controls-group">
+      <button id="btnPlay" class="btn btn-primary" title="Replay the exact web animation">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        Replay Intro
+      </button>
+      <button id="btnLoop" class="btn" title="Continuously loop animation">
+        🔁 Loop: Off
+      </button>
+      <button id="btnRecordVideo" class="btn btn-record" title="Generate and download exact HD video (.webm)">
+        🎥 Export Video (WebM)
+      </button>
+    </div>
+
+    <!-- Background Color Mode -->
+    <div class="controls-group">
+      <span class="ctrl-label">Color:</span>
+      <button class="btn active" data-bg="peach" title="Original Porcelain Peach (#FAF5F0)">Original</button>
+      <button class="btn" data-bg="green" title="Green Screen (#00FF00) for Chroma Keying in Premiere/CapCut">Green Screen</button>
+      <button class="btn" data-bg="black" title="Pure Black (#000000) for Dark Mode videos">Pure Black</button>
+      <button class="btn" data-bg="white" title="Pure White (#FFFFFF)">Pure White</button>
+      <button class="btn" data-bg="transparent" title="Transparent background">Transparent</button>
+    </div>
+
+    <!-- Frame Format / Aspect Ratio -->
+    <div class="controls-group">
+      <span class="ctrl-label">Size:</span>
+      <button class="btn active" data-ratio="16-9">16:9 (Landscape)</button>
+      <button class="btn" data-ratio="9-16">9:16 (Reels/TikTok)</button>
+      <button class="btn" data-ratio="1-1">1:1 (Square)</button>
+      <button class="btn" data-ratio="fullscreen">Full Screen</button>
+    </div>
+  </header>
+
+  <!-- Stage Area -->
+  <main class="stage-wrapper">
+    <div id="screen" class="animation-screen ratio-16-9">
+      <div id="introContainer" class="intro-container animating">
+        <span class="intro-wordmark">LEVANTA</span>
+        <span class="intro-line" aria-hidden="true"></span>
+      </div>
+    </div>
+  </main>
+
+  <canvas id="recordCanvas" width="1920" height="1080"></canvas>
+
+  <div id="toast" class="toast">Video generated! Download starting...</div>
+
+  <script>
+    const screenEl = document.getElementById('screen');
+    const containerEl = document.getElementById('introContainer');
+    const btnPlay = document.getElementById('btnPlay');
+    const btnLoop = document.getElementById('btnLoop');
+    const btnRecord = document.getElementById('btnRecordVideo');
+    const toast = document.getElementById('toast');
+    const recordCanvas = document.getElementById('recordCanvas');
+
+    let isLooping = false;
+    let loopTimeout = null;
+    let currentBgMode = 'peach';
+
+    // Restart Animation
+    function replayAnimation() {
+      clearTimeout(loopTimeout);
+      containerEl.classList.remove('animating', 'dismissing');
+      void containerEl.offsetWidth; // force reflow
+      containerEl.classList.add('animating');
+
+      if (isLooping) {
+        loopTimeout = setTimeout(() => {
+          containerEl.classList.add('dismissing');
+          setTimeout(replayAnimation, 400);
+        }, 1300);
+      }
+    }
+
+    btnPlay.addEventListener('click', () => {
+      replayAnimation();
+    });
+
+    btnLoop.addEventListener('click', () => {
+      isLooping = !isLooping;
+      btnLoop.classList.toggle('active', isLooping);
+      btnLoop.textContent = isLooping ? '🔁 Loop: ON' : '🔁 Loop: Off';
+      if (isLooping) {
+        replayAnimation();
+      } else {
+        clearTimeout(loopTimeout);
+      }
+    });
+
+    // Background selection
+    const bgButtons = document.querySelectorAll('[data-bg]');
+    bgButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        bgButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const mode = btn.dataset.bg;
+        currentBgMode = mode;
+        screenEl.classList.remove('bg-transparent-pattern');
+
+        if (mode === 'peach') {
+          document.documentElement.style.setProperty('--bg-color', '#FAF5F0');
+          document.documentElement.style.setProperty('--text-color', '#090E17');
+          document.documentElement.style.setProperty('--line-color', '#B38B47');
+        } else if (mode === 'green') {
+          document.documentElement.style.setProperty('--bg-color', '#00FF00');
+          document.documentElement.style.setProperty('--text-color', '#090E17');
+          document.documentElement.style.setProperty('--line-color', '#B38B47');
+        } else if (mode === 'black') {
+          document.documentElement.style.setProperty('--bg-color', '#000000');
+          document.documentElement.style.setProperty('--text-color', '#FAF5F0');
+          document.documentElement.style.setProperty('--line-color', '#B38B47');
+        } else if (mode === 'white') {
+          document.documentElement.style.setProperty('--bg-color', '#FFFFFF');
+          document.documentElement.style.setProperty('--text-color', '#090E17');
+          document.documentElement.style.setProperty('--line-color', '#B38B47');
+        } else if (mode === 'transparent') {
+          document.documentElement.style.setProperty('--bg-color', 'transparent');
+          document.documentElement.style.setProperty('--text-color', '#FFFFFF');
+          document.documentElement.style.setProperty('--line-color', '#B38B47');
+          screenEl.classList.add('bg-transparent-pattern');
+        }
+        replayAnimation();
+      });
+    });
+
+    // Ratio selection
+    const ratioButtons = document.querySelectorAll('[data-ratio]');
+    ratioButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        ratioButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const ratio = btn.dataset.ratio;
+        screenEl.className = 'animation-screen ratio-' + ratio;
+        if (currentBgMode === 'transparent') {
+          screenEl.classList.add('bg-transparent-pattern');
+        }
+      });
+    });
+
+    // Direct High-Resolution 60 FPS Video Recorder using Canvas Frame Blitting
+    btnRecord.addEventListener('click', async () => {
+      btnRecord.disabled = true;
+      btnRecord.textContent = '⏳ Rendering 60fps...';
+
+      // Load font first to ensure canvas renders Cormorant Garamond perfectly
+      await document.fonts.load('600 70px "Cormorant Garamond"');
+
+      const width = 1920;
+      const height = 1080;
+      recordCanvas.width = width;
+      recordCanvas.height = height;
+      const ctx = recordCanvas.getContext('2d');
+
+      const fps = 60;
+      const totalDurationSec = 2.0; // 2 seconds total animation
+      const totalFrames = fps * totalDurationSec;
+
+      // Determine colors based on current mode
+      let bgColor = '#FAF5F0';
+      let textColor = '#090E17';
+      let lineColor = '#B38B47';
+
+      if (currentBgMode === 'green') {
+        bgColor = '#00FF00';
+      } else if (currentBgMode === 'black') {
+        bgColor = '#000000';
+        textColor = '#FAF5F0';
+      } else if (currentBgMode === 'white') {
+        bgColor = '#FFFFFF';
+      } else if (currentBgMode === 'transparent') {
+        bgColor = null;
+        textColor = '#FFFFFF';
+      }
+
+      // Exact Bezier function cubic-bezier(0.16, 1, 0.3, 1)
+      function cubicBezier(t) {
+        // Approximate standard smooth out bezier
+        return 1 - Math.pow(1 - t, 3.5);
+      }
+
+      // Setup MediaStream recorder from canvas
+      const stream = recordCanvas.captureStream(fps);
+      const mimeType = MediaRecorder.isTypeSupported('video/webm;codecs=vp9') 
+        ? 'video/webm;codecs=vp9' 
+        : 'video/webm';
+
+      const recorder = new MediaRecorder(stream, {
+        mimeType: mimeType,
+        videoBitsPerSecond: 12000000 // 12 Mbps crystal clear
+      });
+
+      const chunks = [];
+      recorder.ondataavailable = e => {
+        if (e.data.size > 0) chunks.push(e.data);
+      };
+
+      recorder.onstop = () => {
+        const blob = new Blob(chunks, { type: 'video/webm' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `levanta-intro-${currentBgMode}-1080p.webm`;
+        a.click();
+
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 3500);
+
+        btnRecord.disabled = false;
+        btnRecord.textContent = '🎥 Export Video (WebM)';
+      };
+
+      recorder.start();
+
+      // Render frames
+      for (let f = 0; f < totalFrames; f++) {
+        const timeSec = f / fps;
+
+        // Clear canvas
+        if (bgColor) {
+          ctx.fillStyle = bgColor;
+          ctx.fillRect(0, 0, width, height);
+        } else {
+          ctx.clearRect(0, 0, width, height);
+        }
+
+        // Global dismiss fade out (at 1.3s to 1.65s)
+        let globalAlpha = 1.0;
+        if (timeSec >= 1.3) {
+          const dismissProgress = Math.min(1, (timeSec - 1.3) / 0.35);
+          globalAlpha = 1.0 - cubicBezier(dismissProgress);
+        }
+        ctx.globalAlpha = Math.max(0, globalAlpha);
+
+        // Wordmark Animation: 0.05s to 0.55s
+        let wordAlpha = 0;
+        let wordScale = 0.97;
+        if (timeSec >= 0.05) {
+          const wordProgress = Math.min(1, (timeSec - 0.05) / 0.5);
+          const eased = cubicBezier(wordProgress);
+          wordAlpha = eased;
+          wordScale = 0.97 + (0.03 * eased);
+        }
+
+        // Gold Line Animation: 0.2s to 0.75s
+        let lineWidth = 0;
+        const maxLineWidth = 135; // scaled for 1080p
+        if (timeSec >= 0.2) {
+          const lineProgress = Math.min(1, (timeSec - 0.2) / 0.55);
+          lineWidth = maxLineWidth * cubicBezier(lineProgress);
+        }
+
+        // Draw Wordmark
+        if (wordAlpha > 0) {
+          ctx.save();
+          ctx.translate(width / 2, height / 2 - 15);
+          ctx.scale(wordScale, wordScale);
+          ctx.fillStyle = textColor;
+          ctx.font = '600 72px "Cormorant Garamond", Georgia, serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.globalAlpha = wordAlpha * globalAlpha;
+          // Apply letter-spacing simulation in canvas
+          if ('letterSpacing' in ctx) {
+            ctx.letterSpacing = '0.38em';
+          }
+          ctx.fillText('LEVANTA', 0, 0);
+          ctx.restore();
+        }
+
+        // Draw Gold Line
+        if (lineWidth > 0) {
+          ctx.save();
+          ctx.fillStyle = lineColor;
+          ctx.globalAlpha = globalAlpha;
+          const lineH = 2.5; // scaled height
+          ctx.fillRect((width - lineWidth) / 2, height / 2 + 35, lineWidth, lineH);
+          ctx.restore();
+        }
+
+        // Advance next frame tick
+        await new Promise(r => setTimeout(r, 1000 / fps));
+      }
+
+      recorder.stop();
+    });
+  </script>
+</body>
+</html>

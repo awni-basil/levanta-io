@@ -840,5 +840,21 @@ export const tr: TranslationDictionary = {
       desc: "Ne inşa ettiğinizi bize anlatın. Kıdemli bir mühendis gereksinimlerinizi inceleyerek 24 saat içinde mimari yol haritanızı göndersin.",
       btn: "Projenizi Başlatın"
     }
+  },
+  process: {
+    eyebrow: "Nasıl Çalışıyoruz",
+    title: "Tamamen Size Ait Yazılımlara 3 Adım",
+    subtitle: "Haftalık sprintlere dayalı net bir mühendislik süreci. İstediğiniz zaman tüm detaylara ulaşın, gizli maliyet yok.",
+    s1_title: "Kapsam ve Mimari Plan",
+    s1_desc: "Gereksinimlerinizi netleştirir, manuel iş yüklerini belirler ve sade bir dille teslim kilometre taşlarını çıkarırız.",
+    s1_cta: "Kapsam ve Takvimi Hesaplayın",
+    s2_title: "Özel Mühendislik ve Otomasyon",
+    s2_desc: "Operasyonlarınıza özel yüksek hızlı web platformları, mobil uygulamalar, otomasyon sistemleri ve yapay zeka geliştiririz.",
+    s2_cta: "Tüm Hizmetleri İnceleyin",
+    s3_title: "Canlıya Geçiş ve %100 Mülkiyet",
+    s3_desc: "Özel sunucularınıza canlıya alınır. Tüm kodlar, veri tabanları ve süreçler aylık kira olmadan tamamen size devredilir.",
+    s3_cta: "Vaka Analizlerini Görün",
+    cta_heading: "Aklınızda bir proje mi var?",
+    cta_sub: "24 saat içinde mimari yol haritanızı ve gerçekçi takviminizi alın."
   }
 };

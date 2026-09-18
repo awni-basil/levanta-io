@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Estimator from '../components/Estimator.astro';
 import ContactForm from '../components/ContactForm.astro';
 const phoneRaw = "905332570383";
 ---
@@ -31,7 +32,7 @@ const phoneRaw = "905332570383";
           <button type="button" class="btn btn-primary btn-lg js-magnetic" data-open-contact data-i18n="services_page.hero.cta_discuss">
             Start a Conversation
           </button>
-          <a href="/#estimator" class="btn-arrow">
+          <a href="#estimator" class="btn-arrow">
             <span data-i18n="services_page.hero.cta_calc">Calculate Timeline & Scope</span>
             <i class="arr" aria-hidden="true">→</i>
           </a>
@@ -45,6 +46,7 @@ const phoneRaw = "905332570383";
           <a href="#ai" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.ai">AI & WhatsApp Agents</span></a>
           <a href="#process" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.process">Engineering Process</span></a>
           <a href="#models" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.models">Engagement Models</span></a>
+          <a href="#estimator" class="jump-pill"><span class="jp-dot"></span><span data-i18n="nav.estimator">Estimator</span></a>
           <a href="#faq" class="jump-pill"><span class="jp-dot"></span><span data-i18n="services_page.nav_pills.faq">FAQ</span></a>
         </nav>
       </div>
@@ -507,6 +509,8 @@ const phoneRaw = "905332570383";
       </div>
     </section>
 
+    <!-- ESTIMATOR COMPONENT (MOVED FROM HOME FOR CLEAN STREAMLINED EXPERIENCE) -->
+    <Estimator />
 
     <!-- SERVICES FAQ ACCORDION ───────────────────────────────────────── -->
     <section class="content-section services-faq-section" id="faq" aria-labelledby="faq-title">

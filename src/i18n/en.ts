@@ -840,5 +840,21 @@ export const en: TranslationDictionary = {
       desc: "Tell us what you're building. A senior engineer will review your scope and send a technical roadmap within 24 hours.",
       btn: "Start Your Project"
     }
+  },
+  process: {
+    eyebrow: "How We Work",
+    title: "Three Steps to Software You Truly Own",
+    subtitle: "A clear, sprint-based engineering journey. Reach every technical detail when you want it, with zero hidden locks.",
+    s1_title: "Scope & Architecture",
+    s1_desc: "We map your exact requirements, identify operational bottlenecks, and outline clear delivery milestones in plain language.",
+    s1_cta: "Estimate Timeline & Scope",
+    s2_title: "Custom Engineering",
+    s2_desc: "We engineer high-speed web platforms, mobile apps, business automation, or WhatsApp AI assistants tailored to your operations.",
+    s2_cta: "Explore All Capabilities",
+    s3_title: "Launch & 100% Ownership",
+    s3_desc: "Tested and deployed to your private infrastructure. Every single file, database, and workflow belongs to you with zero monthly rent.",
+    s3_cta: "View Production Case Studies",
+    cta_heading: "Have a project in mind?",
+    cta_sub: "Get an architectural roadmap and realistic timeline within 24 hours."
   }
 };
