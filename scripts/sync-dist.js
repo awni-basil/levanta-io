@@ -19,6 +19,9 @@ for (const item of itemsToSync) {
   const src = path.join(distDir, item);
   const dest = path.join(rootDir, item);
   if (fs.existsSync(src)) {
+    if (fs.existsSync(dest) && fs.statSync(dest).isDirectory()) {
+      fs.rmSync(dest, { recursive: true, force: true });
+    }
     fs.cpSync(src, dest, { recursive: true, force: true });
     console.log(`[sync-dist] Synced ${item} to root`);
   }

@@ -157,68 +157,11 @@ input, select, textarea { font: inherit; color: inherit; }
 }
 
 /* ════════════════════════════════════════════════════════════════
-   4. CUSTOM CURSOR
+   4. CURSOR — NATIVE OS DEFAULT
    ════════════════════════════════════════════════════════════════ */
-.cursor-dot {
-  width: 5px;
-  height: 5px;
-  background: var(--gold);
-  border-radius: 50%;
-  position: fixed;
-  top: 0; left: 0;
-  z-index: 99997;
-  pointer-events: none;
-  opacity: 0;
-  will-change: transform;
-  transform: translate(-50%, -50%);
-  transition: width var(--fast) var(--ease), height var(--fast) var(--ease), background var(--fast) var(--ease), opacity 0.2s ease;
-  mix-blend-mode: difference;
-}
+.cursor-dot,
 .cursor-ring {
-  width: 38px;
-  height: 38px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 50%;
-  position: fixed;
-  top: 0; left: 0;
-  z-index: 99996;
-  pointer-events: none;
-  opacity: 0;
-  will-change: transform;
-  transform: translate(-50%, -50%);
-  transition:
-    width 0.25s var(--ease),
-    height 0.25s var(--ease),
-    border-color 0.25s var(--ease),
-    opacity 0.25s var(--ease);
-}
-
-/* States */
-body.cursor-hover .cursor-dot  { width: 8px; height: 8px; background: #FFFFFF; }
-body.cursor-hover .cursor-ring { width: 56px; height: 56px; border-color: rgba(255, 255, 255, 0.5); }
-body.cursor-press .cursor-dot  { width: 3px; height: 3px; }
-body.cursor-press .cursor-ring { width: 26px; height: 26px; border-color: rgba(255, 255, 255, 0.4); }
-
-/* Only hide native OS cursor when custom cursor engine is confirmed active */
-@media (hover: hover) and (pointer: fine) {
-  html.has-custom-cursor,
-  html.has-custom-cursor body,
-  html.has-custom-cursor button,
-  html.has-custom-cursor a,
-  html.has-custom-cursor input,
-  html.has-custom-cursor select,
-  html.has-custom-cursor textarea,
-  html.has-custom-cursor .btn,
-  html.has-custom-cursor .btn-arrow,
-  html.has-custom-cursor .lang-btn,
-  html.has-custom-cursor [role="button"] {
-    cursor: none !important;
-  }
-}
-
-/* Hide cursor elements on touch devices */
-@media (hover: none) {
-  .cursor-dot, .cursor-ring { display: none !important; }
+  display: none !important;
 }
 
 /* ════════════════════════════════════════════════════════════════

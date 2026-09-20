@@ -7,7 +7,6 @@ import { I18nRouter } from './i18n-router';
 import { SecurityManager } from './security';
 import { TelemetryObserver } from './telemetry';
 import { PrivacyManager } from './analytics';
-import { initCustomCursor } from './cursor';
 import type { TranslationDictionary } from '../types/i18n';
 
 const FORM_ENDPOINT: string | null = null; // e.g. 'https://formspree.io/f/YOUR_FORM_ID'
@@ -28,9 +27,6 @@ export function initApp(): void {
     intro.addEventListener('click', dismissIntro, { passive: true });
     intro.addEventListener('touchstart', dismissIntro, { passive: true });
   }
-
-  // Custom Cursor
-  initCustomCursor();
 
   // Scroll Reveal Fallback (Firefox / browsers without animation-timeline)
   if (!('CSS' in window) || !CSS.supports('(animation-timeline: view()) and (animation-range: entry)')) {
