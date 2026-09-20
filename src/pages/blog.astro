@@ -66,12 +66,16 @@ import ContactForm from '../components/ContactForm.astro';
 
         <!-- Featured Article Card (Top Editorial Highlight) -->
         <article class="featured-blog-card reveal" data-category="arch" id="article-a1">
-          <div class="featured-card-badge-row">
-            <span class="card-badge featured-badge" data-i18n="blog_page.featured_badge">Featured Insight</span>
-            <span class="card-badge category-tag" data-i18n="blog_page.articles.a1.tag">Architecture &amp; Web</span>
+          <div class="featured-blog-media">
+            <div class="featured-blog-img-wrap">
+              <img src="/assets/images/blog/a1_custom_architecture.jpg" alt="Why Off-the-Shelf Platforms Eventually Work Against Growing Businesses" class="featured-blog-img" loading="lazy" />
+              <span class="card-badge featured-badge" data-i18n="blog_page.featured_badge">Featured Insight</span>
+            </div>
           </div>
           <div class="featured-blog-content">
             <div class="card-meta-row">
+              <span class="card-badge category-tag" data-i18n="blog_page.articles.a1.tag">Architecture &amp; Web</span>
+              <span class="meta-dot">·</span>
               <span class="meta-date">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
                 <span data-i18n="blog_page.articles.a1.date">September 2026</span>
@@ -112,16 +116,17 @@ import ContactForm from '../components/ContactForm.astro';
 
           <!-- Card 2: Business Automation -->
           <article class="blog-card reveal" data-category="auto" id="article-a2">
-            <div class="card-header-bar">
+            <div class="card-img-box">
+              <img src="/assets/images/blog/a2_autonomous_workflows.jpg" alt="How Middle East Businesses Reclaim 20 to 40 Hours Every Week with Autonomous Workflows" class="card-thumb" loading="lazy" />
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a2.tag">Business Automation</span>
+            </div>
+
+            <div class="card-body">
               <div class="card-meta-row">
                 <span class="meta-date" data-i18n="blog_page.articles.a2.date">August 2026</span>
                 <span class="meta-dot">·</span>
                 <span class="meta-read" data-i18n="blog_page.articles.a2.read_time">4 min read</span>
               </div>
-            </div>
-
-            <div class="card-body">
               <h3 class="card-title" data-i18n="blog_page.articles.a2.title">
                 How Middle East Businesses Reclaim 20 to 40 Hours Every Week with Autonomous Workflows
               </h3>
@@ -147,16 +152,17 @@ import ContactForm from '../components/ContactForm.astro';
 
           <!-- Card 3: AI Concierges vs Old Chatbots -->
           <article class="blog-card reveal" data-category="ai" id="article-a3">
-            <div class="card-header-bar">
+            <div class="card-img-box">
+              <img src="/assets/images/blog/a3_ai_concierge.jpg" alt="Real AI Concierges vs. Scripted Chatbots: What Actually Drives Revenue" class="card-thumb" loading="lazy" />
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a3.tag">AI Systems</span>
+            </div>
+
+            <div class="card-body">
               <div class="card-meta-row">
                 <span class="meta-date" data-i18n="blog_page.articles.a3.date">August 2026</span>
                 <span class="meta-dot">·</span>
                 <span class="meta-read" data-i18n="blog_page.articles.a3.read_time">4 min read</span>
               </div>
-            </div>
-
-            <div class="card-body">
               <h3 class="card-title" data-i18n="blog_page.articles.a3.title">
                 Real AI Concierges vs. Scripted Chatbots: What Actually Drives Revenue
               </h3>
@@ -182,16 +188,17 @@ import ContactForm from '../components/ContactForm.astro';
 
           <!-- Card 4: Mobile Engineering -->
           <article class="blog-card reveal" data-category="mobile" id="article-a4">
-            <div class="card-header-bar">
+            <div class="card-img-box">
+              <img src="/assets/images/blog/a4_mobile_performance.jpg" alt="Native Performance vs. Hybrid Bloat: Engineering Mobile Apps for the GCC & Turkey" class="card-thumb" loading="lazy" />
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a4.tag">Mobile Engineering</span>
+            </div>
+
+            <div class="card-body">
               <div class="card-meta-row">
                 <span class="meta-date" data-i18n="blog_page.articles.a4.date">July 2026</span>
                 <span class="meta-dot">·</span>
                 <span class="meta-read" data-i18n="blog_page.articles.a4.read_time">5 min read</span>
               </div>
-            </div>
-
-            <div class="card-body">
               <h3 class="card-title" data-i18n="blog_page.articles.a4.title">
                 Native Performance vs. Hybrid Bloat: Engineering Mobile Apps for the GCC &amp; Turkey
               </h3>
@@ -217,16 +224,17 @@ import ContactForm from '../components/ContactForm.astro';
 
           <!-- Card 5: Cloud Security & Data Sovereignty -->
           <article class="blog-card reveal" data-category="arch" id="article-a5">
-            <div class="card-header-bar">
+            <div class="card-img-box">
+              <img src="/assets/images/blog/a5_data_sovereignty.jpg" alt="Data Sovereignty & Privacy: Navigating PDPL, KVKK, and DIFC Regulations" class="card-thumb" loading="lazy" />
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a5.tag">Security &amp; Cloud</span>
+            </div>
+
+            <div class="card-body">
               <div class="card-meta-row">
                 <span class="meta-date" data-i18n="blog_page.articles.a5.date">June 2026</span>
                 <span class="meta-dot">·</span>
                 <span class="meta-read" data-i18n="blog_page.articles.a5.read_time">4 min read</span>
               </div>
-            </div>
-
-            <div class="card-body">
               <h3 class="card-title" data-i18n="blog_page.articles.a5.title">
                 Data Sovereignty &amp; Privacy: Navigating PDPL, KVKK, and DIFC Regulations
               </h3>
@@ -252,16 +260,17 @@ import ContactForm from '../components/ContactForm.astro';
 
           <!-- Card 6: Executive Software Economics -->
           <article class="blog-card reveal" data-category="strategy" id="article-a6">
-            <div class="card-header-bar">
+            <div class="card-img-box">
+              <img src="/assets/images/blog/a6_software_economics.jpg" alt="The Real Economics of Software: SaaS Rental vs. Owning Your Core Digital Assets" class="card-thumb" loading="lazy" />
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a6.tag">Executive Strategy</span>
+            </div>
+
+            <div class="card-body">
               <div class="card-meta-row">
                 <span class="meta-date" data-i18n="blog_page.articles.a6.date">May 2026</span>
                 <span class="meta-dot">·</span>
                 <span class="meta-read" data-i18n="blog_page.articles.a6.read_time">6 min read</span>
               </div>
-            </div>
-
-            <div class="card-body">
               <h3 class="card-title" data-i18n="blog_page.articles.a6.title">
                 The Real Economics of Software: SaaS Rental vs. Owning Your Core Digital Assets
               </h3>
@@ -300,6 +309,9 @@ import ContactForm from '../components/ContactForm.astro';
         </button>
 
         <div class="article-modal-scroll">
+          <div class="modal-article-img-box">
+            <img id="modal-article-img" src="/assets/images/blog/a1_custom_architecture.jpg" alt="Article Cover" class="modal-article-img" />
+          </div>
           <div class="article-modal-meta">
             <span class="card-badge category-tag" id="modal-article-tag">Architecture &amp; Web</span>
             <span class="meta-dot">·</span>
@@ -519,12 +531,15 @@ import ContactForm from '../components/ContactForm.astro';
 
   /* Featured Blog Card */
   .featured-blog-card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 48px;
     background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 20px;
-    padding: 40px 48px;
+    overflow: hidden;
     margin-bottom: 48px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.04);
     position: relative;
     transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
   }
@@ -532,6 +547,41 @@ import ContactForm from '../components/ContactForm.astro';
   .featured-blog-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.07);
+  }
+
+  .featured-blog-media {
+    position: relative;
+    background: #000;
+  }
+
+  .featured-blog-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+  }
+
+  .featured-blog-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+
+  .featured-blog-card:hover .featured-blog-img {
+    transform: scale(1.03);
+  }
+
+  .featured-blog-content {
+    padding: 40px 44px 40px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  html[dir="rtl"] .featured-blog-content {
+    padding: 40px 0 40px 44px;
   }
 
   .featured-card-badge-row {
@@ -554,8 +604,18 @@ import ContactForm from '../components/ContactForm.astro';
   }
 
   .featured-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
     background: var(--gold);
     color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 2;
+  }
+
+  html[dir="rtl"] .featured-badge {
+    left: auto;
+    right: 20px;
   }
 
   .category-tag {
@@ -675,7 +735,7 @@ import ContactForm from '../components/ContactForm.astro';
     background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 16px;
-    padding: 28px;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -689,6 +749,43 @@ import ContactForm from '../components/ContactForm.astro';
     border-color: rgba(179, 139, 71, 0.4);
   }
 
+  .blog-card .card-img-box {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: #000;
+    overflow: hidden;
+  }
+
+  .blog-card .card-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+
+  .blog-card:hover .card-thumb {
+    transform: scale(1.04);
+  }
+
+  .blog-card .card-img-box .category-tag {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: rgba(0, 0, 0, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    z-index: 1;
+  }
+
+  html[dir="rtl"] .blog-card .card-img-box .category-tag {
+    left: auto;
+    right: 16px;
+  }
+
   .card-header-bar {
     display: flex;
     align-items: center;
@@ -699,7 +796,10 @@ import ContactForm from '../components/ContactForm.astro';
   }
 
   .card-body {
+    padding: 24px;
     flex-grow: 1;
+    display: flex;
+    flex-direction: column;
   }
 
   .card-title {
@@ -716,6 +816,7 @@ import ContactForm from '../components/ContactForm.astro';
     color: var(--text-2);
     line-height: 1.65;
     margin-bottom: 16px;
+    flex-grow: 1;
   }
 
   .card-footer {
@@ -836,6 +937,22 @@ import ContactForm from '../components/ContactForm.astro';
     overscroll-behavior: contain;
   }
 
+  .modal-article-img-box {
+    width: 100%;
+    height: 280px;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 24px;
+    background: #000;
+  }
+
+  .modal-article-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
   .article-modal-meta {
     display: flex;
     align-items: center;
@@ -938,6 +1055,25 @@ import ContactForm from '../components/ContactForm.astro';
   }
 
   /* Responsive Adjustments */
+  @media (max-width: 900px) {
+    .featured-blog-card {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    .featured-blog-img-wrap {
+      min-height: 240px;
+    }
+    .featured-blog-content {
+      padding: 32px 24px;
+    }
+    html[dir="rtl"] .featured-blog-content {
+      padding: 32px 24px;
+    }
+    .modal-article-img-box {
+      height: 200px;
+    }
+  }
+
   @media (max-width: 768px) {
     .blog-hero-section {
       padding: 110px 0 40px;
@@ -948,7 +1084,7 @@ import ContactForm from '../components/ContactForm.astro';
       padding: 20px;
     }
     .featured-blog-card {
-      padding: 24px 20px;
+      padding: 0;
     }
     .blog-cards-grid {
       grid-template-columns: 1fr;
@@ -964,6 +1100,16 @@ import ContactForm from '../components/ContactForm.astro';
 
 <script>
   import { I18nRouter } from '../scripts/i18n-router';
+
+  // Article Cover Images Mapping
+  const articleImages: Record<string, string> = {
+    a1: '/assets/images/blog/a1_custom_architecture.jpg',
+    a2: '/assets/images/blog/a2_autonomous_workflows.jpg',
+    a3: '/assets/images/blog/a3_ai_concierge.jpg',
+    a4: '/assets/images/blog/a4_mobile_performance.jpg',
+    a5: '/assets/images/blog/a5_data_sovereignty.jpg',
+    a6: '/assets/images/blog/a6_software_economics.jpg',
+  };
 
   // Category Filtering Logic
   const filterBtns = document.querySelectorAll<HTMLElement>('.filter-btn');
@@ -993,6 +1139,7 @@ import ContactForm from '../components/ContactForm.astro';
   const modalDismissBtn = document.getElementById('modal-dismiss-btn');
   const modalContactCta = document.getElementById('modal-contact-cta');
 
+  const modalImg = document.getElementById('modal-article-img') as HTMLImageElement | null;
   const modalTag = document.getElementById('modal-article-tag');
   const modalDate = document.getElementById('modal-article-date');
   const modalRead = document.getElementById('modal-article-read');
@@ -1006,11 +1153,17 @@ import ContactForm from '../components/ContactForm.astro';
   function openArticleModal(articleId: string) {
     if (!modal) return;
 
+    // Set article cover image
+    if (modalImg && articleImages[articleId]) {
+      modalImg.src = articleImages[articleId];
+    }
+
     // Fetch translated article details from current i18n router
     const router = I18nRouter.getInstance();
     const articleData = router.resolveKey(`blog_page.articles.${articleId}`);
 
     if (articleData) {
+      if (modalImg) modalImg.alt = articleData.title || '';
       if (modalTag) modalTag.textContent = articleData.tag || '';
       if (modalDate) modalDate.textContent = articleData.date || '';
       if (modalRead) modalRead.textContent = articleData.read_time || '';
