@@ -68,7 +68,18 @@ import ContactForm from '../components/ContactForm.astro';
         <article class="featured-blog-card reveal" data-category="arch" id="article-a1">
           <div class="featured-blog-media">
             <div class="featured-blog-img-wrap">
-              <img src="/assets/images/blog/a1_custom_architecture.jpg" alt="Why Off-the-Shelf Platforms Eventually Work Against Growing Businesses" class="featured-blog-img" loading="lazy" />
+              <picture>
+                <source srcset="/assets/images/blog/a1_custom_architecture.webp" type="image/webp" />
+                <img
+                  src="/assets/images/blog/a1_custom_architecture.jpg"
+                  alt="Why Off-the-Shelf Platforms Eventually Work Against Growing Businesses"
+                  class="featured-blog-img"
+                  width="960"
+                  height="540"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </picture>
               <span class="card-badge featured-badge" data-i18n="blog_page.featured_badge">Featured Insight</span>
             </div>
           </div>
@@ -117,7 +128,18 @@ import ContactForm from '../components/ContactForm.astro';
           <!-- Card 2: Business Automation -->
           <article class="blog-card reveal" data-category="auto" id="article-a2">
             <div class="card-img-box">
-              <img src="/assets/images/blog/a2_autonomous_workflows.jpg" alt="How Middle East Businesses Reclaim 20 to 40 Hours Every Week with Autonomous Workflows" class="card-thumb" loading="lazy" />
+              <picture>
+                <source srcset="/assets/images/blog/a2_autonomous_workflows.webp" type="image/webp" />
+                <img
+                  src="/assets/images/blog/a2_autonomous_workflows.jpg"
+                  alt="How Middle East Businesses Reclaim 20 to 40 Hours Every Week with Autonomous Workflows"
+                  class="card-thumb"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a2.tag">Business Automation</span>
             </div>
 
@@ -153,7 +175,18 @@ import ContactForm from '../components/ContactForm.astro';
           <!-- Card 3: AI Concierges vs Old Chatbots -->
           <article class="blog-card reveal" data-category="ai" id="article-a3">
             <div class="card-img-box">
-              <img src="/assets/images/blog/a3_ai_concierge.jpg" alt="Real AI Concierges vs. Scripted Chatbots: What Actually Drives Revenue" class="card-thumb" loading="lazy" />
+              <picture>
+                <source srcset="/assets/images/blog/a3_ai_concierge.webp" type="image/webp" />
+                <img
+                  src="/assets/images/blog/a3_ai_concierge.jpg"
+                  alt="Real AI Concierges vs. Scripted Chatbots: What Actually Drives Revenue"
+                  class="card-thumb"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a3.tag">AI Systems</span>
             </div>
 
@@ -189,7 +222,18 @@ import ContactForm from '../components/ContactForm.astro';
           <!-- Card 4: Mobile Engineering -->
           <article class="blog-card reveal" data-category="mobile" id="article-a4">
             <div class="card-img-box">
-              <img src="/assets/images/blog/a4_mobile_performance.jpg" alt="Native Performance vs. Hybrid Bloat: Engineering Mobile Apps for the GCC & Turkey" class="card-thumb" loading="lazy" />
+              <picture>
+                <source srcset="/assets/images/blog/a4_mobile_performance.webp" type="image/webp" />
+                <img
+                  src="/assets/images/blog/a4_mobile_performance.jpg"
+                  alt="Native Performance vs. Hybrid Bloat: Engineering Mobile Apps for the GCC & Turkey"
+                  class="card-thumb"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a4.tag">Mobile Engineering</span>
             </div>
 
@@ -225,7 +269,18 @@ import ContactForm from '../components/ContactForm.astro';
           <!-- Card 5: Cloud Security & Data Sovereignty -->
           <article class="blog-card reveal" data-category="arch" id="article-a5">
             <div class="card-img-box">
-              <img src="/assets/images/blog/a5_data_sovereignty.jpg" alt="Data Sovereignty & Privacy: Navigating PDPL, KVKK, and DIFC Regulations" class="card-thumb" loading="lazy" />
+              <picture>
+                <source srcset="/assets/images/blog/a5_data_sovereignty.webp" type="image/webp" />
+                <img
+                  src="/assets/images/blog/a5_data_sovereignty.jpg"
+                  alt="Data Sovereignty & Privacy: Navigating PDPL, KVKK, and DIFC Regulations"
+                  class="card-thumb"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a5.tag">Security &amp; Cloud</span>
             </div>
 
@@ -261,7 +316,18 @@ import ContactForm from '../components/ContactForm.astro';
           <!-- Card 6: Executive Software Economics -->
           <article class="blog-card reveal" data-category="strategy" id="article-a6">
             <div class="card-img-box">
-              <img src="/assets/images/blog/a6_software_economics.jpg" alt="The Real Economics of Software: SaaS Rental vs. Owning Your Core Digital Assets" class="card-thumb" loading="lazy" />
+              <picture>
+                <source srcset="/assets/images/blog/a6_software_economics.webp" type="image/webp" />
+                <img
+                  src="/assets/images/blog/a6_software_economics.jpg"
+                  alt="The Real Economics of Software: SaaS Rental vs. Owning Your Core Digital Assets"
+                  class="card-thumb"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
               <span class="card-badge category-tag" data-i18n="blog_page.articles.a6.tag">Executive Strategy</span>
             </div>
 
@@ -310,7 +376,10 @@ import ContactForm from '../components/ContactForm.astro';
 
         <div class="article-modal-scroll">
           <div class="modal-article-img-box">
-            <img id="modal-article-img" src="/assets/images/blog/a1_custom_architecture.jpg" alt="Article Cover" class="modal-article-img" />
+            <picture id="modal-article-picture">
+              <source id="modal-article-source" srcset="/assets/images/blog/a1_custom_architecture.webp" type="image/webp" />
+              <img id="modal-article-img" src="/assets/images/blog/a1_custom_architecture.jpg" alt="Article Cover" class="modal-article-img" width="960" height="540" loading="lazy" decoding="async" />
+            </picture>
           </div>
           <div class="article-modal-meta">
             <span class="card-badge category-tag" id="modal-article-tag">Architecture &amp; Web</span>
@@ -567,6 +636,14 @@ import ContactForm from '../components/ContactForm.astro';
     object-fit: cover;
     display: block;
     transition: transform 0.4s ease;
+  }
+
+  .featured-blog-img-wrap picture,
+  .blog-card .card-img-box picture,
+  .modal-article-img-box picture {
+    display: block;
+    width: 100%;
+    height: 100%;
   }
 
   .featured-blog-card:hover .featured-blog-img {
@@ -1139,6 +1216,7 @@ import ContactForm from '../components/ContactForm.astro';
   const modalDismissBtn = document.getElementById('modal-dismiss-btn');
   const modalContactCta = document.getElementById('modal-contact-cta');
 
+  const modalSource = document.getElementById('modal-article-source') as HTMLSourceElement | null;
   const modalImg = document.getElementById('modal-article-img') as HTMLImageElement | null;
   const modalTag = document.getElementById('modal-article-tag');
   const modalDate = document.getElementById('modal-article-date');
@@ -1153,9 +1231,14 @@ import ContactForm from '../components/ContactForm.astro';
   function openArticleModal(articleId: string) {
     if (!modal) return;
 
-    // Set article cover image
-    if (modalImg && articleImages[articleId]) {
-      modalImg.src = articleImages[articleId];
+    // Set article cover image (WebP + JPG fallback)
+    const jpgPath = articleImages[articleId];
+    const webpPath = jpgPath?.replace('.jpg', '.webp');
+    if (modalSource && webpPath) {
+      modalSource.srcset = webpPath;
+    }
+    if (modalImg && jpgPath) {
+      modalImg.src = jpgPath;
     }
 
     // Fetch translated article details from current i18n router

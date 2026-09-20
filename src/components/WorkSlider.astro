@@ -28,7 +28,18 @@
     <article class="featured-case-card reveal" data-category="web">
       <div class="featured-media-col">
         <div class="featured-image-wrap">
-          <img src="/assets/images/cases/c1_retail_istanbul.jpg" alt="Istanbul E-Commerce Platform" class="featured-card-img" loading="lazy" />
+          <picture>
+            <source srcset="/assets/images/cases/c1_retail_istanbul.webp" type="image/webp" />
+            <img
+              src="/assets/images/cases/c1_retail_istanbul.jpg"
+              alt="Istanbul E-Commerce Platform"
+              class="featured-card-img"
+              width="960"
+              height="540"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
           <span class="card-badge featured-badge" data-i18n="work.featured_badge">Featured Story</span>
         </div>
       </div>
@@ -72,7 +83,18 @@
       <!-- Card 1: Real Estate Automation -->
       <article class="project-card reveal" data-category="automation">
         <div class="card-img-box">
-          <img src="/assets/images/cases/c2_riyadh_estate.jpg" alt="Riyadh Real Estate Automation" class="card-thumb" loading="lazy" />
+          <picture>
+            <source srcset="/assets/images/cases/c2_riyadh_estate.webp" type="image/webp" />
+            <img
+              src="/assets/images/cases/c2_riyadh_estate.jpg"
+              alt="Riyadh Real Estate Automation"
+              class="card-thumb"
+              width="960"
+              height="540"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
           <span class="card-badge" data-i18n="work.c2.badge">Automation</span>
         </div>
         <div class="card-body">
@@ -100,7 +122,18 @@
       <!-- Card 2: Healthcare WhatsApp AI -->
       <article class="project-card reveal" data-category="ai">
         <div class="card-img-box">
-          <img src="/assets/images/cases/c3_amman_clinic.jpg" alt="Amman Healthcare WhatsApp AI" class="card-thumb" loading="lazy" />
+          <picture>
+            <source srcset="/assets/images/cases/c3_amman_clinic.webp" type="image/webp" />
+            <img
+              src="/assets/images/cases/c3_amman_clinic.jpg"
+              alt="Amman Healthcare WhatsApp AI"
+              class="card-thumb"
+              width="960"
+              height="540"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
           <span class="card-badge badge-ai" data-i18n="work.c3.badge">AI Assistant</span>
         </div>
         <div class="card-body">
@@ -128,7 +161,18 @@
       <!-- Card 3: Cross-Border Logistics Fleet Dispatcher -->
       <article class="project-card reveal" data-category="web">
         <div class="card-img-box">
-          <img src="/assets/images/cases/c4_bosphorus_logistics.jpg" alt="Logistics Fleet Dispatcher" class="card-thumb" loading="lazy" />
+          <picture>
+            <source srcset="/assets/images/cases/c4_bosphorus_logistics.webp" type="image/webp" />
+            <img
+              src="/assets/images/cases/c4_bosphorus_logistics.jpg"
+              alt="Logistics Fleet Dispatcher"
+              class="card-thumb"
+              width="960"
+              height="540"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
           <span class="card-badge" data-i18n="work.c4.badge">Web Platform</span>
         </div>
         <div class="card-body">
@@ -156,7 +200,18 @@
       <!-- Card 4: Mobile Wholesale Ordering App -->
       <article class="project-card reveal" data-category="mobile">
         <div class="card-img-box">
-          <img src="/assets/images/cases/c5_wholesale_food.jpg" alt="Wholesale Mobile Ordering" class="card-thumb" loading="lazy" />
+          <picture>
+            <source srcset="/assets/images/cases/c5_wholesale_food.webp" type="image/webp" />
+            <img
+              src="/assets/images/cases/c5_wholesale_food.jpg"
+              alt="Wholesale Mobile Ordering"
+              class="card-thumb"
+              width="960"
+              height="540"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
           <span class="card-badge badge-mobile" data-i18n="work.c6.badge">Mobile App</span>
         </div>
         <div class="card-body">
@@ -184,7 +239,18 @@
       <!-- Card 5: FinTech & Private Wealth Portal -->
       <article class="project-card reveal" data-category="web">
         <div class="card-img-box">
-          <img src="/assets/images/cases/c6_dubai_wealth.jpg" alt="Dubai Wealth Portal" class="card-thumb" loading="lazy" />
+          <picture>
+            <source srcset="/assets/images/cases/c6_dubai_wealth.webp" type="image/webp" />
+            <img
+              src="/assets/images/cases/c6_dubai_wealth.jpg"
+              alt="Dubai Wealth Portal"
+              class="card-thumb"
+              width="960"
+              height="540"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
           <span class="card-badge" data-i18n="work.c5.badge">Web Platform</span>
         </div>
         <div class="card-body">
@@ -212,7 +278,18 @@
       <!-- Card 6: Multi-Entity Electronic Billing -->
       <article class="project-card reveal" data-category="automation">
         <div class="card-img-box">
-          <img src="/assets/images/cases/c7_vat_billing.jpg" alt="Multi-Entity Electronic Invoicing" class="card-thumb" loading="lazy" />
+          <picture>
+            <source srcset="/assets/images/cases/c7_vat_billing.webp" type="image/webp" />
+            <img
+              src="/assets/images/cases/c7_vat_billing.jpg"
+              alt="Multi-Entity Electronic Invoicing"
+              class="card-thumb"
+              width="960"
+              height="540"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
           <span class="card-badge" data-i18n="work.c7.badge">Automation</span>
         </div>
         <div class="card-body">
@@ -368,6 +445,13 @@
     width: 100%;
     height: 100%;
     min-height: 340px;
+  }
+
+  .featured-image-wrap picture,
+  .card-img-box picture {
+    display: block;
+    width: 100%;
+    height: 100%;
   }
 
   .featured-card-img {
