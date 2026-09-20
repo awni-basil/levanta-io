@@ -13,12 +13,21 @@ const SUPPORTED_LANGUAGES: SupportedLanguage[] = ['en', 'ar', 'tr'];
 const DEFAULT_LANGUAGE: SupportedLanguage = 'en';
 
 export class I18nRouter {
+  public static instance: I18nRouter | null = null;
   public currentLang: SupportedLanguage;
   public dict: TranslationDictionary;
+
+  public static getInstance(): I18nRouter {
+    if (!I18nRouter.instance) {
+      I18nRouter.instance = new I18nRouter();
+    }
+    return I18nRouter.instance;
+  }
 
   constructor() {
     this.currentLang = this.detectLocale();
     this.dict = DICTIONARIES[this.currentLang] || DICTIONARIES[DEFAULT_LANGUAGE];
+    I18nRouter.instance = this;
   }
 
   detectLocale(): SupportedLanguage {
@@ -103,6 +112,10 @@ export class I18nRouter {
       pageMeta = this.dict.about_meta;
     } else if (pathname.includes('services') && this.dict.services_meta) {
       pageMeta = this.dict.services_meta;
+    } else if (pathname.includes('projects') && this.dict.projects_meta) {
+      pageMeta = this.dict.projects_meta;
+    } else if (pathname.includes('blog') && this.dict.blog_meta) {
+      pageMeta = this.dict.blog_meta;
     }
 
     if (pageMeta) {

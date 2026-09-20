@@ -9,10 +9,19 @@ export const tr: TranslationDictionary = {
     title: "Hizmetlerimiz — Özel Yazılım, Mobil Uygulama & Yapay Zeka | Levanta",
     description: "Levanta'nın mühendislik yeteneklerini keşfedin: özel web platformları, yerel iOS/Android mobil uygulamaları, n8n iş akışı otomasyonu ve kurumsal WhatsApp yapay zeka ajanları. %100 kod mülkiyeti."
   },
+  projects_meta: {
+    title: "Projeler ve Vaka Analizleri — Özel Yazılım & Yapay Zeka | Levanta",
+    description: "İstanbul, Amman, Riyad ve Dubai'de şirketler için geliştirdiğimiz web platformlarını, mobil uygulamaları, otomasyonları ve yapay zeka asistanlarını inceleyin."
+  },
+  blog_meta: {
+    title: "Mühendislik & İş Dünyası Blogu — Yazılım, Otomasyon & Yapay Zeka | Levanta",
+    description: "Orta Doğu ve Türkiye'deki şirket liderleri ve kurucular için teknik rehberler, otomasyon stratejileri ve mimari analizler."
+  },
   nav: {
     home: "Ana Sayfa",
     services: "Hizmetler",
     work: "Projeler",
+    blog: "Blog",
     estimator: "Hesaplayıcı",
     faq: "SSS",
     about: "Hakkımızda",
@@ -941,5 +950,114 @@ export const tr: TranslationDictionary = {
     s3_cta: "Vaka Analizlerini Görün",
     cta_heading: "Aklınızda bir proje mi var?",
     cta_sub: "24 saat içinde mimari yol haritanızı ve gerçekçi takviminizi alın."
+  },
+  blog_page: {
+    hero: {
+      eyebrow: "Mühendislik & İş Dünyası Blogu",
+      title: "Yazılım Mimarisi, Otomasyon ve Dijital Bağımsızlık Üzerine Analizler",
+      subtitle: "Orta Doğu ve Türkiye'de işlerini büyüten kurucular ve teknik yöneticiler için hazırlanmış kapsamlı teknik rehberler, ekonomik analizler ve somut uygulama modelleri.",
+      stat1_val: "6 Rehber",
+      stat1_lbl: "Teknik Analiz",
+      stat2_val: "%0 Safsata",
+      stat2_lbl: "Gerçek Mimari",
+      stat3_val: "%100 Ücretsiz",
+      stat3_lbl: "Açık Bilgi"
+    },
+    filter_all: "Tüm Yazılar",
+    filter_arch: "Mimari & Web",
+    filter_auto: "İş Otomasyonu",
+    filter_ai: "Yapay Zeka",
+    filter_mobile: "Mobil Mühendislik",
+    filter_strategy: "Yönetici Stratejisi",
+    featured_badge: "Öne Çıkan Yazı",
+    key_takeaway_label: "Yönetici Özeti",
+    read_full: "Yazının Tamamını Oku",
+    close_article: "Yazıyı Kapat",
+    cta_banner: {
+      eyebrow: "Teknik bir girişim mi planlıyorsunuz?",
+      title: "Fikirlerinizi tamamen size ait güçlü yazılımlara dönüştürün.",
+      desc: "İstanbul, Amman, Riyad veya Dubai'deki mühendislik ekibimizle görüşerek mimari yol haritanızı ve teslimat planınızı alın.",
+      btn: "Bir Mühendisle Görüşün"
+    },
+    articles: {
+      a1: {
+        category: "arch",
+        tag: "Mimari & Web",
+        date: "Eylül 2026",
+        read_time: "5 dk okuma",
+        title: "Hazır Platformlar Neden Büyüyen Şirketlerin Aleyhine Çalışmaya Başlar?",
+        excerpt: "Gelişen şirketler genelde hazır şablon sitelerle yola çıkar, ancak kısa sürede yavaş yükleme süreleri, tırmanan aylık eklenti abonelikleri ve bölünmüş veri tabanlarıyla karşılaşırlar. İşte özel mimarinin uzun vadede neden %300 daha yüksek yatırım getirisi sağladığı.",
+        takeaway: "Kendi yazılım altyapınıza sahip olmak, aracı platform kiralarını tamamen sonlandırır, 1 saniyenin altında açılış hızını garanti eder ve tam veri egemenliği sağlar.",
+        p1: "Yeni bir girişim başlatırken ya da pazarı test ederken Shopify, WordPress veya Wix gibi hazır platformları tercih etmek anlaşılabilir bir adımdır. Düşük başlangıç yatırımıyla anında sonuç verirler. Ancak işlem hacmi yüzlerden on binlere ulaştığında, ekonomik ve operasyonel formül tamamen tersine döner.",
+        p2: "İlk engel 'Kümülatif Eklenti Vergisi'dir. Aylık 29 dolar ödeyerek başlayan bir işletme; terk edilmiş sepetleri yönetmek, yerel ödeme ağ geçitlerini (Troy, Mada, iyzico) bağlamak, kur farklarını hesaplamak ve kargo entegrasyonu sağlamak için ayda 1.800 ile 3.500 dolar arasında üçüncü taraf abonelik öder hale gelir. Beş yıl içinde bu, önceden haber verilmeden değişebilecek veya bozulabilecek kiralık özellikler için on binlerce dolar harcamak demektir.",
+        p3: "İkinci engel ise arayüz hantallığı ve hız kaybıdır. Kiralanan her eklenti kendi harici JavaScript, izleme pikselleri ve stil dosyalarını sayfaya enjekte eder. Çok geçmeden Google PageSpeed puanları 40'ın altına iner, mobilde siteden çıkma oranları tırmanır ve satış dönüşümleri düşer. İstanbul, Amman ve Riyad'daki kullanıcılar sayfaların 1 saniyenin altında açılmasını bekler.",
+        p4: "Levanta olarak mimari yaklaşımımız nettir: gereksiz hiçbir bağımlılık içermeyen özel web sistemleri geliştirmek. Next.js veya Astro gibi modern teknolojiler ve optimize edilmiş ilişkisel veri tabanları (PostgreSQL) kullanarak, 800ms altında soğuk açılış hızları, sıfır aylık platform kirası ve doğrudan iş modelinize göre tasarlanmış bir mimari sunuyoruz."
+      },
+      a2: {
+        category: "auto",
+        tag: "İş Otomasyonu",
+        date: "Ağustos 2026",
+        read_time: "4 dk okuma",
+        title: "Orta Doğu Şirketleri Otonom İş Akışlarıyla Haftada 20 ila 40 Saati Nasıl Geri Kazanıyor?",
+        excerpt: "WhatsApp müşteri görüşmelerinizi, CRM sisteminizi ve bankacılık API'lerinizi kendi özel sunucularınızda çalışan otomatik akışlara bağlayarak manuel veri girişine ve fatura takibine son verin.",
+        takeaway: "Kendi sunucunuzda çalışan olay odaklı otomasyon, kırılgan manuel süreçleri hatasız ve anlık işleyen kurumsal bir operasyona dönüştürür.",
+        p1: "Körfez ve Levant bölgesindeki birçok köklü işletmede arka ofis operasyonları hâlâ manuel iş gücüne dayanır: çalışanların WhatsApp mesajlarındaki siparişleri Excel tablolarına kopyalaması, muhasebecilerin banka dekontlarını faturalarla tek tek eşleştirmesi ve sevkiyat görevlilerinin kargo bilgilerini sisteme tekrar girmesi.",
+        p2: "Bu operasyonel sürtünme sadece yavaş olmakla kalmaz; pahalı insan hatalarına, müşteri takibinde gecikmelere ve ekip tükenmişliğine yol açar. Kendi özel altyapınızda barındırılan n8n gibi kurumsal otomasyon motorları kurarak, tüm yazılım araçlarınızı gerçek zamanlı bir akışa bağlayabilirsiniz.",
+        p3: "Örneğin, bir müşteri WhatsApp üzerinden siparişi onayladığında, sistem otomatik olarak QR kodlu e-arşiv faturayı üretir, ERP'de stok bloke eder, lojistik ekibine bildirim gönderir ve yönetici panelini 3 saniyeden kısa sürede günceller.",
+        p4: "Müşterilerimiz her ekip için haftada 20 ila 40 saat tasarruf ederek çalışanlarının vakitlerini Excel tabloları yerine müşteri ilişkileri ve büyümeye ayırmasını sağlıyor."
+      },
+      a3: {
+        category: "ai",
+        tag: "Yapay Zeka",
+        date: "Ağustos 2026",
+        read_time: "4 dk okuma",
+        title: "Gerçek Yapay Zeka Asistanları ve Klasik Chatbotlar: Satışları Hangisi Artırır?",
+        excerpt: "Sabit menülü kural tabanlı chatbotlar müşterileri uzaklaştırır. Arapça ve İngilizce bağlamı akıcı şekilde anlayan RAG destekli yapay zeka asistanlarının gece yarısı gelen talepleri nasıl satışa dönüştürdüğünü keşfedin.",
+        takeaway: "Şirketinizin doğrulanmış bilgi tabanına dayanan üretken yapay zeka, müşteri sorularını anında çözer ve 7/24 randevu veya satış kaydı oluşturur.",
+        p1: "Hemen hemen herkes eski nesil chatbotların yarattığı hayal kırıklığını yaşamıştır: satış için '1'e basarsınız, alakasız bir otomatik yanıt alırsınız ve hiçbir zaman gerçek bir yanıta ulaşamadan döngüde sıkışıp kalırsınız. Bu katı sistemler marka güvenine ciddi zarar verir.",
+        p2: "Modern yapay zeka asistanları köklü bir paradigma değişimini temsil eder. Geri Almayla Güçlendirilmiş Üretim (RAG) mimarisi ve gelişmiş dil modelleri sayesinde bu asistanlar yalnızca şirketinizin gerçek belgeleri, ürün katalogları, hizmet sözleşmeleri ve fiyat politikalarıyla eğitilir.",
+        p3: "Orta Doğu pazarı için kritik olan nokta; bu asistanların Körfez, Şam ve Mısır lehçelerinin yanı sıra modern standart Arapça, akıcı İngilizce ve Türkçe konuşabilmesidir. Sadece metin üretmekle kalmaz; gerçek zamanlı doktor randevusu uygunluğunu sorgular, kurumsal müşteri taleplerini doğrular ve kayıtları doğrudan veri tabanınıza işler.",
+        p4: "Gece 23:00'te web sitenizi ziyaret eden veya WhatsApp'tan yazan müşterileri kaybetmek yerine, akıllı asistan soruları saniyeler içinde yanıtlayarak güven tesis eder ve satışı tamamlar."
+      },
+      a4: {
+        category: "mobile",
+        tag: "Mobil Mühendislik",
+        date: "Temmuz 2026",
+        read_time: "5 dk okuma",
+        title: "Yerel Performans ve Hantal Hibrit Yapılar: Körfez ve Türkiye İçin Mobil Uygulama Geliştirme",
+        excerpt: "Yavaş webview kapsayıcıların kullanıcı kaybına yol açmasının nedenleri ve 400ms altı açılış, 120Hz akıcı kaydırma ve yerel Apple Pay / Troy ödeme entegrasyonu sunan mühendislik yaklaşımları.",
+        takeaway: "Uygulamanın hızlı ve akıcı tepki vermesi, müşteri sadakatini ve sepet tamamlama oranlarını doğrudan yükseltir.",
+        p1: "Akıllı telefonlar Türkiye, Suudi Arabistan, BAE ve Ürdün'de dijital trafiğin ve e-ticaret işlemlerinin %80'inden fazlasını oluşturmaktadır. Buna rağmen birçok işletme, mevcut web sitelerini basit bir webview içine sarıp 'mobil uygulama' olarak marketlere yükleme hatasına düşer.",
+        p2: "Kullanıcılar kalite eksikliğini hemen hisseder: takılan kaydırma hareketleri, geç tepki veren butonlar, internet yavaşladığında çöken ekranlar. Birkaç gün içinde uygulama telefondan kaldırılır.",
+        p3: "Kullanıcıyı elde tutan bir uygulama geliştirmek, performansa odaklı bir mobil mimari gerektirir. React Native veya Flutter ile yerel modüller entegre edilerek geliştirilen uygulamalar gerçek 120Hz akıcılık, anlık çevrimdışı önbellekleme ve FaceID, Apple Pay, Troy veya anlık bildirim gibi donanım özellikleriyle kusursuz uyum sağlar.",
+        p4: "Bir uygulama anında açılıp akıcı çalıştığında, kullanıcılar düzenli olarak geri döner ve satın alma işlemlerini güvenle tamamlar."
+      },
+      a5: {
+        category: "arch",
+        tag: "Mimari & Web",
+        date: "Haziran 2026",
+        read_time: "4 dk okuma",
+        title: "Veri Egemenliği ve Yasal Uyum: KVKK, PDPL ve DIFC Düzenlemeleri",
+        excerpt: "Bölgesel veri koruma kanunlarının ağır cezalar getirdiği bir dönemde, verileri paylaşımlı yabancı bulutlarda tutmak risk doğurur. Özel sunucuların veri egemenliğini nasıl garanti altına aldığını inceleyin.",
+        takeaway: "Müşteri verilerini onaylı yerel sunucularda barındırmak tam yasal uyum sağlar ve kurumsal itibarınızı korur.",
+        p1: "Veri koruma düzenlemeleri Orta Doğu ve Türkiye'deki dijital işletmeler için artık ikincil bir konu değildir. Türkiye'deki KVKK, Suudi Arabistan'daki PDPL ve Dubai'deki DIFC veri koruma kanunları, kişisel verilerin toplanması, işlenmesi ve sınır ötesi aktarımı konusunda katı kurallar koyar.",
+        p2: "İşletmeler genel SaaS çözümlerine güvendiğinde, müşteri verileri genellikle yabancı yargı bölgelerindeki paylaşımlı sunucularda tutulur ve bu durum ciddi yasal riskler doğurur.",
+        p3: "Bölgesel veri merkezlerindeki (örneğin AWS Orta Doğu, Google Cloud Dammam/Doha veya yerel egemen bulut sağlayıcıları) tahsisli özel sunucularda çalışan sistemler kurarak şirketler tam veri egemenliği kazanır. Şifreleme anahtarları yalnızca sizin kontrolünüzde kalır ve denetim kayıtları değiştirilemez.",
+        p4: "Bu yaklaşım sadece cezai yaptırımlardan korumakla kalmaz, aynı zamanda kurumsal güvenlik kriterleri talep eden büyük ölçekli müşterilerle anlaşırken güçlü bir rekabet avantajı sunar."
+      },
+      a6: {
+        category: "strategy",
+        tag: "Yönetici Stratejisi",
+        date: "Mayıs 2026",
+        read_time: "6 dk okuma",
+        title: "Yazılımın Gerçek Ekonomisi: SaaS Kiralamak ve Dijital Varlıklarınıza Sahip Olmak",
+        excerpt: "Sürekli artan aylık SaaS abonelik maliyetleri ile sıfır platform lisansı gerektiren özel dijital altyapı mülkiyetinin 5 yıllık şeffaf finansal karşılaştırması.",
+        takeaway: "Özel yazılım geliştirmek, teknolojiyi sürekli bir işletme gideri olmaktan çıkarıp bilançonuzda değer yaratan bir şirket varlığına dönüştürür.",
+        p1: "Hizmet olarak yazılım (SaaS) sektörü, şirketlerin her şeyi kiralaması gerektiği fikrini yaygınlaştırdı: CRM, e-ticaret altyapısı, müşteri iletişim araçları ve sevkiyat yönetimi. Küçük yan projeler için bu kabul edilebilir olsa da, büyüyen şirketler için SaaS tırmanan bir mali yük haline gelir.",
+        p2: "SaaS fiyatlandırma modelleri üstel değer çekmeye odaklıdır: müşteri listeniz genişledikçe, işlem sayınız arttıkça veya ekibiniz büyüdükçe abonelik kademeleri katlanır. Birçok orta ölçekli işletme, üç yıllık dönemde ek bir özellik kazanmaksızın yazılım giderlerinin %300 ila %500 arttığını görür.",
+        p3: "Daha da önemlisi, kiralanan yazılımlar şirket bilançosunda asla bir varlık olarak yer almaz. Yatırımcılar veya alıcılar şirketinizi değerlendirirken, tamamen kendisine ait tescilli dijital sistemlerle çalışan bir işletme, üçüncü taraf aboneliklere bağımlı bir işletmeye göre çok daha yüksek çarpanlarla değerlenir.",
+        p4: "Levanta'da modelimiz açıktır: mühendislik için bir kez yatırım yaparsınız ve yazılım %100 size ait olur. Kullanıcı başı ücret yok, cirodan komisyon kesintisi yok, yinelenen platform kirası yok. Kodlar, veri tabanı ve fikri mülkiyet tamamen sizindir."
+      }
+    }
   }
 };

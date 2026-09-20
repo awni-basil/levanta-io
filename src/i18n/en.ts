@@ -9,10 +9,19 @@ export const en: TranslationDictionary = {
     title: "Our Services — Custom Software, Mobile Apps & AI Systems | Levanta",
     description: "Explore Levanta's engineering capabilities: custom web platforms, native iOS/Android mobile apps, autonomous business automation with n8n, and enterprise WhatsApp AI agents. 100% IP ownership."
   },
+  projects_meta: {
+    title: "Projects & Case Studies — Custom Software, Mobile Apps & AI | Levanta",
+    description: "Explore production web platforms, cross-platform mobile apps, self-hosted automation, and bilingual AI agents deployed across Istanbul, Amman, Riyadh, and Dubai."
+  },
+  blog_meta: {
+    title: "Engineering & Business Insights — Custom Software, Automation & AI | Levanta",
+    description: "In-depth guides, architectural blueprints, and executive technology insights for founders and leaders across the Middle East and Turkey."
+  },
   nav: {
     home: "Home",
     services: "Services",
     work: "Projects",
+    blog: "Blog",
     estimator: "Calculator",
     faq: "FAQ",
     about: "About",
@@ -941,5 +950,114 @@ export const en: TranslationDictionary = {
     s3_cta: "View Production Case Studies",
     cta_heading: "Have a project in mind?",
     cta_sub: "Get an architectural roadmap and realistic timeline within 24 hours."
+  },
+  blog_page: {
+    hero: {
+      eyebrow: "Engineering & Business Insights",
+      title: "Perspectives on Architecture, Automation & Digital Independence",
+      subtitle: "In-depth technical guides, strategic economic breakdowns, and practical implementation blueprints written for founders and CTOs scaling businesses in the Middle East and Turkey.",
+      stat1_val: "6 Guides",
+      stat1_lbl: "Technical Articles",
+      stat2_val: "0% Fluff",
+      stat2_lbl: "Real Architecture",
+      stat3_val: "100% Free",
+      stat3_lbl: "Open Insights"
+    },
+    filter_all: "All Articles",
+    filter_arch: "Architecture & Web",
+    filter_auto: "Business Automation",
+    filter_ai: "AI Systems",
+    filter_mobile: "Mobile Engineering",
+    filter_strategy: "Executive Strategy",
+    featured_badge: "Featured Insight",
+    key_takeaway_label: "Key Takeaway",
+    read_full: "Read Full Article",
+    close_article: "Close Article",
+    cta_banner: {
+      eyebrow: "Have a technical initiative in mind?",
+      title: "Turn ideas into robust software you truly own.",
+      desc: "Connect with our engineering team in Istanbul, Amman, Riyadh, or Dubai for an architectural roadmap and realistic delivery schedule.",
+      btn: "Start a Conversation"
+    },
+    articles: {
+      a1: {
+        category: "arch",
+        tag: "Architecture & Web",
+        date: "September 2026",
+        read_time: "5 min read",
+        title: "Why Off-the-Shelf Platforms Eventually Work Against Growing Businesses",
+        excerpt: "Growing enterprises often start on template builders, but quickly hit a wall of sluggish load speeds, spiraling monthly app subscriptions, and fragmented databases. Here is why bespoke architecture delivers 300% higher long-term ROI.",
+        takeaway: "Owning your software stack permanently eliminates third-party platform rent, ensures sub-second page performance, and preserves complete database sovereignty.",
+        p1: "When launching a new business or testing a market hypothesis, off-the-shelf platforms like Shopify, WordPress, or Wix are understandably popular. They provide instant gratification with minimal initial investment. But as transaction volumes scale from hundreds to tens of thousands, the economic and operational formula inverts.",
+        p2: "First is the compounding 'Plugin Tax'. A business that started paying $29 a month finds itself paying $1,800 to $3,500 every month in third-party recurring app subscriptions just to handle abandoned carts, currency conversions, localized payment gateways (such as Mada, KNET, or Troy), and custom shipping manifests. Over five years, that represents tens of thousands of dollars paid for rented functionality that can change or break without warning.",
+        p3: "Second is frontend bloat and speed degradation. Each rented plugin injects its own external JavaScript, tracking pixels, and CSS stylesheets. Before long, Google PageSpeed scores crater below 40, mobile bounce rates spike, and conversion rates drop significantly. On modern smartphones across Amman, Istanbul, and Riyadh, consumers expect pages to load in under 1 second.",
+        p4: "At Levanta, our architectural philosophy is straightforward: build bespoke web systems with zero unnecessary dependencies. By utilizing modern frameworks like Next.js or Astro backed by optimized relational databases (PostgreSQL), we achieve sub-800ms cold-start page speeds, zero monthly platform rent, and a custom architecture engineered specifically around how your company operates."
+      },
+      a2: {
+        category: "auto",
+        tag: "Business Automation",
+        date: "August 2026",
+        read_time: "4 min read",
+        title: "How Middle East Businesses Reclaim 20 to 40 Hours Every Week with Autonomous Workflows",
+        excerpt: "Eliminate manual data re-entry, invoice tracking, and spreadsheet juggling by connecting your WhatsApp pipelines, CRM, and regional banking APIs into self-hosted automated event loops.",
+        takeaway: "Event-driven, self-hosted automation transforms fragile manual handoffs into high-speed, error-free back-office operations.",
+        p1: "In many established enterprises across the GCC and Levant, back-office operations run on human glue: employees copying customer inquiries from WhatsApp into spreadsheets, accountants manually reconciling PDF bank transfers with invoices, and dispatch managers re-typing shipment details between regional couriers.",
+        p2: "This manual friction isn't just slow—it is prone to costly human errors, delayed customer follow-ups, and operational burnout. By deploying self-hosted automation engines such as n8n on private enterprise infrastructure, businesses connect their disparate software tools directly into real-time pipelines.",
+        p3: "For instance, when a customer confirms an order via WhatsApp, the workflow automatically generates a QR-verified electronic invoice compliant with regional standards (like ZATCA in Saudi Arabia), reserves inventory in the ERP, notifies warehouse dispatch, and updates the executive dashboard in under 3 seconds.",
+        p4: "Our clients consistently save 20 to 40 hours per team every single week, allowing staff to focus on high-value client relationships and growth instead of repetitive spreadsheet manipulation."
+      },
+      a3: {
+        category: "ai",
+        tag: "AI Systems",
+        date: "August 2026",
+        read_time: "4 min read",
+        title: "Real AI Concierges vs. Scripted Chatbots: What Actually Drives Revenue",
+        excerpt: "Frustrating decision-tree chatbots drive customers away. Discover how modern RAG-based AI concierges with fluent Arabic and English context convert midnight website and WhatsApp visitors into confirmed buyers.",
+        takeaway: "Conversational AI grounded in verified company knowledge solves customer inquiries instantaneously and captures high-intent leads around the clock.",
+        p1: "Almost everyone has experienced the frustration of interacting with an old-school chatbot: pressing '1' for sales, receiving an irrelevant automated reply, and getting trapped in a recursive loop without ever reaching a human answer. These rigid systems harm customer trust and damage brand equity.",
+        p2: "Modern conversational AI concierges represent a fundamental architectural paradigm shift. Leveraging Retrieval-Augmented Generation (RAG) and state-of-the-art Large Language Models, these concierges are grounded exclusively in your company's real documentation, inventory catalogs, service agreements, and pricing structures.",
+        p3: "Critically for the Middle East market, they speak natural, culturally nuanced Arabic (handling Gulf, Levantine, and Egyptian colloquial phrasing as well as Modern Standard Arabic) alongside fluent English and Turkish. They don't just output static text; they can check real-time doctor appointment availability, qualify high-intent B2B leads, and write structured bookings directly into your database.",
+        p4: "Instead of losing potential clients who browse your website or message your WhatsApp business number at 11:00 PM, an intelligent concierge answers their questions immediately, builds confidence, and secures the engagement."
+      },
+      a4: {
+        category: "mobile",
+        tag: "Mobile Engineering",
+        date: "July 2026",
+        read_time: "5 min read",
+        title: "Native Performance vs. Hybrid Bloat: Engineering Mobile Apps for the GCC & Turkey",
+        excerpt: "Why sluggish webview wrappers hurt customer retention, and how disciplined mobile architecture—delivering sub-400ms cold starts, smooth 120Hz gesture physics, and native Apple Pay / Mada checkout—drives lasting engagement.",
+        takeaway: "Snappy, native mobile responsiveness directly drives customer loyalty and boosts transaction completion rates.",
+        p1: "Smartphones represent over 80% of digital traffic and e-commerce transactions across Saudi Arabia, the UAE, Jordan, and Turkey. Yet many businesses cut corners by wrapping their existing website into an inexpensive webview container and publishing it as a 'mobile app'.",
+        p2: "Users immediately notice the lack of polish: sluggish scrolling, unresponsive touch targets, broken offline handling, and jarring screen transitions. Within days of installation, the application is uninstalled or abandoned.",
+        p3: "Engineering for high retention demands a mobile-first performance mindset. This involves building native or optimized cross-platform applications (via React Native or Flutter with custom native bridges) that achieve true 120Hz smooth scrolling, instant offline caching, and frictionless integration with local hardware features like FaceID, Apple Pay, Mada, and push notification services.",
+        p4: "When an app feels instantaneous, customers return frequently and complete purchases with confidence."
+      },
+      a5: {
+        category: "arch",
+        tag: "Security & Cloud",
+        date: "June 2026",
+        read_time: "4 min read",
+        title: "Data Sovereignty & Privacy: Navigating PDPL, KVKK, and DIFC Regulations",
+        excerpt: "With regional data protection laws carrying steep penalties for non-compliance, hosting customer data in multi-tenant foreign clouds creates unnecessary risk. Discover how private self-hosted infrastructure solves data sovereignty.",
+        takeaway: "Self-hosting customer data within national cloud regions guarantees full regulatory compliance and protects enterprise reputation.",
+        p1: "Regulatory compliance is no longer an afterthought for digital businesses in the Middle East. Saudi Arabia's Personal Data Protection Law (PDPL), Turkey's KVKK, and Dubai's DIFC Data Protection Law impose strict requirements on how personal information is collected, processed, and stored across borders.",
+        p2: "When businesses rely on generic SaaS providers, their customer databases often reside on shared multi-tenant clusters located in foreign jurisdictions, creating compliance blind spots and potential liability.",
+        p3: "By architecting systems deployed to dedicated, private cloud infrastructure within regional availability zones (such as AWS Middle East, Google Cloud Dammam/Doha, or local sovereign cloud providers), companies maintain absolute data sovereignty. Encryption keys remain solely in your custody, and audit trails are cryptographically immutable.",
+        p4: "This architecture not only mitigates legal risks but also serves as a strong competitive advantage when pitching enterprise clients who demand institutional security credentials."
+      },
+      a6: {
+        category: "strategy",
+        tag: "Executive Strategy",
+        date: "May 2026",
+        read_time: "6 min read",
+        title: "The Real Economics of Software: SaaS Rental vs. Owning Your Core Digital Assets",
+        excerpt: "A candid 5-year financial breakdown comparing recurring SaaS subscription models against owning bespoke proprietary digital infrastructure with zero ongoing platform licensing.",
+        takeaway: "Building proprietary software transforms an ongoing operational liability into an enterprise balance sheet asset.",
+        p1: "The software-as-a-service (SaaS) industry has popularized the idea that businesses should rent everything: CRM, e-commerce storefronts, customer communication tools, and dispatch management. For small side projects, this is fine. But for companies with sustained operational momentum, SaaS creates an escalating financial burden.",
+        p2: "SaaS pricing models are structured around exponential value extraction: as your contacts increase, your transactions grow, or your team expands, monthly tiers jump drastically. Many mid-sized firms find their software overhead multiplying by 300% to 500% over a three-year period without any proportional increase in functionality.",
+        p3: "More critically, rented software never appears on your balance sheet as enterprise value. When investors or acquirers evaluate a company, a business that operates on proprietary, custom-built digital assets commands significantly higher valuation multiples than one dependent on fragile third-party subscriptions.",
+        p4: "At Levanta, our model is simple: you pay for engineering once, and the software is 100% yours forever. No per-user fees, no transaction percentage cuts, and no recurring platform taxes. You own the code, the database, and the intellectual property."
+      }
+    }
   }
 };

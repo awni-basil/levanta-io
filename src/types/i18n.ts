@@ -9,12 +9,15 @@ export interface TranslationDictionary {
   meta: MetaTranslation;
   about_meta?: MetaTranslation;
   services_meta?: MetaTranslation;
+  projects_meta?: MetaTranslation;
+  blog_meta?: MetaTranslation;
   terms_meta?: MetaTranslation;
   privacy_meta?: MetaTranslation;
   nav: {
     home?: string;
     services: string;
     work: string;
+    blog?: string;
     estimator: string;
     faq: string;
     about: string;

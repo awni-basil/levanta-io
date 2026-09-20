@@ -24,7 +24,7 @@ export function initApp(): void {
         if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
       }, 450);
     };
-    setTimeout(dismissIntro, 750);
+    setTimeout(dismissIntro, 650);
     intro.addEventListener('click', dismissIntro, { passive: true });
     intro.addEventListener('touchstart', dismissIntro, { passive: true });
   }
