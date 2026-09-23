@@ -558,6 +558,8 @@ import ContactForm from '../components/ContactForm.astro';
     display: flex;
     justify-content: center;
     margin-bottom: 48px;
+    max-width: 100%;
+    overflow: hidden;
   }
 
   .category-filters {
@@ -574,7 +576,12 @@ import ContactForm from '../components/ContactForm.astro';
   }
 
   .filter-btn {
-    padding: 8px 18px;
+    padding: 0 18px;
+    height: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     border: none;
     background: transparent;
     color: var(--text-2);
@@ -1153,7 +1160,7 @@ import ContactForm from '../components/ContactForm.astro';
 
   @media (max-width: 768px) {
     .blog-hero-section {
-      padding: 110px 0 40px;
+      padding: 48px 0 32px;
     }
     .blog-stats-strip {
       grid-template-columns: repeat(2, 1fr);
@@ -1163,6 +1170,27 @@ import ContactForm from '../components/ContactForm.astro';
     .featured-blog-card {
       padding: 0;
     }
+    .category-filters {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin: 0 -24px;
+      padding: 0 24px 8px;
+      gap: 6px;
+    }
+    .category-filters::-webkit-scrollbar {
+      display: none;
+    }
+    .filter-btn {
+      flex-shrink: 0;
+      padding: 0 16px;
+      height: 44px;
+      min-height: 44px;
+      font-size: 0.8rem;
+    }
     .blog-cards-grid {
       grid-template-columns: 1fr;
     }
@@ -1171,6 +1199,25 @@ import ContactForm from '../components/ContactForm.astro';
     }
     .editorial-cta-wrap {
       padding: 40px 20px;
+    }
+    .btn-read-article {
+      width: 100%;
+      height: 44px;
+      min-height: 44px;
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .category-filters {
+      margin: 0 -16px;
+      padding: 0 16px 8px;
+    }
+    .blog-hero-section {
+      padding: 36px 0 24px;
+    }
+    .blog-headline {
+      font-size: clamp(1.6rem, 6.5vw, 2.2rem);
     }
   }
 </style>

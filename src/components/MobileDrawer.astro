@@ -5,6 +5,17 @@ const phoneDisplay = "+90 533 257 0383";
 ---
 <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
   <div class="mobile-drawer-inner">
+    <!-- Drawer Header Bar with Brand & Close Button -->
+    <div class="mobile-drawer-header">
+      <span class="mobile-drawer-brand">LEVANTA</span>
+      <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
     <!-- Clean & Uncluttered Nav Links -->
     <nav aria-label="Mobile Navigation" class="mobile-nav-list">
       <a href="/" class="mobile-nav-link" data-i18n="nav.home">Home</a>
@@ -56,13 +67,53 @@ const phoneDisplay = "+90 533 257 0383";
       </a>
     </div>
 
-    <button type="button" class="btn btn-primary" data-open-contact data-i18n="nav.cta" style="margin-top:16px;width:100%;">
+    <button type="button" class="btn btn-primary" data-open-contact data-i18n="nav.cta" style="margin-top:16px;width:100%;min-height:48px;">
       Get in Touch
     </button>
   </div>
 </div>
 
 <style>
+  .mobile-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line, #e2e8f0);
+    margin-bottom: 8px;
+  }
+
+  .mobile-drawer-brand {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--text-1, #0f172a);
+  }
+
+  .mobile-drawer-close {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid var(--line, #e2e8f0);
+    color: var(--text-1, #0f172a);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .mobile-drawer-close:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    color: var(--gold, #d97706);
+  }
+
   .mobile-lang-section {
     margin-top: 24px;
     padding-top: 18px;

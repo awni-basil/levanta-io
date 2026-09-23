@@ -105,6 +105,7 @@ export function initApp(): void {
   // Mobile Nav Drawer
   const mobileToggle = document.getElementById('mobile-nav-toggle');
   const mobileDrawer = document.getElementById('mobile-drawer');
+  const mobileDrawerClose = document.getElementById('mobile-drawer-close');
 
   if (mobileToggle && mobileDrawer) {
     const open = () => {
@@ -123,7 +124,13 @@ export function initApp(): void {
     mobileToggle.addEventListener('click', () =>
       mobileDrawer.classList.contains('is-open') ? close() : open()
     );
-    mobileDrawer.querySelectorAll('a, button').forEach(el => el.addEventListener('click', close));
+    if (mobileDrawerClose) {
+      mobileDrawerClose.addEventListener('click', close);
+    }
+    // Close drawer when clicking nav links or CTA, but NOT language selector pills
+    mobileDrawer.querySelectorAll('a, button:not([data-lang-btn]):not(#mobile-drawer-close)').forEach(el => {
+      el.addEventListener('click', close);
+    });
     window.addEventListener('keydown', e => e.key === 'Escape' && close());
   }
 

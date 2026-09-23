@@ -20,4 +20,5 @@ node_modules/
 .wrangler/
 .astro/
 legacy/
+scratch/
 

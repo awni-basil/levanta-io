@@ -644,4 +644,28 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       justify-content: center;
     }
   }
+
+  @media (max-width: 480px) {
+    .about-hero {
+      padding: 48px 0 28px;
+    }
+    .about-hero .display-xl {
+      font-size: clamp(1.75rem, 6.5vw, 2.3rem);
+    }
+    .values-section,
+    .insights-section,
+    .hubs-strip-section {
+      padding: 44px 0;
+    }
+    .insight-row {
+      padding: 28px 0;
+      gap: 18px;
+    }
+    .value-card {
+      padding: 22px 18px;
+    }
+    .about-cta {
+      padding: 48px 0 40px;
+    }
+  }
 </style>
