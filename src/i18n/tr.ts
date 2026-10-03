@@ -435,10 +435,14 @@ export const tr: TranslationDictionary = {
     },
     form: {
       serviceLabel: "Proje Türünü Seçin",
+      firstName: "Adınız *",
+      lastName: "Soyadınız *",
       name: "Ad Soyad",
-      email: "İş E-posta Adresi",
-      phone: "Telefon / WhatsApp (İsteğe Bağlı)",
+      email: "İş E-posta Adresi *",
+      phone: "Telefon / WhatsApp *",
       message: "Proje Detayları ve Kapsamı",
+      firstNamePlaceholder: "Adınız",
+      lastNamePlaceholder: "Soyadınız",
       namePlaceholder: "Adınız Soyadınız",
       emailPlaceholder: "adiniz@sirketiniz.com",
       phonePlaceholder: "+90 ... / +966 ... / +971 ...",
@@ -447,6 +451,11 @@ export const tr: TranslationDictionary = {
       success: "Talebiniz alındı! Kıdemli bir mühendis kapsamınızı inceleyip en geç bir iş günü içinde size dönecektir.",
       error: "Bir hata oluştu. Lütfen tekrar deneyin veya doğrudan e-posta gönderin.",
       rateLimit: "Lütfen başka bir mesaj göndermeden önce biraz bekleyin."
+    },
+    success: {
+      title: "Teknik Plan Talebiniz Başarıyla Alındı!",
+      sub: "Teşekkürler! Mühendislik ekibimiz proje detaylarınızı aldı ve bir iş günü içinde teknik kapsamı inceleyecektir.",
+      reset: "Yeni Talep Başlat"
     },
     phone: "+90 533 257 0383",
     phone_label: "Doğrudan Arama",

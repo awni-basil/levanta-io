@@ -435,10 +435,14 @@ export const en: TranslationDictionary = {
     },
     form: {
       serviceLabel: "Choose a Project Type",
+      firstName: "First Name *",
+      lastName: "Last Name *",
       name: "Full Name",
-      email: "Work Email Address",
-      phone: "Phone / WhatsApp (Optional)",
+      email: "Work Email Address *",
+      phone: "Phone / WhatsApp *",
       message: "Project Scope & Details",
+      firstNamePlaceholder: "First name",
+      lastNamePlaceholder: "Last name",
       namePlaceholder: "Your full name",
       emailPlaceholder: "your@company.com",
       phonePlaceholder: "+90 ... / +962 ... / +966 ...",
@@ -447,6 +451,11 @@ export const en: TranslationDictionary = {
       success: "Inquiry received! A senior engineer will review your scope and follow up within one business day.",
       error: "Something went wrong. Please try again or email us directly.",
       rateLimit: "Please wait a moment before sending another message."
+    },
+    success: {
+      title: "Technical Blueprint Request Received!",
+      sub: "Thank you! Our engineering team has received your project details and will review your technical scope within one business day.",
+      reset: "Start Another Request"
     },
     phone: "+90 533 257 0383",
     phone_label: "Direct Call",

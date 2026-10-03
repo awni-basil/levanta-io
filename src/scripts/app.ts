@@ -187,7 +187,7 @@ export function initApp(): void {
   const totalSteps = 4;
 
   const updateStepUI = (step: number) => {
-    currentStep = Math.max(1, Math.min(step, totalSteps));
+    currentStep = Math.max(1, Math.min(step, 5));
 
     stepPanels.forEach(panel => {
       const panelStep = parseInt(panel.getAttribute('data-step-panel') || '1', 10);
@@ -196,22 +196,32 @@ export function initApp(): void {
 
     stepBreadcrumbs.forEach(crumb => {
       const crumbStep = parseInt(crumb.getAttribute('data-step-crumb') || '1', 10);
-      crumb.classList.toggle('active', crumbStep <= currentStep);
+      crumb.classList.toggle('active', currentStep === 5 ? true : crumbStep <= currentStep);
     });
 
     if (progressBarFill) {
-      const pct = (currentStep / totalSteps) * 100;
-      progressBarFill.style.width = `${pct}%`;
+      if (currentStep === 5) {
+        progressBarFill.style.width = '100%';
+        progressBarFill.style.background = 'linear-gradient(90deg, #10b981, #059669)';
+      } else {
+        const pct = (currentStep / totalSteps) * 100;
+        progressBarFill.style.width = `${pct}%`;
+        progressBarFill.style.background = '';
+      }
     }
 
     if (stepPill) {
       const lang = document.documentElement.lang || 'en';
-      if (lang === 'ar') {
-        stepPill.textContent = 'الخطوة';
-      } else if (lang === 'tr') {
-        stepPill.textContent = 'Adım';
+      if (currentStep === 5) {
+        stepPill.textContent = lang === 'ar' ? 'تم الإرسال' : lang === 'tr' ? 'Tamamlandı' : 'Complete';
       } else {
-        stepPill.textContent = 'Step';
+        if (lang === 'ar') {
+          stepPill.textContent = 'الخطوة';
+        } else if (lang === 'tr') {
+          stepPill.textContent = 'Adım';
+        } else {
+          stepPill.textContent = 'Step';
+        }
       }
     }
 
@@ -337,32 +347,52 @@ export function initApp(): void {
         return;
       }
 
+      const firstNameEl = document.getElementById('contact-first-name') as HTMLInputElement | null;
+      const lastNameEl = document.getElementById('contact-last-name') as HTMLInputElement | null;
       const emailEl = document.getElementById('contact-email') as HTMLInputElement | null;
-      const nameEl = document.getElementById('contact-name') as HTMLInputElement | null;
       const phoneEl = document.getElementById('contact-phone') as HTMLInputElement | null;
 
-      if (!nameEl?.value.trim()) {
-        showFeedback(contactFeedback, 'Please provide your full name.', 'error');
-        nameEl?.focus();
+      const firstName = firstNameEl?.value.trim() || '';
+      const lastName = lastNameEl?.value.trim() || '';
+      const email = emailEl?.value.trim() || '';
+      const phone = phoneEl?.value.trim() || '';
+
+      if (!firstName) {
+        showFeedback(contactFeedback, 'Please enter your first name.', 'error');
+        firstNameEl?.focus();
         return;
       }
 
-      if (emailEl && !security.validateEmail(emailEl.value)) {
+      if (!lastName) {
+        showFeedback(contactFeedback, 'Please enter your last name.', 'error');
+        lastNameEl?.focus();
+        return;
+      }
+
+      if (!email || !security.validateEmail(email)) {
         showFeedback(contactFeedback, 'Please enter a valid business email address.', 'error');
-        emailEl.focus();
+        emailEl?.focus();
+        return;
+      }
+
+      if (!phone || phone.length < 6) {
+        showFeedback(contactFeedback, 'Please provide a valid phone or WhatsApp number so our engineers can contact you.', 'error');
+        phoneEl?.focus();
         return;
       }
 
       if (contactSubmit) {
         contactSubmit.disabled = true;
-        contactSubmit.textContent = '—';
+        contactSubmit.textContent = 'Submitting Blueprint Request...';
       }
 
       try {
         const payload = {
-          name: nameEl?.value.trim() || '',
-          email: emailEl?.value.trim() || '',
-          phone: phoneEl?.value.trim() || '',
+          first_name: firstName,
+          last_name: lastName,
+          name: `${firstName} ${lastName}`.trim(),
+          email,
+          phone,
           service: serviceInput?.value || 'Website or Web App',
           timeline: timelineInput?.value || 'Standard Delivery',
           message: messageInput?.value || ''
@@ -375,9 +405,21 @@ export function initApp(): void {
             body: JSON.stringify(payload)
           });
           if (!res.ok) throw new Error('send_failed');
-          showFeedback(contactFeedback, 'Inquiry received! A senior engineer will review your scope and follow up within one business day.', 'success');
+
+          // Populate success panel summary
+          const clientNameEl = document.getElementById('success-client-name');
+          const serviceValEl = document.getElementById('success-service-val');
+          const timelineValEl = document.getElementById('success-timeline-val');
+          const contactValEl = document.getElementById('success-contact-val');
+
+          if (clientNameEl) clientNameEl.textContent = payload.name;
+          if (serviceValEl) serviceValEl.textContent = payload.service;
+          if (timelineValEl) timelineValEl.textContent = payload.timeline;
+          if (contactValEl) contactValEl.textContent = `${payload.email} · ${payload.phone}`;
+
           contactForm.reset();
-          updateStepUI(1);
+          updateStepUI(5);
+          document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
         } else {
           const subject = encodeURIComponent(`${payload.service} Inquiry (${payload.timeline}) — ${payload.name}`);
           const body = encodeURIComponent(`Hi Levanta Team,\n\nI would like to request a technical blueprint and scope estimate for the following project:\n\n• Project Focus: ${payload.service}\n• Target Timeline: ${payload.timeline}\n• Name: ${payload.name}\n• Work Email: ${payload.email}\n• Phone/WhatsApp: ${payload.phone || 'N/A'}\n\nProject Scope & Requirements:\n${payload.message || 'Standard requirements'}\n\nBest regards,\n${payload.name}`);
@@ -386,19 +428,40 @@ export function initApp(): void {
         }
       } catch {
         showFeedback(contactFeedback, `Something went wrong. You can also chat with us directly via WhatsApp.`, 'error');
-      }
-
-      if (contactSubmit) {
-        contactSubmit.disabled = false;
-        contactSubmit.textContent = 'Request Technical Blueprint';
+      } finally {
+        if (contactSubmit) {
+          contactSubmit.disabled = false;
+          contactSubmit.textContent = 'Request Technical Blueprint';
+        }
       }
     });
+
+    // Reset button inside Step 5 Success panel
+    const successResetBtn = document.getElementById('success-reset-btn');
+    if (successResetBtn) {
+      successResetBtn.addEventListener('click', () => {
+        contactForm.reset();
+        updateStepUI(1);
+        document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    // Direct WhatsApp button in Success Panel
+    const successWaDirectBtn = document.getElementById('success-wa-direct-btn');
+    if (successWaDirectBtn) {
+      successWaDirectBtn.addEventListener('click', () => {
+        const msg = "Hello Levanta, I just submitted a project blueprint request on your website and would like to chat directly with a senior engineer.";
+        window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`, '_blank');
+      });
+    }
 
     // Send via WhatsApp direct button (Prefilled with all 4 steps answers)
     const contactWhatsAppBtn = document.getElementById('contact-whatsapp-btn');
     if (contactWhatsAppBtn) {
       contactWhatsAppBtn.addEventListener('click', () => {
-        const name = (document.getElementById('contact-name') as HTMLInputElement)?.value.trim() || '';
+        const firstName = (document.getElementById('contact-first-name') as HTMLInputElement)?.value.trim() || '';
+        const lastName = (document.getElementById('contact-last-name') as HTMLInputElement)?.value.trim() || '';
+        const name = `${firstName} ${lastName}`.trim();
         const service = serviceInput?.value || 'Website or Web App';
         const timeline = timelineInput?.value || 'Standard Delivery';
         const phoneVal = (document.getElementById('contact-phone') as HTMLInputElement)?.value.trim() || '';
