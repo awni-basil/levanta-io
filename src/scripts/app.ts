@@ -9,7 +9,7 @@ import { TelemetryObserver } from './telemetry';
 import { PrivacyManager } from './analytics';
 import type { TranslationDictionary } from '../types/i18n';
 
-const FORM_ENDPOINT: string | null = 'https://formspree.io/f/xvkgedqw';
+const FORM_ENDPOINT: string | null = '/api/contact';
 const CONTACT_EMAIL = 'info@levanta-io.com';
 
 export function initApp(): void {
