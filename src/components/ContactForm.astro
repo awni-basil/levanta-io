@@ -72,7 +72,7 @@ const phoneDisplay = "+90 533 257 0383";
       <form id="contact-form" class="multi-step-form" novalidate>
         
         <!-- Spam honeypot -->
-        <div aria-hidden="true" style="position:absolute;left:-9999px;visibility:hidden;">
+        <div aria-hidden="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none;visibility:hidden;">
           <input type="text" name="website_url_hp" tabindex="-1" autocomplete="off" />
         </div>
 
@@ -330,7 +330,7 @@ const phoneDisplay = "+90 533 257 0383";
           </div>
 
           <!-- Security Honeypot: Invisible to real users, traps automated spam bots -->
-          <div style="display:none !important; position:absolute; left:-9999px; top:-9999px;" aria-hidden="true">
+          <div style="display:none !important; position:absolute; width:1px; height:1px; overflow:hidden;" aria-hidden="true">
             <label for="contact-hp-check">Do not fill this field</label>
             <input type="text" name="_hp_website_check" id="contact-hp-check" tabindex="-1" autocomplete="off" />
           </div>
