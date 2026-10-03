@@ -61,6 +61,7 @@ export default {
     // Handle Contact API pipeline
     if (url.pathname === '/api/contact' && request.method === 'POST') {
       try {
+        const payload = (await request.json()) as ContactPayload;
         const rawAny = payload as Record<string, any>;
         let firstName = (payload.first_name || rawAny['First Name'] || rawAny['first_name'] || '').trim();
         let lastName = (payload.last_name || rawAny['Last Name'] || rawAny['last_name'] || '').trim();
