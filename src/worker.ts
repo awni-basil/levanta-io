@@ -21,7 +21,7 @@ interface ContactPayload {
   source?: string;
 }
 
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xvkgedqw';
+const GOOGLE_SHEETS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxAklT7N2y_sKCsldAz4roA6gVoWU_Jh4mfFa6PSi72MbBH2-564bIUaSdc0Zdy-vEm/exec';
 const CLIQ_WEBHOOK_URL = 'https://cliq.zoho.eu/api/v2/channelsbyname/leads/message?zapikey=1001.f21da5508d9109489f3a753cec4f7151.a1630799bda0248e87ea12b7fddf364b';
 
 function formatCliqMessage(data: ContactPayload): string {
@@ -86,24 +86,18 @@ export default {
           source: payload.source?.trim() || 'Website'
         };
 
-        // Extract real visitor IP and User-Agent for Formspree spam reputation
-        const clientIp = request.headers.get('CF-Connecting-IP') || '';
-        const userAgent = request.headers.get('User-Agent') || '';
-
-        // Dispatch to Formspree (for Email delivery) and Zoho Cliq (for instant team chat alert)
+        // Dispatch to Google Sheets (CRM logging + email to all @levanta-io.com) and Zoho Cliq (instant team chat alert)
         const cliqMessage = formatCliqMessage(normalizedPayload);
 
         await Promise.allSettled([
-          // 1. Formspree Email (with real client headers)
-          fetch(FORMSPREE_ENDPOINT, {
+          // 1. Google Sheets CRM + Multi-Email to all @levanta-io.com addresses
+          fetch(GOOGLE_SHEETS_ENDPOINT, {
             method: 'POST',
             headers: {
-              'Content-Type': 'application/json',
-              'Accept': 'application/json',
-              'X-Forwarded-For': clientIp,
-              'User-Agent': userAgent
+              'Content-Type': 'application/json'
             },
-            body: JSON.stringify(normalizedPayload)
+            body: JSON.stringify(normalizedPayload),
+            redirect: 'follow'
           }),
           // 2. Zoho Cliq Alert
           fetch(CLIQ_WEBHOOK_URL, {
