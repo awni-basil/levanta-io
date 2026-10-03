@@ -351,11 +351,13 @@ export function initApp(): void {
       const lastNameEl = document.getElementById('contact-last-name') as HTMLInputElement | null;
       const emailEl = document.getElementById('contact-email') as HTMLInputElement | null;
       const phoneEl = document.getElementById('contact-phone') as HTMLInputElement | null;
+      const hpEl = document.getElementById('contact-hp-check') as HTMLInputElement | null;
 
       const firstName = firstNameEl?.value.trim() || '';
       const lastName = lastNameEl?.value.trim() || '';
       const email = emailEl?.value.trim() || '';
       const phone = phoneEl?.value.trim() || '';
+      const honeypot = hpEl?.value.trim() || '';
 
       if (!firstName) {
         showFeedback(contactFeedback, 'Please enter your first name.', 'error');
@@ -396,7 +398,8 @@ export function initApp(): void {
           service: serviceInput?.value || 'Website or Web App',
           timeline: timelineInput?.value || 'Standard Delivery',
           message: messageInput?.value || '',
-          source: 'Website'
+          source: 'Website',
+          _hp: honeypot
         };
 
         if (FORM_ENDPOINT) {

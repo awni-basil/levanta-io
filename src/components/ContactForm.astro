@@ -329,6 +329,12 @@ const phoneDisplay = "+90 533 257 0383";
             <span class="sum-val" id="summary-timeline-val">Standard Delivery (1 – 2 Months)</span>
           </div>
 
+          <!-- Security Honeypot: Invisible to real users, traps automated spam bots -->
+          <div style="display:none !important; position:absolute; left:-9999px; top:-9999px;" aria-hidden="true">
+            <label for="contact-hp-check">Do not fill this field</label>
+            <input type="text" name="_hp_website_check" id="contact-hp-check" tabindex="-1" autocomplete="off" />
+          </div>
+
           <div class="form-row">
             <div class="form-group">
               <label for="contact-first-name" class="form-label" data-i18n="contact.form.firstName">First Name *</label>
