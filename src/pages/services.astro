@@ -1536,14 +1536,91 @@ const SERVICES_DATA: ServiceDetail[] = [
     }
   }
 
-  @media (max-width: 640px) {
+  @media (max-width: 860px) {
+    /* Compact two-column tiles so all options are visible without long scrolling */
+    .service-options-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .card-span-full {
+      grid-column: 1 / -1;
+    }
+
     .service-select-card {
-      padding: 22px 18px;
+      padding: 16px 14px 14px;
+      border-radius: 14px;
+    }
+
+    .service-select-card:hover {
+      transform: none;
     }
 
     .select-card-header {
-      flex-wrap: wrap;
-      row-gap: 10px;
+      flex-wrap: nowrap;
+      margin-bottom: 12px;
+    }
+
+    .select-card-meta {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .select-card-num {
+      font-size: 1.15rem;
+    }
+
+    .select-card-pill {
+      font-size: 0.66rem;
+      padding: 2px 8px;
+    }
+
+    .check-status-label,
+    .select-card-desc {
+      display: none;
+    }
+
+    .select-card-title {
+      font-size: 1.05rem;
+      line-height: 1.25;
+      margin: 0 0 10px;
+    }
+
+    .select-card-tags {
+      gap: 4px;
+    }
+
+    .select-card-tags .mini-tag:nth-child(n+3) {
+      display: none;
+    }
+
+    .mini-tag {
+      font-size: 0.64rem;
+      padding: 2px 6px;
+    }
+
+    .card-span-full .select-card-header {
+      margin-bottom: 8px;
+    }
+    .card-span-full .select-card-meta {
+      flex-direction: row;
+      align-items: center;
+    }
+    .card-span-full .select-card-desc {
+      display: block;
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+    }
+    .card-span-full .select-card-tags .mini-tag:nth-child(n+3) {
+      display: inline-block;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .service-select-card {
+      padding: 16px 14px 14px;
     }
 
     .services-hero-section {
