@@ -82,16 +82,22 @@ export default {
           phone
         };
 
+        // Extract real visitor IP and User-Agent for Formspree spam reputation
+        const clientIp = request.headers.get('CF-Connecting-IP') || '';
+        const userAgent = request.headers.get('User-Agent') || '';
+
         // Dispatch to Formspree (for Email delivery) and Zoho Cliq (for instant team chat alert)
         const cliqMessage = formatCliqMessage(normalizedPayload);
 
         await Promise.allSettled([
-          // 1. Formspree Email
+          // 1. Formspree Email (with real client headers)
           fetch(FORMSPREE_ENDPOINT, {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json',
-              'Accept': 'application/json'
+              'Accept': 'application/json',
+              'X-Forwarded-For': clientIp,
+              'User-Agent': userAgent
             },
             body: JSON.stringify(normalizedPayload)
           }),
