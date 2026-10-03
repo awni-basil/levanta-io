@@ -18,6 +18,7 @@ interface ContactPayload {
   service?: string;
   timeline?: string;
   message?: string;
+  source?: string;
 }
 
 const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xvkgedqw';
@@ -32,10 +33,12 @@ function formatCliqMessage(data: ContactPayload): string {
   const service = data.service?.trim() || 'General Inquiry';
   const timeline = data.timeline?.trim() || 'Standard Delivery';
   const message = data.message?.trim() || 'No specific notes provided.';
+  const source = data.source?.trim() || 'Website';
 
   return [
     '🔔 *New Blueprint Inquiry Received!*',
     '',
+    `• *Source:* ${source}`,
     `• *Client Name:* ${fullName}`,
     `• *First Name:* ${firstName || 'N/A'}`,
     `• *Last Name:* ${lastName || 'N/A'}`,
@@ -47,7 +50,7 @@ function formatCliqMessage(data: ContactPayload): string {
     '*Project Scope / Requirements:*',
     message,
     '',
-    '⚡ _Delivered via Levanta Cloudflare Pipeline_'
+    '⚡ _Delivered via Levanta Pipeline_'
   ].join('\n');
 }
 
@@ -79,7 +82,8 @@ export default {
           last_name: lastName,
           name: fullName,
           email,
-          phone
+          phone,
+          source: payload.source?.trim() || 'Website'
         };
 
         // Extract real visitor IP and User-Agent for Formspree spam reputation

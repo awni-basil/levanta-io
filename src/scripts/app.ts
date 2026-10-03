@@ -395,7 +395,8 @@ export function initApp(): void {
           phone,
           service: serviceInput?.value || 'Website or Web App',
           timeline: timelineInput?.value || 'Standard Delivery',
-          message: messageInput?.value || ''
+          message: messageInput?.value || '',
+          source: 'Website'
         };
 
         if (FORM_ENDPOINT) {
