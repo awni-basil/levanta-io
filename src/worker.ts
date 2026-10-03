@@ -61,16 +61,24 @@ export default {
     // Handle Contact API pipeline
     if (url.pathname === '/api/contact' && request.method === 'POST') {
       try {
-        const payload = (await request.json()) as ContactPayload;
+        const rawAny = payload as Record<string, any>;
+        let firstName = (payload.first_name || rawAny['First Name'] || rawAny['first_name'] || '').trim();
+        let lastName = (payload.last_name || rawAny['Last Name'] || rawAny['last_name'] || '').trim();
+        const rawName = (payload.name || rawAny['Full Name'] || rawAny['full_name'] || '').trim();
 
-        const firstName = payload.first_name?.trim() || '';
-        const lastName = payload.last_name?.trim() || '';
-        const email = payload.email?.trim() || '';
-        const phone = payload.phone?.trim() || '';
-        const fullName = payload.name?.trim() || `${firstName} ${lastName}`.trim();
+        if (!firstName && rawName) {
+          const parts = rawName.split(' ');
+          firstName = parts[0] || 'Client';
+          lastName = parts.slice(1).join(' ') || '';
+        }
 
-        if (!firstName || !lastName || !email || !phone) {
-          return new Response(JSON.stringify({ error: 'First name, last name, email, and phone are required' }), {
+        const email = (payload.email || rawAny['Email'] || '').trim();
+        const phone = (payload.phone || rawAny['phone_number'] || rawAny['Phone Number'] || rawAny['Phone'] || '').trim();
+        const fullName = rawName || `${firstName} ${lastName}`.trim() || 'Meta Lead';
+        const source = (payload.source || rawAny['source'] || 'Meta Ads (Instagram / Facebook)').trim();
+
+        if (!email && !phone) {
+          return new Response(JSON.stringify({ error: 'At least an email or phone is required' }), {
             status: 400,
             headers: { 'Content-Type': 'application/json' }
           });
@@ -78,12 +86,12 @@ export default {
 
         const normalizedPayload = {
           ...payload,
-          first_name: firstName,
-          last_name: lastName,
+          first_name: firstName || 'Lead',
+          last_name: lastName || '',
           name: fullName,
-          email,
-          phone,
-          source: payload.source?.trim() || 'Website'
+          email: email || 'N/A',
+          phone: phone || 'N/A',
+          source
         };
 
         // Dispatch to Google Sheets (CRM logging + email to all @levanta-io.com) and Zoho Cliq (instant team chat alert)
