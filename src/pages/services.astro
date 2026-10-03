@@ -939,6 +939,7 @@ const SERVICES_DATA: ServiceDetail[] = [
   }
 
   .service-select-card {
+    min-width: 0;
     background: #ffffff;
     border: 1.5px solid var(--line);
     border-radius: 16px;
@@ -1536,6 +1537,15 @@ const SERVICES_DATA: ServiceDetail[] = [
   }
 
   @media (max-width: 640px) {
+    .service-select-card {
+      padding: 22px 18px;
+    }
+
+    .select-card-header {
+      flex-wrap: wrap;
+      row-gap: 10px;
+    }
+
     .services-hero-section {
       padding: 48px 0 32px;
     }

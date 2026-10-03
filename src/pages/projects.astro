@@ -664,7 +664,8 @@ import ContactForm from '../components/ContactForm.astro';
   .card-meta-row {
     display: flex;
     align-items: center;
-    gap: 8px;
+    flex-wrap: wrap;
+    gap: 4px 8px;
     font-size: 0.8rem;
     color: var(--text-3);
     font-family: var(--sans);
@@ -673,6 +674,17 @@ import ContactForm from '../components/ContactForm.astro';
 
   .meta-dot {
     color: var(--line);
+  }
+
+  .meta-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+  }
+
+  .meta-read {
+    white-space: nowrap;
   }
 
   .meta-client {

@@ -1995,3 +1995,15 @@ body.intro-done .hero-actions {
   border-radius: 4px;
   letter-spacing: 0.04em;
 }
+
+/* ── Mobile: keep fixed UI from stacking on top of the cookie notice ── */
+@media (max-width: 768px) {
+  .cookie-banner { padding-block: 14px; }
+  .cookie-inner { flex-direction: column; align-items: stretch; gap: 12px; }
+  .cookie-actions { flex-wrap: nowrap; gap: 10px; }
+  .cookie-actions .cookie-btn { flex: 1; padding: 0 12px; }
+  body:has(#cookie-consent-banner:not([style*="display"])) .whatsapp-float-container,
+  body:has(#cookie-consent-banner:not([style*="display"])) .mobile-sticky-bar {
+    display: none;
+  }
+}
