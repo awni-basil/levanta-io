@@ -25,7 +25,7 @@ export const en: TranslationDictionary = {
     estimator: "Calculator",
     faq: "FAQ",
     about: "About",
-    contact: "Contact",
+    contact: "Contact Us",
     cta: "Start a Project"
   },
   hero: {

@@ -25,7 +25,7 @@ export const tr: TranslationDictionary = {
     estimator: "Hesaplayıcı",
     faq: "SSS",
     about: "Hakkımızda",
-    contact: "İletişim",
+    contact: "Bize Ulaşın",
     cta: "Projeye Başla"
   },
   hero: {
