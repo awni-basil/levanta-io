@@ -11,7 +11,7 @@ const {
   title = "Levanta — Custom Software, Mobile Apps & AI Systems",
   description = "We build custom web platforms, mobile apps, business automation, and AI agents for companies in Istanbul, Amman, and the Gulf.",
   canonical = "https://levanta-io.com/",
-  ogImage = "https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png",
+  ogImage = "https://levanta-io.com/assets/images/brand/og-preview.png",
   schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -20,7 +20,7 @@ const {
         "@id": "https://levanta-io.com/#organization",
         "name": "Levanta",
         "url": "https://levanta-io.com/",
-        "logo": "https://levanta-io.com/assets/images/brand/levanta-logo-withbackground.png"
+        "logo": "https://levanta-io.com/assets/images/brand/og-square.png"
       },
       {
         "@type": "WebSite",
@@ -44,21 +44,32 @@ const {
 <link rel="alternate" hreflang="tr" href={`${canonical}?lang=tr`} />
 <link rel="alternate" hreflang="x-default" href={canonical} />
 
-<!-- Open Graph -->
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content={canonical} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={ogImage} />
+<meta property="og:image:secure_url" content={ogImage} />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Levanta — Custom Software, Mobile Apps & AI Systems" />
+<meta property="og:site_name" content="Levanta" />
 
-<!-- Twitter -->
+<!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImage} />
+<meta name="twitter:image:alt" content="Levanta — Custom Software, Mobile Apps & AI Systems" />
 
-<!-- Favicon -->
+<!-- Favicon & Mobile Touch Icons -->
 <link rel="icon" type="image/svg+xml" href="/assets/images/brand/favicon.svg" />
-<link rel="apple-touch-icon" href="/assets/images/brand/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/brand/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/apple-touch-icon.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
 
 <!-- Structured Data -->
 <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
