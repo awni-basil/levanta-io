@@ -62,14 +62,20 @@
       };
 
       // Determine initial language from query param or localStorage (defaulting to Turkish)
+      const LINKS_LANG_KEY = 'levanta_links_lang_v2';
+      try { localStorage.removeItem('levanta_links_lang'); } catch (e) {}
       const urlParams = new URLSearchParams(window.location.search);
       const urlLang = urlParams.get('lang');
-      let currentLang = (urlLang === 'en' || urlLang === 'ar' || urlLang === 'tr') ? urlLang : (localStorage.getItem('levanta_links_lang') || 'tr');
+      let storedLinksLang = null;
+      try { storedLinksLang = localStorage.getItem(LINKS_LANG_KEY); } catch (e) {}
+      let currentLang = (urlLang === 'en' || urlLang === 'ar' || urlLang === 'tr') ? urlLang : (storedLinksLang || 'tr');
 
-      function applyLanguage(lang) {
+      function applyLanguage(lang, persist) {
         if (!dict[lang]) lang = 'tr';
         currentLang = lang;
-        localStorage.setItem('levanta_links_lang', lang);
+        if (persist) {
+          try { localStorage.setItem(LINKS_LANG_KEY, lang); } catch (e) {}
+        }
         const t = dict[lang];
         const html = document.documentElement;
 
@@ -106,7 +112,7 @@
       }
 
       // Initial apply
-      applyLanguage(currentLang);
+      applyLanguage(currentLang, false);
 
       // Language dropdown toggle
       const langToggleBtn = document.getElementById('lang-toggle-btn');
@@ -123,7 +129,7 @@
           btn.addEventListener('click', function () {
             const chosen = this.getAttribute('data-lang-choice');
             if (chosen) {
-              applyLanguage(chosen);
+              applyLanguage(chosen, true);
               langMenu.classList.remove('open');
               langToggleBtn.setAttribute('aria-expanded', 'false');
             }

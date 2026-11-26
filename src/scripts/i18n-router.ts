@@ -11,6 +11,7 @@ import type { SupportedLanguage, TranslationDictionary } from '../types/i18n';
 const DICTIONARIES: Record<SupportedLanguage, TranslationDictionary> = { tr, en, ar };
 const SUPPORTED_LANGUAGES: SupportedLanguage[] = ['tr', 'en', 'ar'];
 const DEFAULT_LANGUAGE: SupportedLanguage = 'tr';
+const LOCALE_STORAGE_KEY = 'lv_locale_v2';
 
 export class I18nRouter {
   public static instance: I18nRouter | null = null;
@@ -40,10 +41,15 @@ export class I18nRouter {
       return urlLang;
     }
 
-    // 2. LocalStorage preference (only set when the user explicitly switches language)
-    const storedLang = localStorage.getItem('lv_locale')?.toLowerCase() as SupportedLanguage | undefined;
-    if (storedLang && SUPPORTED_LANGUAGES.includes(storedLang)) {
-      return storedLang;
+    // 2. LocalStorage preference (versioned key so legacy 'en' defaults from before Turkish launch are cleared)
+    try {
+      localStorage.removeItem('lv_locale');
+      const storedLang = localStorage.getItem(LOCALE_STORAGE_KEY)?.toLowerCase() as SupportedLanguage | undefined;
+      if (storedLang && SUPPORTED_LANGUAGES.includes(storedLang)) {
+        return storedLang;
+      }
+    } catch {
+      // Ignore storage access restrictions
     }
 
     return DEFAULT_LANGUAGE;
@@ -70,7 +76,11 @@ export class I18nRouter {
     if (!SUPPORTED_LANGUAGES.includes(lang) || lang === this.currentLang) return;
     this.currentLang = lang;
     this.dict = DICTIONARIES[lang];
-    localStorage.setItem('lv_locale', lang);
+    try {
+      localStorage.setItem(LOCALE_STORAGE_KEY, lang);
+    } catch {
+      // Ignore storage access restrictions
+    }
 
     // Update URL query state without page reload
     const url = new URL(window.location.href);
