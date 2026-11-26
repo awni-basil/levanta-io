@@ -8,9 +8,9 @@ import { ar } from '../i18n/ar';
 import { tr } from '../i18n/tr';
 import type { SupportedLanguage, TranslationDictionary } from '../types/i18n';
 
-const DICTIONARIES: Record<SupportedLanguage, TranslationDictionary> = { en, ar, tr };
-const SUPPORTED_LANGUAGES: SupportedLanguage[] = ['en', 'ar', 'tr'];
-const DEFAULT_LANGUAGE: SupportedLanguage = 'en';
+const DICTIONARIES: Record<SupportedLanguage, TranslationDictionary> = { tr, en, ar };
+const SUPPORTED_LANGUAGES: SupportedLanguage[] = ['tr', 'en', 'ar'];
+const DEFAULT_LANGUAGE: SupportedLanguage = 'tr';
 
 export class I18nRouter {
   public static instance: I18nRouter | null = null;
@@ -40,16 +40,10 @@ export class I18nRouter {
       return urlLang;
     }
 
-    // 2. LocalStorage preference
+    // 2. LocalStorage preference (only set when the user explicitly switches language)
     const storedLang = localStorage.getItem('lv_locale')?.toLowerCase() as SupportedLanguage | undefined;
     if (storedLang && SUPPORTED_LANGUAGES.includes(storedLang)) {
       return storedLang;
-    }
-
-    // 3. Browser Accept-Language
-    const browserLang = (navigator.language || '').substring(0, 2).toLowerCase() as SupportedLanguage;
-    if (SUPPORTED_LANGUAGES.includes(browserLang)) {
-      return browserLang;
     }
 
     return DEFAULT_LANGUAGE;
@@ -163,10 +157,15 @@ export class I18nRouter {
     // Hero title special treatment if present
     const heroTitle = document.getElementById('hero-title');
     if (heroTitle) {
-      if (lang === 'en') {
+      if (lang === 'tr') {
+        heroTitle.innerHTML = '<span class="headline-row"><span class="headline-word">Özel</span> <span class="headline-word">Yazılım</span></span><span class="headline-row"><span class="headline-word">ve</span> <span class="headline-word">Yapay</span> <span class="headline-word">Zeka.</span></span>';
+        heroTitle.setAttribute('aria-label', 'Özel Yazılım ve Yapay Zeka.');
+      } else if (lang === 'en') {
         heroTitle.innerHTML = '<span class="headline-row"><span class="headline-word">Custom</span> <span class="headline-word">Software</span></span><span class="headline-row"><span class="headline-word">&amp;</span> <span class="headline-word">AI</span> <span class="headline-word">Solutions.</span></span>';
+        heroTitle.setAttribute('aria-label', 'Custom Software & AI Solutions.');
       } else if (this.dict.hero?.title) {
         heroTitle.textContent = this.dict.hero.title;
+        heroTitle.setAttribute('aria-label', this.dict.hero.title);
       }
     }
 

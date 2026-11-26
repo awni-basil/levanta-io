@@ -2,8 +2,8 @@ import type { TranslationDictionary } from '../types/i18n';
 
 export const en: TranslationDictionary = {
   meta: {
-    title: "Levanta — Custom Websites, Mobile Apps & AI Assistants",
-    description: "We design and build fast custom websites, mobile apps, business automation, and 24/7 WhatsApp AI assistants for businesses in Istanbul, Amman, Riyadh, and Dubai."
+    title: "Levanta — Custom Websites, Mobile Apps & AI Assistants | Turkey",
+    description: "Based in Istanbul, Turkey — we design and build fast custom websites, mobile apps, business automation, and 24/7 WhatsApp AI assistants for growing businesses."
   },
   services_meta: {
     title: "Our Services — Custom Software, Mobile Apps & AI Systems | Levanta",
@@ -11,11 +11,11 @@ export const en: TranslationDictionary = {
   },
   projects_meta: {
     title: "Projects & Case Studies — Custom Software, Mobile Apps & AI | Levanta",
-    description: "Explore production web platforms, cross-platform mobile apps, self-hosted automation, and bilingual AI agents deployed across Istanbul, Amman, Riyadh, and Dubai."
+    description: "Explore production web platforms, cross-platform mobile apps, self-hosted automation, and multilingual AI agents engineered in Istanbul for businesses across Turkey."
   },
   blog_meta: {
     title: "Engineering & Business Insights — Custom Software, Automation & AI | Levanta",
-    description: "In-depth guides, architectural blueprints, and executive technology insights for founders and leaders across the Middle East and Turkey."
+    description: "In-depth guides, architectural blueprints, and executive technology insights for founders and leaders building businesses in Turkey."
   },
   nav: {
     home: "Home",
@@ -29,34 +29,38 @@ export const en: TranslationDictionary = {
     cta: "Start a Project"
   },
   hero: {
-    eyebrow: "Istanbul · Amman · Riyadh · Dubai",
-    title: "Websites, Mobile Apps & AI That Grow Your Business.",
-    subtitle: "We build high-speed websites, custom mobile apps, and 24/7 WhatsApp AI assistants that run your business on autopilot. 100% owned by you — with zero monthly platform fees.",
+    eyebrow: "Istanbul · Turkey",
+    title: "Custom Software & AI Solutions.",
+    subtitle: "Based in Istanbul, Turkey — we build high-speed websites, custom mobile apps, business automation, and 24/7 WhatsApp AI assistants that run your business on autopilot. 100% owned by you — with zero monthly platform fees.",
     cta: "Start a Project",
     secondary: "Explore Services"
   },
   metrics: {
     ownership: {
+      val: "100%",
       label: "100% Yours Forever",
       sub: "No monthly platform fees, subscriptions, or lock-in. Every line of code belongs to you."
     },
     speed: {
+      val: "< 1 s",
       label: "Sub-Second Loading",
       sub: "Opens instantly on every phone and laptop to keep your visitors engaged."
     },
     automation: {
+      val: "20+ Hrs",
       label: "20+ Hours Saved Weekly",
       sub: "Connect your WhatsApp, invoicing, and CRM so repetitive tasks run on autopilot."
     },
     ai: {
+      val: "24/7",
       label: "24/7 AI Availability",
-      sub: "Smart bilingual assistants that capture leads and answer inquiries day and night."
+      sub: "Smart multilingual assistants that capture leads and answer inquiries day and night."
     }
   },
   about: {
     eyebrow: "About Levanta",
-    title: "Built for Growing Businesses Across the Middle East.",
-    desc: "Levanta is a technology and AI development agency operating across Istanbul, Amman, Riyadh, and Dubai. We build everything from scratch — no templates, no shortcuts, no recurring platform fees. Just clean, fast, fully-owned software."
+    title: "Built in Turkey.\nTrusted by Growing Businesses.",
+    desc: "Levanta is an Istanbul-based custom software and AI engineering studio serving businesses across Turkey and beyond. We build everything from scratch — no templates, no shortcuts, no recurring platform fees. Just clean, fast, fully-owned software."
   },
   quote: {
     text: "Every growing business deserves software built specifically for how they work — not adapted from a rigid template someone else made."
@@ -97,9 +101,9 @@ export const en: TranslationDictionary = {
     ai: {
       badge: "AI Assistants",
       title: "WhatsApp & Website AI Assistants",
-      desc: "Intelligent AI chatbots trained on your real products, pricing, and company policies. They answer inquiries, qualify leads, and book sales on WhatsApp 24/7 in Arabic and English.",
+      desc: "Intelligent AI chatbots trained on your real products, pricing, and company policies. They answer inquiries, qualify leads, and book sales on WhatsApp 24/7 in Turkish, English, and Arabic.",
       cta: "Inquire About AI",
-      tag1: "Arabic & English",
+      tag1: "Turkish, English & Arabic",
       tag2: "Works on WhatsApp",
       tag3: "Available 24/7",
       tag4: "Learns Your Business"
@@ -224,30 +228,30 @@ export const en: TranslationDictionary = {
     m2: "Mobile Apps",
     m3: "Business Automation",
     m4: "Istanbul",
-    m5: "Amman",
-    m6: "Riyadh",
-    m7: "Dubai",
+    m5: "Ankara",
+    m6: "Izmir",
+    m7: "Turkey",
     m8: "AI Assistants",
     m9: "WhatsApp Integration",
     m10: "100% Code Ownership"
   },
   markets: {
-    eyebrow: "Where We Work",
-    title: "Three hubs. One focused engineering team.",
+    eyebrow: "Based in Turkey",
+    title: "Headquartered in Istanbul. Engineering across Turkey.",
     istanbul: {
       name: "Istanbul",
-      region: "Turkey · Europe Hub",
-      desc: "Engineering, core software architecture, and client partnerships."
+      region: "Turkey · Headquarters",
+      desc: "Core software architecture, high-concurrency commerce platforms, and client partnerships."
     },
     amman: {
-      name: "Amman",
-      region: "Jordan · Levant Operations",
-      desc: "Arabic language AI delivery and regional operations across the Middle East."
+      name: "Ankara",
+      region: "Turkey · Enterprise & Industry",
+      desc: "Enterprise integrations, KVKK-compliant data infrastructure, and back-office automation."
     },
     gulf: {
-      name: "The Gulf",
-      region: "Saudi Arabia · UAE",
-      desc: "Enterprise solutions, ZATCA e-invoicing compliance, and private portals across Riyadh and Dubai."
+      name: "Izmir & Across Turkey",
+      region: "Turkey · Commerce & Export",
+      desc: "Multilingual AI assistants (Turkish, English, Arabic), mobile apps, and e-Fatura integration."
     }
   },
   testimonials: {
@@ -260,19 +264,19 @@ export const en: TranslationDictionary = {
     t2: {
       quote: "The WhatsApp AI assistant answers customer inquiries overnight and books qualified meetings directly on our calendar. Our sales closed 40% faster in the first quarter after launch.",
       role: "Managing Director",
-      company: "Amman Clinic Group"
+      company: "Bosphorus Specialty Clinic"
     },
     t3: {
       quote: "Their automation connected our CRM, WhatsApp, and invoicing. It eliminated 30+ hours of manual data entry every week and our team has never looked back.",
       role: "Chief Operating Officer",
-      company: "Riyadh Assets"
+      company: "Anatolia Real Estate"
     }
   },
   work: {
     pill: "Case Studies & Projects",
     eyebrow: "Recent Work",
     title: "Recent Projects & Proven Results",
-    subtitle: "Real software we've built, deployed, and scaled for companies in Istanbul, Amman, Riyadh, and Dubai.",
+    subtitle: "Real software we've built, deployed, and scaled from our Istanbul base for companies across Turkey.",
     featured_badge: "Featured Story",
     read_story: "Read Case Study",
     read_more: "View Details",
@@ -285,7 +289,7 @@ export const en: TranslationDictionary = {
       title:   "Rebuilding an Istanbul Retail Store for 3× Peak Traffic and 0.7s Load Times",
       desc:    "A high-volume Turkish fashion brand was losing sales due to slow loading speeds and paying expensive platform fees. We rebuilt their storefront from scratch with instant search, sub-second checkout, and automated multi-warehouse sync.",
       quote:   "\"Levanta delivered our platform on schedule. Load time dropped from 4.2s to 0.7s and peak holiday sales ran at 3× traffic without a single hiccup.\"",
-      author:  "Murat K. · Head of Technology, Istanbul Retail Group",
+      author:  "Burak Demir · CTO, Istanbul Retail Group",
       tech1:   "Loads in 0.7s",
       tech2:   "Zero Platform Fees",
       tech3:   "3× Peak Capacity",
@@ -293,33 +297,33 @@ export const en: TranslationDictionary = {
     },
     c2: {
       badge:   "Automation",
-      market:  "Riyadh, KSA",
+      market:  "Ankara, Turkey",
       service: "Real Estate Automation",
       date:    "July 2026",
       read_time: "3 min read",
-      client:  "Riyadh Assets",
-      title:   "Automating Commercial Property Leases to Save a Riyadh Firm 32+ Hours Weekly",
-      desc:    "Connected their CRM, SADAD banking, and automated contract renewals so leases, invoices, and tenant follow-ups execute automatically without spreadsheets or manual entry.",
+      client:  "Anatolia Real Estate",
+      title:   "Automating Commercial Property Leases to Save an Ankara Firm 32+ Hours Weekly",
+      desc:    "Connected their CRM, automated bank payment reconciliation, GİB e-Fatura, and contract renewals so leases, invoices, and tenant follow-ups execute automatically without spreadsheets or manual entry.",
       quote:   "\"Saved our operations team 32+ hours every week. Lease renewals and billing execute automatically without missed deadlines or spreadsheet errors.\"",
-      author:  "Faisal Al-Otaibi · COO, Riyadh Assets",
+      author:  "Kerem Aydın · Managing Partner, Anatolia Real Estate",
       tech1:   "32+ Hours Saved Weekly",
-      tech2:   "SADAD Billing Ready",
+      tech2:   "e-Fatura & Bank API",
       tech3:   "Zero Manual Entry",
       tech4:   "Node.js + PostgreSQL"
     },
     c3: {
       badge:   "AI Assistant",
-      market:  "Amman, Jordan",
+      market:  "Istanbul, Turkey",
       service: "Healthcare AI",
       date:    "June 2026",
       read_time: "2 min read",
-      client:  "Amman Specialty Care",
-      title:   "Bilingual WhatsApp AI Concierge That Resolves 92% of Patient Inquiries 24/7",
-      desc:    "Deployed an intelligent WhatsApp assistant for a premier medical clinic in Amman. Handles appointment bookings, doctor schedules, and patient FAQs in Arabic and English around the clock.",
+      client:  "Bosphorus Specialty Clinic",
+      title:   "Multilingual WhatsApp AI Concierge That Resolves 92% of Patient Inquiries 24/7",
+      desc:    "Deployed an intelligent WhatsApp assistant for a premier medical clinic in Istanbul. Handles appointment bookings, doctor schedules, and patient FAQs in Turkish, English, and Arabic around the clock.",
       quote:   "\"Resolves 92% of inquiries instantly at any hour. No hold times, zero missed bookings, and our front desk administrative load dropped by half.\"",
-      author:  "Dr. Zein H. · Medical Director, Amman Specialty Care",
+      author:  "Dr. Selin Kaya · Clinic Director, Bosphorus Specialty Clinic",
       tech1:   "92% Automated Bookings",
-      tech2:   "Arabic & English",
+      tech2:   "Turkish, English & Arabic",
       tech3:   "24/7 Zero Wait Time",
       tech4:   "WhatsApp API"
     },
@@ -331,7 +335,7 @@ export const en: TranslationDictionary = {
       read_time: "4 min read",
       client:  "Bosphorus Trans",
       title:   "Cross-Border Fleet Dispatcher Tracking 1,200+ Freight Containers in Real Time",
-      desc:    "Engineered a live tracking portal and automated customs manifest generator for a regional shipping operator, reducing 3-hour customs paperwork down to 4 minutes.",
+      desc:    "Engineered a live tracking portal and automated customs manifest generator for a Turkey-based shipping operator, reducing 3-hour customs paperwork down to 4 minutes.",
       quote:   "\"Manifest processing that took 3 hours per convoy now executes in 4 minutes. A game-changing acceleration in our cross-border dispatch velocity.\"",
       author:  "Selim Yılmaz · VP of Logistics, Bosphorus Trans",
       tech1:   "65% Faster Customs",
@@ -341,31 +345,31 @@ export const en: TranslationDictionary = {
     },
     c5: {
       badge:   "Web Platform",
-      market:  "Dubai (DIFC)",
+      market:  "Istanbul, Turkey",
       service: "Wealth Management Portal",
       date:    "March 2026",
       read_time: "3 min read",
-      client:  "Apex MENA Capital",
-      title:   "Institutional Client Portal & Encrypted Document Vault for a Dubai Wealth Firm",
-      desc:    "Architected a secure private banking portal with AES-256 encrypted document vaults, automated quarterly PDF performance reports, and biometric login compliant with DIFC standards.",
-      quote:   "\"Cleared DIFC compliance audits on first review. It provides our high-net-worth investors with an elite, private banking grade digital experience.\"",
-      author:  "Karim Mansoor · Managing Partner, Apex MENA Capital",
+      client:  "Marmara Asset Management",
+      title:   "Institutional Client Portal & Encrypted Document Vault for an Istanbul Asset Manager",
+      desc:    "Architected a secure investor portal with AES-256 encrypted document vaults, automated quarterly PDF performance reports, and biometric login compliant with KVKK and SPK standards.",
+      quote:   "\"Cleared security and KVKK compliance audits on first review. It provides our investors with an elite, private banking grade digital experience.\"",
+      author:  "Emre Özkan · Managing Partner, Marmara Asset Management",
       tech1:   "Bank-Grade Encryption",
-      tech2:   "DIFC Compliant",
+      tech2:   "KVKK & SPK Compliant",
       tech3:   "Instant PDF Reports",
       tech4:   "Node.js + PostgreSQL"
     },
     c6: {
       badge:   "Mobile App",
-      market:  "Amman & Istanbul",
+      market:  "Izmir & Istanbul",
       service: "B2B Wholesale Ordering",
       date:    "April 2026",
       read_time: "3 min read",
-      client:  "Zaytouna Foods",
+      client:  "Aegean Food Supply",
       title:   "B2B Wholesale Ordering App Serving 350+ Restaurants with Zero Order Errors",
       desc:    "Replaced four disjointed SaaS tools with one dedicated ordering app. Restaurant orders flow directly to kitchen dispatch with real-time inventory locking and route optimization.",
       quote:   "\"We replaced four disjointed SaaS tools with one platform built specifically for us. Order errors dropped to zero and weekly volume is up 45%.\"",
-      author:  "Omar Al-Khatib · Head of Distribution, Zaytouna Foods",
+      author:  "Caner Arslan · Head of Distribution, Aegean Food Supply",
       tech1:   "45% Higher Fulfillment",
       tech2:   "Sub-500ms Search",
       tech3:   "350+ Restaurants Served",
@@ -373,16 +377,16 @@ export const en: TranslationDictionary = {
     },
     c7: {
       badge:   "Automation",
-      market:  "Riyadh & Amman",
+      market:  "Istanbul & Bursa",
       service: "Electronic Invoicing",
       date:    "February 2026",
       read_time: "3 min read",
-      client:  "Horizon Gulf",
-      title:   "Automated Multi-Entity VAT & Electronic Billing Engine Across KSA & Jordan",
-      desc:    "Built an automated billing hub for a regional holding company, eliminating manual tax reporting discrepancies and syncing multi-currency sales ledgers automatically.",
-      quote:   "\"ZATCA clearance was approved on day one without a single audit issue. It unified all four of our regional subsidiaries into one fast ledger.\"",
-      author:  "Tariq Al-Ghamdi · Financial Controller, Horizon Gulf Holdings",
-      tech1:   "100% ZATCA Compliant",
+      client:  "Kuzey Group Holdings",
+      title:   "Automated Multi-Entity GİB e-Fatura, e-Arşiv & VAT Billing Engine in Turkey",
+      desc:    "Built an automated billing hub for a Turkey-based holding company, eliminating manual tax reporting discrepancies and syncing multi-currency sales ledgers with GİB e-Fatura automatically.",
+      quote:   "\"GİB e-Fatura and e-Arşiv integration worked flawlessly from day one. It unified all four of our Turkish subsidiaries into one fast ledger.\"",
+      author:  "Hakan Çelik · Financial Controller, Kuzey Group Holdings",
+      tech1:   "100% GİB e-Fatura Ready",
       tech2:   "Multi-Currency Invoicing",
       tech3:   "Zero Ledger Discrepancies",
       tech4:   "PostgreSQL + Node.js"
@@ -391,10 +395,15 @@ export const en: TranslationDictionary = {
   contact: {
     chips: {
       web: "Website or Web App",
+      web_desc: "Custom portals, high-speed storefronts, SaaS platforms",
       mobile: "Mobile App",
+      mobile_desc: "Dedicated iOS and Android mobile apps for your customers",
       automation: "Business Automation",
+      automation_desc: "Self-hosted n8n pipelines, CRM sync, automated WhatsApp triggers",
       ai: "AI Assistant",
-      full: "Full Package / Retainer"
+      ai_desc: "24/7 WhatsApp AI concierge and custom knowledge base bots",
+      full: "Full Package / Retainer",
+      full_desc: "Dedicated senior engineering team for ongoing development & SLA"
     },
     eyebrow: "Start a Project",
     title: "Tell us what you're building.",
@@ -445,22 +454,29 @@ export const en: TranslationDictionary = {
       lastNamePlaceholder: "Last name",
       namePlaceholder: "Your full name",
       emailPlaceholder: "your@company.com",
-      phonePlaceholder: "+90 ... / +962 ... / +966 ...",
+      phonePlaceholder: "+90 5XX XXX XX XX",
       messagePlaceholder: "Describe what the system should do, user flows, or tools to connect...",
       submit: "Request Technical Blueprint",
       success: "Inquiry received! A senior engineer will review your scope and follow up within one business day.",
       error: "Something went wrong. Please try again or email us directly.",
-      rateLimit: "Please wait a moment before sending another message."
+      rateLimit: "Please wait a moment before sending another message.",
+      scope_label: "Scope:"
     },
     success: {
       title: "Technical Blueprint Request Received!",
       sub: "Thank you! Our engineering team has received your project details and will review your technical scope within one business day.",
-      reset: "Start Another Request"
+      reset: "Start Another Request",
+      client_label: "Client:",
+      focus_label: "Project Focus:",
+      delivery_label: "Target Delivery:",
+      contact_label: "Email & Phone:",
+      wa_engineer: "WhatsApp Senior Engineer"
     },
     phone: "+90 533 257 0383",
     phone_label: "Direct Call",
+    email_label: "Direct Email",
     whatsapp_label: "WhatsApp Direct",
-    whatsapp_cta: "Chat on WhatsApp"
+    whatsapp_cta: "Instant Response →"
   },
   whatsapp: {
     defaultMsg: "Hello Levanta, I'm interested in discussing a project (custom software, web, mobile, or AI). Could we connect?",
@@ -473,10 +489,14 @@ export const en: TranslationDictionary = {
     whatsapp: "WhatsApp"
   },
   footer: {
-    tagline: "Custom Software & AI for the Modern Middle East.",
+    tagline: "Turkey-Based Custom Software & AI Solutions.",
+    quick_links: "Quick Links",
+    legal: "Legal",
+    social: "Social Media",
+    copy: "© 2026 Levanta. All rights reserved.",
     markets: "Markets",
-    terms: "Terms",
-    privacy: "Privacy"
+    terms: "Terms of Service",
+    privacy: "Privacy Policy"
   },
   cookies: {
     notice: "We use essential cookies to keep this website running. By continuing, you agree.",
@@ -487,13 +507,13 @@ export const en: TranslationDictionary = {
     hero: {
       eyebrow: "About Levanta",
       title: "We build software\nthat belongs to you.",
-      subtitle: "Levanta is a boutique systems engineering and digital architecture firm operating across Istanbul, Amman, and the Gulf. We build high-performance platforms, automated infrastructure, and custom AI systems from scratch — with zero templates, zero monthly platform rent, and 100% intellectual property ownership from day one.",
+      subtitle: "Levanta is a boutique systems engineering and digital architecture firm based in Istanbul, Turkey. We build high-performance platforms, automated infrastructure, and custom AI systems from scratch — with zero templates, zero monthly platform rent, and 100% intellectual property ownership from day one.",
       stat1_val: "100%",
       stat1_lbl: "Client IP Ownership",
       stat2_val: "0%",
       stat2_lbl: "Monthly Platform Rent",
-      stat3_val: "3 Hubs",
-      stat3_lbl: "Istanbul · Amman · Gulf",
+      stat3_val: "Istanbul",
+      stat3_lbl: "Turkey-Based Engineering",
       stat4_val: "< 0.8s",
       stat4_lbl: "Sub-Second Speed"
     },
@@ -514,7 +534,7 @@ export const en: TranslationDictionary = {
     insights: {
       eyebrow: "Insights & Practice",
       title: "How we think about software.",
-      subtitle: "What we've learned engineering custom digital systems for growing businesses across the Middle East.",
+      subtitle: "What we've learned engineering custom digital systems for growing businesses across Turkey.",
       a1_tag: "Custom Architecture",
       a1_date: "Core Discipline",
       a1_title: "Why Off-the-Shelf Platforms Eventually Work Against You",
@@ -529,27 +549,27 @@ export const en: TranslationDictionary = {
       a2_intro: "Think about the tasks your team repeats every single day: copying customer records between systems, sending identical follow-up messages, and manually updating disconnected spreadsheets. Together, they quietly consume 20 to 40 hours every week.",
       a2_p1: "Business automation resolves this by seamlessly connecting your tools so they work together automatically. Your customer database, WhatsApp API, email, invoicing, and inventory can all be linked so that an action in one tool triggers the right downstream actions across all others — without anyone having to touch a button.",
       a2_p2: "The logic is straightforward: when a qualified enquiry arrives on WhatsApp, automatically capture the contact details, dispatch a personalized confirmation, and notify the sales team with full context. We engineer that logic, integrate your apps, test every edge case, and leave it running flawlessly day and night.",
-      a2_quote: "For a Saudi property company, connecting customer tracking with billing workflows eliminated over 30 hours of manual administration per week, enabling the sales team to handle 40% more clients with the same headcount.",
+      a2_quote: "For an Ankara commercial property firm, connecting customer tracking with GİB e-Fatura billing workflows eliminated over 30 hours of manual administration per week, enabling the sales team to handle 40% more clients with the same headcount.",
       a2_takeaway: "The result isn't just saved time: it means zero data entry errors, instant customer follow-ups, and a team completely focused on work that moves the business forward.",
-      a3_tag: "Bilingual AI Systems",
+      a3_tag: "Multilingual AI Systems",
       a3_date: "Core Discipline",
       a3_title: "What an AI Assistant Can Actually Do for Your Business",
       a3_intro: "You have probably encountered generic website chatbots — the kind that can only answer five rigid questions before telling you to contact customer support. What we engineer is fundamentally different.",
-      a3_p1: "A generic chatbot follows a rigid script and breaks down the moment someone asks a question outside its pre-written tree. A custom AI concierge, by contrast, understands natural language nuance. Customers can ask the same question in multiple ways, in Arabic or English, and receive an accurate, contextual answer.",
+      a3_p1: "A generic chatbot follows a rigid script and breaks down the moment someone asks a question outside its pre-written tree. A custom AI concierge, by contrast, understands natural language nuance. Customers can ask the same question in multiple ways — in Turkish, English, or Arabic — and receive an accurate, contextual answer.",
       a3_p2: "What makes our AI assistants especially powerful is that they are trained directly on your business data: your product catalog, pricing structures, return policies, and operational FAQs. They answer questions, qualify leads, schedule appointments, and hand off conversations to a human when genuine nuance is needed.",
-      a3_quote: "For a logistics company in Amman, our AI concierge handles 92% of customer inquiries in Arabic and English around the clock. The human support team now focuses exclusively on the 8% of complex cases that genuinely require human attention.",
-      a3_takeaway: "An AI concierge operates on WhatsApp and your website 24/7/365 — delivering instant answers at 3 a.m. on a Friday and producing immediate, measurable commercial ROI."
+      a3_quote: "For a specialty clinic in Istanbul, our AI concierge handles 92% of patient inquiries in Turkish, English, and Arabic around the clock. The human support team now focuses exclusively on the 8% of complex cases that genuinely require human attention.",
+      a3_takeaway: "An AI concierge operates on WhatsApp and your website 24/7/365 — delivering instant answers at 3 a.m. and producing immediate, measurable commercial ROI."
     },
     hubs: {
-      eyebrow: "Regional Footprint",
-      title: "Three hubs. One engineering standard.",
-      subtitle: "Operating across the primary commercial centers of the Middle East.",
+      eyebrow: "Based in Turkey",
+      title: "Headquartered in Istanbul. Engineering across Turkey.",
+      subtitle: "Delivering custom digital infrastructure for businesses across Turkey's leading commercial and industrial centers.",
       h1_city: "Istanbul",
-      h1_desc: "Large-scale web platforms, high-concurrency commerce architecture & robust infrastructure.",
-      h2_city: "Amman",
-      h2_desc: "Bespoke multilingual AI systems, Arabic conversational models & intelligent back-office automation.",
-      h3_city: "Riyadh & Gulf",
-      h3_desc: "Enterprise integrations, regulatory compliance (PDPL/KVKK) & commercial digital architecture."
+      h1_desc: "Our headquarters. Large-scale web platforms, high-concurrency commerce architecture & robust cloud infrastructure.",
+      h2_city: "Ankara",
+      h2_desc: "Enterprise integrations, KVKK-compliant data architecture, GİB e-Fatura & intelligent back-office automation.",
+      h3_city: "Izmir & Across Turkey",
+      h3_desc: "Multilingual AI systems (Turkish, English, Arabic), mobile apps & export-oriented digital platforms."
     },
     cta: {
       eyebrow: "Work With Us",
@@ -560,8 +580,8 @@ export const en: TranslationDictionary = {
     }
   },
   about_meta: {
-    title: "About Levanta — Custom Software & AI for the Middle East",
-    description: "Learn about Levanta — a software and AI development agency operating across Istanbul, Amman, and the Gulf."
+    title: "About Levanta — Turkey-Based Custom Software & AI",
+    description: "Learn about Levanta — an Istanbul, Turkey-based custom software and AI engineering studio."
   },
   terms_meta: {
     title: "Terms of Service — Levanta",
@@ -569,7 +589,7 @@ export const en: TranslationDictionary = {
   },
   privacy_meta: {
     title: "Privacy Policy — Levanta",
-    description: "Levanta's Privacy Policy — how we collect, use, and protect your personal data in accordance with GDPR, KVKK, and the Saudi PDPL."
+    description: "Levanta's Privacy Policy — how we collect, use, and protect your personal data in accordance with Turkey's KVKK and EU GDPR."
   },
   terms: {
     back: "← Back to Site",
@@ -578,7 +598,7 @@ export const en: TranslationDictionary = {
     intro1: "Please read these Terms of Service (\"Terms\") carefully before using the website located at <a href=\"https://levanta-io.com\">levanta-io.com</a> or engaging Levanta's professional services. These Terms constitute a legally binding agreement between you and Levanta Digital Infrastructure Ltd. (\"Levanta\", \"we\", \"us\", or \"our\").",
     intro2: "By accessing this website or entering into a service engagement with Levanta, you confirm that you have read, understood, and agree to be bound by these Terms. If you do not agree, you must not use this website or our services.",
     s1_title: "1. About Levanta",
-    s1_p1: "Levanta is a digital infrastructure firm providing services including web and platform development, CRM integration, business automation, and cross-border digital commerce consulting. We operate primarily across Turkey, Jordan, the United Arab Emirates, and Saudi Arabia.",
+    s1_p1: "Levanta is a Turkey-based digital infrastructure and software engineering firm providing web and platform development, mobile apps, CRM integration, business automation, and custom AI systems. Headquartered in Istanbul, we serve clients across Turkey and internationally.",
     s1_p2: "For any queries regarding these Terms, please contact us at: <a href=\"mailto:legal@levanta-io.com\">legal@levanta-io.com</a>.",
     s2_title: "2. Scope of Services",
     s2_p1: "All professional engagements between Levanta and a client are governed by a separate written agreement (a \"Statement of Work\" or \"Service Agreement\") executed between the parties. These Terms apply to the use of this website and, where no separate agreement exists, to any preliminary discussions or correspondence.",
@@ -614,7 +634,7 @@ export const en: TranslationDictionary = {
     s10_p1: "Either party may terminate a Service Agreement by providing written notice in accordance with the notice period specified therein. In the absence of an agreed notice period, a minimum of <strong>30 calendar days' written notice</strong> is required.",
     s10_p2: "Upon termination, the client is responsible for all fees for work completed up to the termination date. Levanta will deliver all completed work product upon receipt of outstanding payment.",
     s11_title: "11. Data Protection",
-    s11_p1: "Levanta processes personal data in accordance with its <a href=\"privacy.html\">Privacy Policy</a> and applicable data protection laws, including the EU General Data Protection Regulation (GDPR), the Turkish Personal Data Protection Law (KVKK), and the Saudi Personal Data Protection Law (PDPL) where applicable. Where Levanta processes personal data on behalf of a client, the parties shall enter into a separate Data Processing Agreement as required by Article 28 of the GDPR.",
+    s11_p1: "Levanta processes personal data in accordance with its <a href=\"/privacy\">Privacy Policy</a> and applicable data protection laws, including the Turkish Personal Data Protection Law (KVKK, Law No. 6698) and the EU General Data Protection Regulation (GDPR) where applicable. Where Levanta processes personal data on behalf of a client, the parties shall enter into a separate Data Processing Agreement as required by Article 28 of the GDPR.",
     s12_title: "12. Governing Law and Dispute Resolution",
     s12_p1: "These Terms and any dispute arising out of or in connection with them shall be governed by and construed in accordance with the laws of the <strong>Republic of Turkey</strong>, without regard to its conflict of law provisions.",
     s12_p2: "The parties agree to first attempt to resolve any dispute through good-faith negotiation. If the dispute is not resolved within 30 days of written notice, it shall be submitted to the exclusive jurisdiction of the courts of Istanbul, Turkey.",
@@ -625,19 +645,19 @@ export const en: TranslationDictionary = {
     s15_title: "15. Contact",
     s15_intro: "For questions or concerns regarding these Terms of Service, please contact:",
     s15_email: "<strong>Email:</strong> <a href=\"mailto:legal@levanta-io.com\">legal@levanta-io.com</a>",
-    s15_web: "<strong>Website:</strong> <a href=\"index.html#contact\">levanta-io.com</a>",
-    s15_markets: "<strong>Operating Markets:</strong> Istanbul, Amman, The Gulf"
+    s15_web: "<strong>Website:</strong> <a href=\"/#contact\">levanta-io.com</a>",
+    s15_markets: "<strong>Headquarters:</strong> Istanbul, Turkey"
   },
   privacy: {
     back: "← Back to Site",
     title: "Privacy Policy",
     meta: "Last updated: 14 September 2026 · Effective date: 14 September 2026",
     intro1: "This Privacy Policy explains how Levanta Digital Infrastructure Ltd. (\"Levanta\", \"we\", \"us\", or \"our\") collects, uses, stores, and protects personal data when you visit our website at <a href=\"https://levanta-io.com\">levanta-io.com</a> or engage with our services.",
-    intro2: "We are committed to safeguarding your privacy and handling your personal data in a transparent, lawful, and responsible manner. This Policy is written in compliance with the <strong>EU General Data Protection Regulation (GDPR)</strong>, the <strong>Turkish Law on the Protection of Personal Data (KVKK)</strong>, and the <strong>Saudi Personal Data Protection Law (PDPL)</strong> as applicable.",
+    intro2: "We are committed to safeguarding your privacy and handling your personal data in a transparent, lawful, and responsible manner. This Policy is written in compliance with the <strong>Turkish Law on the Protection of Personal Data (KVKK, Law No. 6698)</strong> and the <strong>EU General Data Protection Regulation (GDPR)</strong> as applicable.",
     s1_title: "1. Who We Are (Data Controller)",
     s1_p1: "Levanta Digital Infrastructure Ltd. is the data controller responsible for the personal data processed in connection with this website and our professional services.",
     s1_email: "<strong>Email:</strong> <a href=\"mailto:privacy@levanta-io.com\">privacy@levanta-io.com</a>",
-    s1_markets: "<strong>Operating Markets:</strong> Istanbul (Turkey) · Amman (Jordan) · The Gulf (UAE, Saudi Arabia)",
+    s1_markets: "<strong>Headquarters:</strong> Istanbul, Turkey",
     s2_title: "2. What Personal Data We Collect",
     s2_intro: "We collect the following categories of personal data:",
     s2_li1: "<strong>Contact information:</strong> name, email address, and any information you voluntarily provide when submitting our contact form or corresponding with us via email.",
@@ -647,7 +667,7 @@ export const en: TranslationDictionary = {
     s2_p2: "We do not collect sensitive personal data (such as health information, racial or ethnic origin, or financial account details) unless explicitly required and consented to in the context of a specific engagement.",
     s3_title: "3. How We Use Your Personal Data",
     s3_intro: "We process your personal data for the following purposes and on the following legal bases:",
-    s3_li1: "<strong>Responding to enquiries and proposals</strong> — <em>Legal basis: Legitimate interest (GDPR Art. 6(1)(f)); Consent (PDPL).</em> We process contact form submissions and email enquiries to assess project fit and respond to your request.",
+    s3_li1: "<strong>Responding to enquiries and proposals</strong> — <em>Legal basis: Legitimate interest (KVKK Art. 5/2-f; GDPR Art. 6(1)(f)).</em> We process contact form submissions and email enquiries to assess project fit and respond to your request.",
     s3_li2: "<strong>Performing a contract or taking pre-contractual steps</strong> — <em>Legal basis: Contract (GDPR Art. 6(1)(b)).</em> Where you engage our services, we process your data to deliver the agreed work.",
     s3_li3: "<strong>Operating and improving this website</strong> — <em>Legal basis: Legitimate interest.</em> We use technical data to monitor site performance, security, and usability.",
     s3_li4: "<strong>Legal compliance</strong> — <em>Legal basis: Legal obligation (GDPR Art. 6(1)(c)).</em> We may retain certain records to comply with tax, accounting, or regulatory requirements.",
@@ -664,7 +684,7 @@ export const en: TranslationDictionary = {
     s5_li2: "<strong>Legal authorities:</strong> Where required by applicable law, court order, or government authority. We will notify you where legally permitted to do so.",
     s5_p2: "Where we engage sub-processors that may process data outside the EU/EEA, we ensure appropriate safeguards are in place, such as Standard Contractual Clauses (SCCs) approved by the European Commission.",
     s6_title: "6. International Data Transfers",
-    s6_p1: "Levanta operates across Turkey, Jordan, and the Gulf region. Your data may be stored or processed in Turkey or other countries in which our service providers operate. Where personal data is transferred from the EEA to a third country, we rely on adequacy decisions, Standard Contractual Clauses, or other appropriate transfer mechanisms as required under GDPR Chapter V.",
+    s6_p1: "Levanta is based in Istanbul, Turkey. Your data may be stored or processed in Turkey or other countries in which our service providers operate in compliance with KVKK and GDPR Chapter V transfer safeguards.",
     s7_title: "7. Cookies",
     s7_p1: "This website uses <strong>essential cookies only</strong>. These are strictly necessary for the website to function and cannot be switched off. They are set in response to actions you take, such as setting your language preference or consenting to this Privacy Policy.",
     s7_p2: "We do not use advertising, tracking, or analytics cookies that profile your browsing behaviour or share data with advertising networks.",
@@ -693,7 +713,7 @@ export const en: TranslationDictionary = {
     s13_intro: "For any questions, requests, or concerns regarding this Privacy Policy or our data practices, please contact our privacy team:",
     s13_email: "<strong>Email:</strong> <a href=\"mailto:privacy@levanta-io.com\">privacy@levanta-io.com</a>",
     s13_time: "<strong>Response time:</strong> Within 30 calendar days of receipt",
-    s13_markets: "<strong>Operating Markets:</strong> Istanbul · Amman · The Gulf"
+    s13_markets: "<strong>Headquarters:</strong> Istanbul, Turkey"
   },
   services_page: {
     hero: {
@@ -765,9 +785,9 @@ export const en: TranslationDictionary = {
       m3_val: "1 Codebase",
       m3_lbl: "Covers Both iOS & Android",
       proof_tag: "Verified Client Benchmark",
-      proof_client: "Zaytouna Foods Regional Dispatch",
+      proof_client: "Aegean Food Supply Dispatch",
       proof_metric: "45% Faster Delivery · 350+ Hubs",
-      proof_desc: "Unified cross-platform driver and courier routing app deployed across 350+ regional restaurant partners; cut dispatch latency and order fulfillment time by 45%.",
+      proof_desc: "Unified cross-platform driver and courier routing app deployed across 350+ restaurant partners in Turkey; cut dispatch latency and order fulfillment time by 45%.",
       cta_btn: "Engineer Your Mobile App →"
     },
     s3_automation: {
@@ -782,7 +802,7 @@ export const en: TranslationDictionary = {
       deliverables_title: "What We Deliver",
       d1: "CRM & Lead Pipeline Automation Pipelines",
       d2: "Instant WhatsApp & Email Event-Driven Triggers",
-      d3: "Automated Invoicing & Electronic VAT Ledgers (ZATCA/KSA & Jordan)",
+      d3: "Automated Invoicing & Electronic VAT Ledgers (GİB e-Fatura & e-Arşiv)",
       d4: "Warehouse, Multi-Store & Inventory Synchronization",
       d5: "Dedicated Server Setup, Backups & Health Monitoring",
       tech_title: "Core Technologies",
@@ -794,23 +814,23 @@ export const en: TranslationDictionary = {
       m3_val: "< 2s",
       m3_lbl: "Real-Time Trigger Latency",
       proof_tag: "Verified Client Benchmark",
-      proof_client: "Riyadh Real Estate & Asset Group",
+      proof_client: "Anatolia Commercial Real Estate",
       proof_metric: "32+ Hrs Saved / Wk · Zero Missed Leads",
-      proof_desc: "Self-hosted private n8n automation hub connecting WhatsApp, lease contracts, and ZATCA Phase-2 e-invoicing. Saved 32+ operational hours weekly with 100% data sovereignty.",
+      proof_desc: "Self-hosted private n8n automation hub connecting WhatsApp, lease contracts, and GİB e-Fatura invoicing. Saved 32+ operational hours weekly with 100% data sovereignty.",
       cta_btn: "Automate Your Operations →"
     },
     s4_ai: {
       num: "04",
       badge: "Intelligent Agents & LLMs",
       title: "Enterprise AI Assistants & WhatsApp Agents",
-      lead: "Context-aware AI assistants trained on your internal documentation, products, and policies — resolving inquiries, booking appointments, and qualifying leads 24/7 in Arabic and English.",
+      lead: "Context-aware AI assistants trained on your internal documentation, products, and policies — resolving inquiries, booking appointments, and qualifying leads 24/7 in Turkish, English, and Arabic.",
       problem_title: "The Failure of Rigid Decision Trees",
       problem_desc: "Traditional chatbots with rigid buttons frustrate customers with 'Sorry, I didn't get that', while human support teams cannot provide instant 24/7 overnight responses without unsustainable payroll costs.",
       solution_title: "Domain-Trained Agent Architecture",
-      solution_desc: "We connect modern Large Language Models to your live product databases and knowledge bases. Our agents converse naturally in Levantine, Gulf, and Modern Standard Arabic dialects as well as English, triggering real operational actions in your CRM.",
+      solution_desc: "We connect modern Large Language Models to your live product databases and knowledge bases. Our agents converse naturally in Turkish, English, and Arabic, triggering real operational actions in your CRM.",
       deliverables_title: "What We Deliver",
       d1: "Official WhatsApp Business Cloud API Verification & Setup",
-      d2: "Domain-Trained Multi-Dialect Arabic & English AI Models",
+      d2: "Domain-Trained Multilingual Turkish, English & Arabic AI Models",
       d3: "Automated Appointment Scheduling & Lead Qualification",
       d4: "Instant Human Agent Handover for High-Value Leads",
       d5: "Strict Enterprise Data Privacy & Zero Model Leakage",
@@ -823,9 +843,9 @@ export const en: TranslationDictionary = {
       m3_val: "< 3s",
       m3_lbl: "Average Response Time",
       proof_tag: "Verified Client Benchmark",
-      proof_client: "Amman Specialty Care Network",
+      proof_client: "Bosphorus Specialty Care Network",
       proof_metric: "92% Automated Resolution · 410 Bookings/mo",
-      proof_desc: "Bilingual Arabic/English WhatsApp AI concierge triaged 1,800+ monthly patient inquiries, booked 410 appointments directly, and resolved 92% of first-contact questions automatically.",
+      proof_desc: "Multilingual Turkish, English & Arabic WhatsApp AI concierge triaged 1,800+ monthly patient inquiries, booked 410 appointments directly, and resolved 92% of first-contact questions automatically.",
       cta_btn: "Deploy Your AI Concierge →"
     },
     comparison: {
@@ -847,10 +867,10 @@ export const en: TranslationDictionary = {
       r3_levanta: "< 0.8s Global Edge TTFB. Zero bloated plugins, modern edge routing, and clean lightweight code.",
       r3_saas: "3.0s+ sluggish load times caused by 20+ conflicting third-party plugins and tracking scripts.",
       r4_dim: "Data Sovereignty & Privacy",
-      r4_levanta: "100% Private database hosted in your designated region (KSA, UAE, EU) complying with local privacy laws.",
+      r4_levanta: "100% Private database hosted in Turkey or the EU, fully compliant with KVKK and GDPR.",
       r4_saas: "Shared multi-tenant database. Your confidential client and sales data sits on third-party servers outside your control.",
       r5_dim: "Custom Logic & ERP Integration",
-      r5_levanta: "Infinite flexibility. Built to your exact operational workflows, ZATCA Phase-2 e-invoicing, and proprietary APIs.",
+      r5_levanta: "Infinite flexibility. Built to your exact operational workflows, GİB e-Fatura invoicing, and proprietary APIs.",
       r5_saas: "Rigid templates. Limited by vendor app stores, rate limits, and fragile third-party connectors.",
       r6_dim: "Long-Term Balance Sheet Value",
       r6_levanta: "Appreciating capital asset that increases company valuation and enterprise equity.",
@@ -890,7 +910,7 @@ export const en: TranslationDictionary = {
       m2_desc: "Best for comprehensive custom web platforms, multi-role client portals, or cross-platform iOS & Android apps.",
       m2_f1: "End-to-end database, API, and UI architecture",
       m2_f2: "Enterprise security hardening and automated test coverage",
-      m2_f3: "Payment gateways, CRM, and ZATCA compliance integration",
+      m2_f3: "Payment gateways (iyzico, Stripe), CRM, and GİB e-Fatura integration",
       m2_f4: "Full deployment to your private cloud with documented handover",
       m2_cta: "Inquire About Full Platform",
       m3_badge: "Monthly Retainer",
@@ -925,19 +945,22 @@ export const en: TranslationDictionary = {
     hero: {
       eyebrow: "Production Case Studies",
       title: "Software Engineered for Scale & Real Business Results",
-      subtitle: "Explore production web platforms, cross-platform mobile apps, self-hosted automation, and bilingual AI agents deployed across Istanbul, Amman, Riyadh, and Dubai.",
+      subtitle: "Explore production web platforms, cross-platform mobile apps, self-hosted automation, and multilingual AI agents engineered in Istanbul for companies across Turkey.",
       stat1_val: "100%",
       stat1_lbl: "Client IP Ownership",
       stat2_val: "< 0.8s",
       stat2_lbl: "Average Platform Speed",
       stat3_val: "32+ Hrs",
-      stat3_lbl: "Weekly Time Saved Per Client"
+      stat3_lbl: "Weekly Time Saved Per Client",
+      stat4_val: "0%",
+      stat4_lbl: "Monthly Platform Rent"
     },
     filter_all: "All Projects",
     filter_web: "Web Platforms",
     filter_mobile: "Mobile Apps",
     filter_automation: "Business Automation",
     filter_ai: "AI Assistants",
+    start_similar: "Start a Similar Project",
     cta_banner: {
       title: "Ready to build your next product?",
       desc: "Tell us what you're building. A senior engineer will review your scope and send a technical roadmap within 24 hours.",
@@ -964,13 +987,15 @@ export const en: TranslationDictionary = {
     hero: {
       eyebrow: "Engineering & Business Insights",
       title: "Perspectives on Architecture, Automation & Digital Independence",
-      subtitle: "In-depth technical guides, strategic economic breakdowns, and practical implementation blueprints written for founders and CTOs scaling businesses in the Middle East and Turkey.",
+      subtitle: "In-depth technical guides, strategic economic breakdowns, and practical implementation blueprints written for founders and CTOs scaling businesses in Turkey.",
       stat1_val: "6 Guides",
       stat1_lbl: "Technical Articles",
       stat2_val: "0% Fluff",
       stat2_lbl: "Real Architecture",
       stat3_val: "100% Free",
-      stat3_lbl: "Open Insights"
+      stat3_lbl: "Open Insights",
+      stat4_val: "Turkey",
+      stat4_lbl: "Istanbul-Based"
     },
     filter_all: "All Articles",
     filter_arch: "Architecture & Web",
@@ -982,10 +1007,12 @@ export const en: TranslationDictionary = {
     key_takeaway_label: "Key Takeaway",
     read_full: "Read Full Article",
     close_article: "Close Article",
+    modal_cta_heading: "Interested in discussing how this applies to your operations?",
+    modal_cta_text: "Speak with our senior engineering team based in Istanbul, Turkey.",
     cta_banner: {
       eyebrow: "Have a technical initiative in mind?",
       title: "Turn ideas into robust software you truly own.",
-      desc: "Connect with our engineering team in Istanbul, Amman, Riyadh, or Dubai for an architectural roadmap and realistic delivery schedule.",
+      desc: "Connect with our Istanbul, Turkey-based engineering team for an architectural roadmap and realistic delivery schedule.",
       btn: "Start a Conversation"
     },
     articles: {
@@ -998,8 +1025,8 @@ export const en: TranslationDictionary = {
         excerpt: "Growing enterprises often start on template builders, but quickly hit a wall of sluggish load speeds, spiraling monthly app subscriptions, and fragmented databases. Here is why bespoke architecture delivers 300% higher long-term ROI.",
         takeaway: "Owning your software stack permanently eliminates third-party platform rent, ensures sub-second page performance, and preserves complete database sovereignty.",
         p1: "When launching a new business or testing a market hypothesis, off-the-shelf platforms like Shopify, WordPress, or Wix are understandably popular. They provide instant gratification with minimal initial investment. But as transaction volumes scale from hundreds to tens of thousands, the economic and operational formula inverts.",
-        p2: "First is the compounding 'Plugin Tax'. A business that started paying $29 a month finds itself paying $1,800 to $3,500 every month in third-party recurring app subscriptions just to handle abandoned carts, currency conversions, localized payment gateways (such as Mada, KNET, or Troy), and custom shipping manifests. Over five years, that represents tens of thousands of dollars paid for rented functionality that can change or break without warning.",
-        p3: "Second is frontend bloat and speed degradation. Each rented plugin injects its own external JavaScript, tracking pixels, and CSS stylesheets. Before long, Google PageSpeed scores crater below 40, mobile bounce rates spike, and conversion rates drop significantly. On modern smartphones across Amman, Istanbul, and Riyadh, consumers expect pages to load in under 1 second.",
+        p2: "First is the compounding 'Plugin Tax'. A business that started paying $29 a month finds itself paying $1,800 to $3,500 every month in third-party recurring app subscriptions just to handle abandoned carts, currency conversions, local payment gateways (such as iyzico, Troy, or PayTR), and custom shipping manifests. Over five years, that represents tens of thousands of dollars paid for rented functionality that can change or break without warning.",
+        p3: "Second is frontend bloat and speed degradation. Each rented plugin injects its own external JavaScript, tracking pixels, and CSS stylesheets. Before long, Google PageSpeed scores crater below 40, mobile bounce rates spike, and conversion rates drop significantly. On modern smartphones across Istanbul, Ankara, and Izmir, consumers expect pages to load in under 1 second.",
         p4: "At Levanta, our architectural philosophy is straightforward: build bespoke web systems with zero unnecessary dependencies. By utilizing modern frameworks like Next.js or Astro backed by optimized relational databases (PostgreSQL), we achieve sub-800ms cold-start page speeds, zero monthly platform rent, and a custom architecture engineered specifically around how your company operates."
       },
       a2: {
@@ -1007,12 +1034,12 @@ export const en: TranslationDictionary = {
         tag: "Business Automation",
         date: "August 2026",
         read_time: "4 min read",
-        title: "How Middle East Businesses Reclaim 20 to 40 Hours Every Week with Autonomous Workflows",
-        excerpt: "Eliminate manual data re-entry, invoice tracking, and spreadsheet juggling by connecting your WhatsApp pipelines, CRM, and regional banking APIs into self-hosted automated event loops.",
+        title: "How Businesses in Turkey Reclaim 20 to 40 Hours Every Week with Autonomous Workflows",
+        excerpt: "Eliminate manual data re-entry, invoice tracking, and spreadsheet juggling by connecting your WhatsApp pipelines, CRM, GİB e-Fatura, and banking APIs into self-hosted automated event loops.",
         takeaway: "Event-driven, self-hosted automation transforms fragile manual handoffs into high-speed, error-free back-office operations.",
-        p1: "In many established enterprises across the GCC and Levant, back-office operations run on human glue: employees copying customer inquiries from WhatsApp into spreadsheets, accountants manually reconciling PDF bank transfers with invoices, and dispatch managers re-typing shipment details between regional couriers.",
+        p1: "In many established enterprises across Turkey, back-office operations still run on human glue: employees copying customer inquiries from WhatsApp into spreadsheets, accountants manually reconciling PDF bank transfers with invoices, and dispatch managers re-typing shipment details between local couriers.",
         p2: "This manual friction isn't just slow—it is prone to costly human errors, delayed customer follow-ups, and operational burnout. By deploying self-hosted automation engines such as n8n on private enterprise infrastructure, businesses connect their disparate software tools directly into real-time pipelines.",
-        p3: "For instance, when a customer confirms an order via WhatsApp, the workflow automatically generates a QR-verified electronic invoice compliant with regional standards (like ZATCA in Saudi Arabia), reserves inventory in the ERP, notifies warehouse dispatch, and updates the executive dashboard in under 3 seconds.",
+        p3: "For instance, when a customer confirms an order via WhatsApp, the workflow automatically generates a GİB-compliant e-Fatura or e-Arşiv electronic invoice, reserves inventory in the ERP, notifies warehouse dispatch, and updates the executive dashboard in under 3 seconds.",
         p4: "Our clients consistently save 20 to 40 hours per team every single week, allowing staff to focus on high-value client relationships and growth instead of repetitive spreadsheet manipulation."
       },
       a3: {
@@ -1021,11 +1048,11 @@ export const en: TranslationDictionary = {
         date: "August 2026",
         read_time: "4 min read",
         title: "Real AI Concierges vs. Scripted Chatbots: What Actually Drives Revenue",
-        excerpt: "Frustrating decision-tree chatbots drive customers away. Discover how modern RAG-based AI concierges with fluent Arabic and English context convert midnight website and WhatsApp visitors into confirmed buyers.",
+        excerpt: "Frustrating decision-tree chatbots drive customers away. Discover how modern RAG-based AI concierges with fluent Turkish, English, and Arabic context convert midnight website and WhatsApp visitors into confirmed buyers.",
         takeaway: "Conversational AI grounded in verified company knowledge solves customer inquiries instantaneously and captures high-intent leads around the clock.",
         p1: "Almost everyone has experienced the frustration of interacting with an old-school chatbot: pressing '1' for sales, receiving an irrelevant automated reply, and getting trapped in a recursive loop without ever reaching a human answer. These rigid systems harm customer trust and damage brand equity.",
         p2: "Modern conversational AI concierges represent a fundamental architectural paradigm shift. Leveraging Retrieval-Augmented Generation (RAG) and state-of-the-art Large Language Models, these concierges are grounded exclusively in your company's real documentation, inventory catalogs, service agreements, and pricing structures.",
-        p3: "Critically for the Middle East market, they speak natural, culturally nuanced Arabic (handling Gulf, Levantine, and Egyptian colloquial phrasing as well as Modern Standard Arabic) alongside fluent English and Turkish. They don't just output static text; they can check real-time doctor appointment availability, qualify high-intent B2B leads, and write structured bookings directly into your database.",
+        p3: "For businesses operating out of Turkey and serving both domestic and international clients, these assistants converse naturally in fluent Turkish alongside English and Arabic. They don't just output static text; they can check real-time appointment availability, qualify high-intent B2B leads, and write structured bookings directly into your database.",
         p4: "Instead of losing potential clients who browse your website or message your WhatsApp business number at 11:00 PM, an intelligent concierge answers their questions immediately, builds confidence, and secures the engagement."
       },
       a4: {
@@ -1033,12 +1060,12 @@ export const en: TranslationDictionary = {
         tag: "Mobile Engineering",
         date: "July 2026",
         read_time: "5 min read",
-        title: "Native Performance vs. Hybrid Bloat: Engineering Mobile Apps for the GCC & Turkey",
-        excerpt: "Why sluggish webview wrappers hurt customer retention, and how disciplined mobile architecture—delivering sub-400ms cold starts, smooth 120Hz gesture physics, and native Apple Pay / Mada checkout—drives lasting engagement.",
+        title: "Native Performance vs. Hybrid Bloat: Engineering Mobile Apps for Turkey",
+        excerpt: "Why sluggish webview wrappers hurt customer retention, and how disciplined mobile architecture—delivering sub-400ms cold starts, smooth 120Hz gesture physics, and seamless Troy / iyzico / Apple Pay checkout—drives lasting engagement.",
         takeaway: "Snappy, native mobile responsiveness directly drives customer loyalty and boosts transaction completion rates.",
-        p1: "Smartphones represent over 80% of digital traffic and e-commerce transactions across Saudi Arabia, the UAE, Jordan, and Turkey. Yet many businesses cut corners by wrapping their existing website into an inexpensive webview container and publishing it as a 'mobile app'.",
+        p1: "Smartphones represent over 80% of digital traffic and e-commerce transactions across Turkey. Yet many businesses cut corners by wrapping their existing website into an inexpensive webview container and publishing it as a 'mobile app'.",
         p2: "Users immediately notice the lack of polish: sluggish scrolling, unresponsive touch targets, broken offline handling, and jarring screen transitions. Within days of installation, the application is uninstalled or abandoned.",
-        p3: "Engineering for high retention demands a mobile-first performance mindset. This involves building native or optimized cross-platform applications (via React Native or Flutter with custom native bridges) that achieve true 120Hz smooth scrolling, instant offline caching, and frictionless integration with local hardware features like FaceID, Apple Pay, Mada, and push notification services.",
+        p3: "Engineering for high retention demands a mobile-first performance mindset. This involves building native or optimized cross-platform applications (via React Native or Flutter with custom native bridges) that achieve true 120Hz smooth scrolling, instant offline caching, and frictionless integration with local hardware features like FaceID, Apple Pay, Troy, iyzico, and push notification services.",
         p4: "When an app feels instantaneous, customers return frequently and complete purchases with confidence."
       },
       a5: {
@@ -1046,12 +1073,12 @@ export const en: TranslationDictionary = {
         tag: "Security & Cloud",
         date: "June 2026",
         read_time: "4 min read",
-        title: "Data Sovereignty & Privacy: Navigating PDPL, KVKK, and DIFC Regulations",
-        excerpt: "With regional data protection laws carrying steep penalties for non-compliance, hosting customer data in multi-tenant foreign clouds creates unnecessary risk. Discover how private self-hosted infrastructure solves data sovereignty.",
-        takeaway: "Self-hosting customer data within national cloud regions guarantees full regulatory compliance and protects enterprise reputation.",
-        p1: "Regulatory compliance is no longer an afterthought for digital businesses in the Middle East. Saudi Arabia's Personal Data Protection Law (PDPL), Turkey's KVKK, and Dubai's DIFC Data Protection Law impose strict requirements on how personal information is collected, processed, and stored across borders.",
+        title: "Data Sovereignty & Privacy: Navigating KVKK and GDPR in Turkey",
+        excerpt: "With KVKK and GDPR carrying strict compliance obligations, hosting customer data in multi-tenant foreign clouds creates unnecessary risk. Discover how private self-hosted infrastructure solves data sovereignty.",
+        takeaway: "Self-hosting customer data within Turkish or GDPR-compliant cloud regions guarantees full regulatory compliance and protects enterprise reputation.",
+        p1: "Regulatory compliance is no longer an afterthought for digital businesses in Turkey. Turkey's Personal Data Protection Law (KVKK, Law No. 6698) and the EU General Data Protection Regulation (GDPR) impose strict requirements on how personal information is collected, processed, and stored across borders.",
         p2: "When businesses rely on generic SaaS providers, their customer databases often reside on shared multi-tenant clusters located in foreign jurisdictions, creating compliance blind spots and potential liability.",
-        p3: "By architecting systems deployed to dedicated, private cloud infrastructure within regional availability zones (such as AWS Middle East, Google Cloud Dammam/Doha, or local sovereign cloud providers), companies maintain absolute data sovereignty. Encryption keys remain solely in your custody, and audit trails are cryptographically immutable.",
+        p3: "By architecting systems deployed to dedicated, private cloud infrastructure within Turkey-based data centers or GDPR-compliant European availability zones, companies maintain absolute data sovereignty. Encryption keys remain solely in your custody, and audit trails are cryptographically immutable.",
         p4: "This architecture not only mitigates legal risks but also serves as a strong competitive advantage when pitching enterprise clients who demand institutional security credentials."
       },
       a6: {

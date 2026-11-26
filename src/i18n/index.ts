@@ -9,8 +9,8 @@ export const dictionaries: Record<SupportedLanguage, TranslationDictionary> = {
   tr
 };
 
-export const defaultLang: SupportedLanguage = 'en';
-export const supportedLanguages: SupportedLanguage[] = ['en', 'ar', 'tr'];
+export const defaultLang: SupportedLanguage = 'tr';
+export const supportedLanguages: SupportedLanguage[] = ['tr', 'en', 'ar'];
 
 export function getDictionary(lang: string | null | undefined): TranslationDictionary {
   if (lang && lang in dictionaries) {

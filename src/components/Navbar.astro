@@ -17,11 +17,11 @@ const phoneRaw = "905332570383";
 
     <!-- Primary Navigation (Uncluttered & Focused) -->
     <nav class="nav-menu" aria-label="Primary Navigation">
-      <a href="/" class={`nav-link ${activePath === '/' ? 'active' : ''}`} data-i18n="nav.home">Home</a>
-      <a href="/services" class={`nav-link ${activePath === '/services' ? 'active' : ''}`} data-i18n="nav.services">Services</a>
-      <a href="/projects" class={`nav-link ${activePath === '/projects' ? 'active' : ''}`} data-i18n="nav.work">Projects</a>
+      <a href="/" class={`nav-link ${activePath === '/' ? 'active' : ''}`} data-i18n="nav.home">Ana Sayfa</a>
+      <a href="/services" class={`nav-link ${activePath === '/services' ? 'active' : ''}`} data-i18n="nav.services">Hizmetler</a>
+      <a href="/projects" class={`nav-link ${activePath === '/projects' ? 'active' : ''}`} data-i18n="nav.work">Projeler</a>
       <a href="/blog"     class={`nav-link ${activePath === '/blog' ? 'active' : ''}`} data-i18n="nav.blog">Blog</a>
-      <a href="/about"    class={`nav-link ${activePath === '/about' ? 'active' : ''}`} data-i18n="nav.about">About</a>
+      <a href="/about"    class={`nav-link ${activePath === '/about' ? 'active' : ''}`} data-i18n="nav.about">Hakkımızda</a>
     </nav>
 
     <!-- Navigation Controls -->
@@ -35,14 +35,14 @@ const phoneRaw = "905332570383";
           id="lang-trigger-btn"
           aria-haspopup="true"
           aria-expanded="false"
-          aria-label="Select Language"
+          aria-label="Dil Seçin / Select Language"
         >
           <svg class="globe-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="10"></circle>
             <line x1="2" y1="12" x2="22" y2="12"></line>
             <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
           </svg>
-          <span class="active-lang-code" id="header-active-lang">EN</span>
+          <span class="active-lang-code" id="header-active-lang">TR</span>
           <svg class="chevron-icon" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="6 9 12 15 18 9"></polyline>
           </svg>
@@ -50,8 +50,19 @@ const phoneRaw = "905332570383";
 
         <!-- Dropdown Menu -->
         <div class="lang-dropdown-menu" id="lang-dropdown-menu" role="menu">
-          <div class="lang-menu-label">Select Language</div>
-          <button type="button" class="lang-option-btn active" data-lang-btn="en" role="menuitem">
+          <div class="lang-menu-label">Dil / Language</div>
+          <button type="button" class="lang-option-btn active" data-lang-btn="tr" role="menuitem">
+            <span class="lang-code-pill">TR</span>
+            <div class="lang-text-group">
+              <span class="lang-name">Türkçe</span>
+              <span class="lang-native">Türkiye</span>
+            </div>
+            <svg class="check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </button>
+
+          <button type="button" class="lang-option-btn" data-lang-btn="en" role="menuitem">
             <span class="lang-code-pill">EN</span>
             <div class="lang-text-group">
               <span class="lang-name">English</span>
@@ -66,18 +77,7 @@ const phoneRaw = "905332570383";
             <span class="lang-code-pill">عربي</span>
             <div class="lang-text-group">
               <span class="lang-name">العربية</span>
-              <span class="lang-native">الشرق الأوسط</span>
-            </div>
-            <svg class="check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="20 6 9 17 4 12"></polyline>
-            </svg>
-          </button>
-          
-          <button type="button" class="lang-option-btn" data-lang-btn="tr" role="menuitem">
-            <span class="lang-code-pill">TR</span>
-            <div class="lang-text-group">
-              <span class="lang-name">Türkçe</span>
-              <span class="lang-native">Türkiye</span>
+              <span class="lang-native">دولي</span>
             </div>
             <svg class="check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="20 6 9 17 4 12"></polyline>
@@ -93,8 +93,8 @@ const phoneRaw = "905332570383";
         rel="noopener noreferrer"
         class="nav-whatsapp-pill js-magnetic"
         data-whatsapp-link
-        aria-label="Chat on WhatsApp"
-        title="Chat on WhatsApp"
+        aria-label="WhatsApp ile Yazın"
+        title="WhatsApp"
       >
         <span class="wa-status-dot"></span>
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -105,7 +105,7 @@ const phoneRaw = "905332570383";
 
       <!-- Primary CTA Button -->
       <button type="button" class="btn btn-primary btn-sm js-magnetic" id="nav-cta" data-open-contact data-i18n="nav.cta">
-        Get in Touch
+        Projeye Başla
       </button>
     </div>
 
@@ -502,7 +502,7 @@ const phoneRaw = "905332570383";
 
     // Update active label when language changes
     const updateHeaderLabel = () => {
-      const currentLang = document.documentElement.lang || 'en';
+      const currentLang = document.documentElement.lang || 'tr';
       if (activeCodeEl) {
         activeCodeEl.textContent = currentLang === 'ar' ? 'عربي' : currentLang.toUpperCase();
       }

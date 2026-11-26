@@ -32,10 +32,10 @@ export interface TranslationDictionary {
     secondary: string;
   };
   metrics: {
-    ownership: { label: string; sub: string };
-    speed: { label: string; sub: string };
-    automation: { label: string; sub: string };
-    ai: { label: string; sub: string };
+    ownership: { val?: string; label: string; sub: string };
+    speed: { val?: string; label: string; sub: string };
+    automation: { val?: string; label: string; sub: string };
+    ai: { val?: string; label: string; sub: string };
   };
   about: {
     eyebrow: string;

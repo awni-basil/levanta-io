@@ -2,8 +2,8 @@ import type { TranslationDictionary } from '../types/i18n';
 
 export const tr: TranslationDictionary = {
   meta: {
-    title: "Levanta — Özel Yazılım, Mobil Uygulama ve Yapay Zeka Sistemleri",
-    description: "İstanbul, Amman ve Körfez'deki işletmeler için özel web platformları, mobil uygulamalar, iş akışı otomasyonu ve yapay zeka ajanları geliştiriyoruz."
+    title: "Levanta — Özel Yazılım, Mobil Uygulama ve Yapay Zeka Sistemleri | Türkiye",
+    description: "İstanbul, Türkiye merkezli mühendislik ekibimizle işletmeler için özel web platformları, mobil uygulamalar, iş akışı otomasyonu ve yapay zeka asistanları geliştiriyoruz."
   },
   services_meta: {
     title: "Hizmetlerimiz — Özel Yazılım, Mobil Uygulama & Yapay Zeka | Levanta",
@@ -11,11 +11,11 @@ export const tr: TranslationDictionary = {
   },
   projects_meta: {
     title: "Projeler ve Vaka Analizleri — Özel Yazılım & Yapay Zeka | Levanta",
-    description: "İstanbul, Amman, Riyad ve Dubai'de şirketler için geliştirdiğimiz web platformlarını, mobil uygulamaları, otomasyonları ve yapay zeka asistanlarını inceleyin."
+    description: "İstanbul, Ankara, İzmir ve Türkiye genelindeki şirketler için geliştirdiğimiz web platformlarını, mobil uygulamaları, otomasyonları ve yapay zeka asistanlarını inceleyin."
   },
   blog_meta: {
     title: "Mühendislik & İş Dünyası Blogu — Yazılım, Otomasyon & Yapay Zeka | Levanta",
-    description: "Orta Doğu ve Türkiye'deki şirket liderleri ve kurucular için teknik rehberler, otomasyon stratejileri ve mimari analizler."
+    description: "Türkiye'deki şirket liderleri ve kurucular için teknik rehberler, otomasyon stratejileri ve mimari analizler."
   },
   nav: {
     home: "Ana Sayfa",
@@ -29,34 +29,38 @@ export const tr: TranslationDictionary = {
     cta: "Projeye Başla"
   },
   hero: {
-    eyebrow: "İstanbul · Amman · Körfez",
-    title: "İşiniz İçin Özel Yazılım ve Yapay Zeka.",
-    subtitle: "Web platformları, mobil uygulamalar, iş akışı otomasyonu ve 7/24 müşterilerinizle ilgilenen yapay zeka asistanları geliştiriyoruz — ekibiniz büyümeye odaklanırken.",
+    eyebrow: "İstanbul · Türkiye",
+    title: "Özel Yazılım ve Yapay Zeka.",
+    subtitle: "Türkiye merkezli mühendislik ekibimizle web platformları, mobil uygulamalar, iş akışı otomasyonu ve 7/24 müşterilerinizle ilgilenen yapay zeka asistanları geliştiriyoruz — ekibiniz büyümeye odaklanırken.",
     cta: "Projeyi Başlatın",
     secondary: "Hizmetlerimizi İnceleyin"
   },
   metrics: {
     ownership: {
+      val: "%100",
       label: "Kodun Tamamen Size Ait",
       sub: "Aylık platform ücreti yok. Kilit yok. Her satır kod size aittir."
     },
     speed: {
+      val: "< 1 sn",
       label: "Hızlı Yükleme",
       sub: "Her cihazda bir saniyenin altında yüklenen sayfalar."
     },
     automation: {
+      val: "20+ Saat",
       label: "Haftada Kazanılan Saat",
       sub: "Ekibinizin zamanını tüketen tekrarlayan görevleri otomatikleştirin."
     },
     ai: {
-      label: "7/24 Aktif",
+      val: "7/24",
+      label: "Her An Aktif",
       sub: "Gece gündüz müşterilerinizle ilgilenen yapay zeka asistanları."
     }
   },
   about: {
     eyebrow: "Hakkımızda",
-    title: "Orta Doğu için inşa edildi.\nBüyüyen işletmeler tarafından tercih ediliyor.",
-    desc: "Levanta, İstanbul, Amman ve Körfez'de faaliyet gösteren bir yazılım ve yapay zeka geliştirme ajansıdır. Her şeyi sıfırdan inşa ediyoruz — hazır şablon yok, kısayol yok, platform bağımlılığı yok. Tamamen size ait, temiz ve hızlı yazılımlar."
+    title: "Türkiye'de kuruldu.\nBüyüyen işletmeler için geliştirildi.",
+    desc: "Levanta, İstanbul merkezli bir özel yazılım ve yapay zeka mühendisliği ajansıdır. Türkiye genelindeki ve dünyadaki işletmeler için her şeyi sıfırdan inşa ediyoruz — hazır şablon yok, kısayol yok, platform bağımlılığı yok. Tamamen size ait, temiz ve hızlı yazılımlar."
   },
   quote: {
     text: "Her işletme, tam olarak kendi çalışma biçimine göre inşa edilmiş yazılım hak ediyor — başkası için seçilmiş bir şablona uyarlanmış değil."
@@ -99,7 +103,7 @@ export const tr: TranslationDictionary = {
       title: "Akıllı Asistan",
       desc: "WhatsApp ve web sitenizde müşterilerinizle konuşan akıllı bir asistan — sorularını yanıtlar, talepleri alır ve randevu ayarlar — gece gündüz, siz olmadığınızda bile.",
       cta: "Yapay Zeka Hakkında Bilgi Alın",
-      tag1: "Arapça ve İngilizce",
+      tag1: "Türkçe, İngilizce & Arapça",
       tag2: "WhatsApp'ta Çalışır",
       tag3: "7/24 Aktif",
       tag4: "İşinizi Öğrenir"
@@ -224,30 +228,30 @@ export const tr: TranslationDictionary = {
     m2: "Mobil Uygulamalar",
     m3: "İş Otomasyonu",
     m4: "İstanbul",
-    m5: "Amman",
-    m6: "Riyad",
-    m7: "Dubai",
+    m5: "Ankara",
+    m6: "İzmir",
+    m7: "Türkiye",
     m8: "Yapay Zeka Asistanları",
     m9: "WhatsApp Entegrasyonu",
     m10: "Kodun %100'ü Size Ait"
   },
   markets: {
-    eyebrow: "Nerede Çalışıyoruz",
-    title: "Üç ana merkez. Tek odaklanmış mühendislik ekibi.",
+    eyebrow: "Türkiye Merkezli Mühendislik",
+    title: "İstanbul merkezli. Türkiye geneli mühendislik.",
     istanbul: {
       name: "İstanbul",
-      region: "Türkiye · Teknoloji Üssü",
-      desc: "Yazılım mimarisi, ana sistem geliştirme ve stratejik ortaklıklar."
+      region: "Türkiye · Genel Merkez",
+      desc: "Yazılım mimarisi, yüksek trafikli web platformları ve stratejik ortaklıklar."
     },
     amman: {
-      name: "Amman",
-      region: "Ürdün · Levant Operasyonları",
-      desc: "Arapça yapay zeka çözümleri ve Orta Doğu operasyonları."
+      name: "Ankara",
+      region: "Türkiye · Kurumsal & Sanayi",
+      desc: "Kurumsal sistem entegrasyonları, KVKK uyumlu veri altyapıları ve otomasyon."
     },
     gulf: {
-      name: "Körfez",
-      region: "Suudi Arabistan · BAE",
-      desc: "Kurumsal sistemler, ZATCA e-fatura uyumu ve özel portallar."
+      name: "İzmir & Ege",
+      region: "Türkiye · Ticaret & İhracat",
+      desc: "Çok dilli yapay zeka çözümleri, mobil uygulamalar ve GİB e-Fatura entegrasyonları."
     }
   },
   testimonials: {
@@ -260,19 +264,19 @@ export const tr: TranslationDictionary = {
     t2: {
       quote: "WhatsApp yapay zeka asistanı gece boyunca gelen soruları yanıtlayıp takvimimize onaylı randevular ekliyor. Satışlarımız ilk çeyrekte %40 daha hızlı kapandı.",
       role: "Genel Müdür",
-      company: "Amman Tıp Merkezi"
+      company: "Boğaziçi Özel Klinik"
     },
     t3: {
       quote: "Levanta'nın otomasyonu CRM, WhatsApp ve faturalandırmamızı birbirine bağladı. Ekibimize haftada 30 saatten fazla zaman kazandırdı.",
       role: "Operasyon Direktörü",
-      company: "Riyadh Assets"
+      company: "Anadolu Gayrimenkul"
     }
   },
   work: {
     pill: "Vaka Çalışmaları & Projeler",
     eyebrow: "Son Projeler",
     title: "Gerçek Projeler & Kanıtlanmış Sonuçlar",
-    subtitle: "İstanbul, Amman, Riyad ve Dubai'deki şirketler için sıfırdan geliştirdiğimiz ve yayına aldığımız yazılımlar.",
+    subtitle: "İstanbul, Ankara, İzmir ve Türkiye genelindeki şirketler için sıfırdan geliştirdiğimiz ve yayına aldığımız yazılımlar.",
     featured_badge: "Öne Çıkan Hikaye",
     read_story: "Projeyi İncele",
     read_more: "Detayları Gör",
@@ -285,7 +289,7 @@ export const tr: TranslationDictionary = {
       title:   "İstanbul Perakende Mağazasının 3 Kat Trafik ve 0.7 Saniye Hızla Yeniden Doğuşu",
       desc:    "Büyük hacimli bir Türk moda markası, yavaş yükleme süreleri ve yüksek komisyonlar nedeniyle müşteri kaybediyordu. Anlık arama, 1 saniyenin altında ödeme ve 4 depo arasında otomatik stok eşitleme içeren özel bir platform inşa ettik.",
       quote:   "\"Levanta tüm platformu tam gününde teslim etti. Yükleme süremiz 4.2 saniyeden 0.7 saniyeye indi ve rekor alışveriş günlerinde 3 kat trafiği sıfır kesintiyle karşıladık.\"",
-      author:  "Murat K. · Teknoloji Direktörü, İstanbul Perakende Grubu",
+      author:  "Burak Demir · Teknoloji Direktörü, İstanbul Perakende Grubu",
       tech1:   "0.7s Yükleme Hızı",
       tech2:   "Sıfır Platform Ücreti",
       tech3:   "3× Zirve Kapasite",
@@ -293,33 +297,33 @@ export const tr: TranslationDictionary = {
     },
     c2: {
       badge:   "Otomasyon",
-      market:  "Riyad, KSA",
+      market:  "Ankara, Türkiye",
       service: "Gayrimenkul Otomasyonu",
       date:    "Temmuz 2026",
       read_time: "3 dk okuma",
-      client:  "Riyadh Assets",
+      client:  "Anadolu Gayrimenkul",
       title:   "Ticari Gayrimenkul Kiralama Süreçlerinde Haftada 32+ Saat Tasarruf",
-      desc:    "CRM, SADAD bankacılık ve otomatik sözleşme yenilemeyi entegre ederek kira sözleşmelerinin, tahsilatların ve kiracı takiplerinin Excel olmadan otomatik yürümesini sağladık.",
+      desc:    "CRM, otomatik banka tahsilat takibi, GİB e-Fatura ve sözleşme yenileme süreçlerini entegre ederek kira sözleşmelerinin, faturaların ve kiracı takiplerinin Excel olmadan otomatik yürümesini sağladık.",
       quote:   "\"Operasyon ekibimize her hafta 32 saatten fazla zaman kazandırdı. Kira yenilemeleri ve faturalandırma sıfır manuel hatayla kusursuz işliyor.\"",
-      author:  "Faisal Al-Otaibi · COO, Riyadh Assets",
+      author:  "Kerem Aydın · Yönetici Ortak, Anadolu Gayrimenkul",
       tech1:   "Haftada 32+ Saat Tasarruf",
-      tech2:   "SADAD Faturalama",
+      tech2:   "e-Fatura & Banka API",
       tech3:   "Sıfır Manuel Giriş",
       tech4:   "Node.js + PostgreSQL"
     },
     c3: {
       badge:   "Yapay Zeka Asistanı",
-      market:  "Amman, Ürdün",
+      market:  "İstanbul, Türkiye",
       service: "Sağlık Yapay Zekası",
       date:    "Haziran 2026",
       read_time: "2 dk okuma",
-      client:  "Amman Specialty Care",
-      title:   "Hasta Taleplerinin %92'sini 7/24 Yanıtlayan İki Dilli WhatsApp Asistanı",
-      desc:    "Amman'daki seçkin bir tıp merkezi için 7/24 WhatsApp asistanı geliştirdik. Doktor randevularını planlar, hatırlatıcılar gönderir ve hasta sorularını Arapça ve İngilizce anında yanıtlar.",
+      client:  "Boğaziçi Özel Klinik",
+      title:   "Hasta Taleplerinin %92'sini 7/24 Yanıtlayan Çok Dilli WhatsApp Asistanı",
+      desc:    "İstanbul'daki seçkin bir özel klinik için 7/24 WhatsApp asistanı geliştirdik. Doktor randevularını planlar, hatırlatıcılar gönderir ve hasta sorularını Türkçe, İngilizce ve Arapça anında yanıtlar.",
       quote:   "\"Gelen hasta sorularının %92'sini günün her saatinde anında çözüyor. Bekleme süresi bitti, randevu kaçırma sıfırlandı ve danışma ekibimizin iş yükü yarı yarıya hafifledi.\"",
-      author:  "Dr. Zein H. · Medikal Direktör, Amman Specialty Care",
+      author:  "Dr. Selin Kaya · Klinik Direktörü, Boğaziçi Özel Klinik",
       tech1:   "%92 Otomatik Yanıtlama",
-      tech2:   "Arapça & İngilizce",
+      tech2:   "Türkçe, İngilizce & Arapça",
       tech3:   "7/24 Sıfır Bekleme",
       tech4:   "WhatsApp API"
     },
@@ -331,8 +335,8 @@ export const tr: TranslationDictionary = {
       read_time: "4 dk okuma",
       client:  "Bosphorus Trans",
       title:   "1.200'den Fazla Yük Konteynerini Canlı Takip Eden Uluslararası Filo Paneli",
-      desc:    "Bölgesel taşımacılık şirketi için anlık konteyner izleme ve otomatik gümrük beyannamesi motoru geliştirdik; 3 saatlik gümrük evrak süresini 4 dakikaya düşürdük.",
-      quote:   "\"Konvoy başına 3 saat süren gümrük evrak hazırlığı artık 4 dakikada tamamlanıyor. Sınır ötesi sevkiyat hızımızda olağanüstü bir sıçrama yaşandı.\"",
+      desc:    "Türkiye merkezli bir taşımacılık şirketi için anlık konteyner izleme ve otomatik gümrük beyannamesi motoru geliştirdik; 3 saatlik gümrük evrak süresini 4 dakikaya düşürdük.",
+      quote:   "\"Konvoy başına 3 saat süren gümrük evrak hazırlığı artık 4 dakikada tamamlanıyor. Uluslararası sevkiyat hızımızda olağanüstü bir sıçrama yaşandı.\"",
       author:  "Selim Yılmaz · Lojistik Başkan Yardımcısı, Bosphorus Trans",
       tech1:   "%65 Daha Hızlı Gümrük",
       tech2:   "1.200+ Canlı Konteyner",
@@ -341,31 +345,31 @@ export const tr: TranslationDictionary = {
     },
     c5: {
       badge:   "Web Platformu",
-      market:  "Dubai (DIFC)",
+      market:  "İstanbul, Türkiye",
       service: "Varlık Yönetim Portalı",
       date:    "Mart 2026",
       read_time: "3 dk okuma",
-      client:  "Apex MENA Capital",
-      title:   "Dubai Varlık Yönetim Şirketi İçin Banka Düzeyinde Şifreli Müşteri Portalı",
-      desc:    "AES-256 şifreli evrak kasaları, otomatik çeyreklik PDF portföy raporları ve DIFC standartlarına uyumlu biyometrik giriş içeren güvenli bir yatırımcı portalı kurduk.",
-      quote:   "\"DIFC denetimlerinin tamamını ilk başvuruda eksiksiz geçti. Varlıklı yatırımcılarımıza özel bankacılık standartlarında seçkin ve güvenli bir dijital deneyim sağlıyor.\"",
-      author:  "Karim Mansoor · Yönetici Ortak, Apex MENA Capital",
+      client:  "Marmara Portföy",
+      title:   "İstanbul Portföy Yönetim Şirketi İçin Banka Düzeyinde Şifreli Müşteri Portalı",
+      desc:    "AES-256 şifreli evrak kasaları, otomatik çeyreklik PDF portföy raporları ve KVKK ile SPK standartlarına uyumlu biyometrik giriş içeren güvenli bir yatırımcı portalı kurduk.",
+      quote:   "\"Tüm güvenlik ve KVKK uyumluluk denetimlerini ilk incelemede eksiksiz geçti. Yatırımcılarımıza özel bankacılık standartlarında seçkin ve güvenli bir dijital deneyim sağlıyor.\"",
+      author:  "Emre Özkan · Yönetici Ortak, Marmara Portföy Yönetimi",
       tech1:   "Banka Düzeyi Şifreleme",
-      tech2:   "DIFC Uyumlu",
+      tech2:   "KVKK & SPK Uyumlu",
       tech3:   "Anlık PDF Raporları",
       tech4:   "Node.js + PostgreSQL"
     },
     c6: {
       badge:   "Mobil Uygulama",
-      market:  "Amman & İstanbul",
+      market:  "İzmir & İstanbul",
       service: "B2B Toptan Sipariş",
       date:    "Nisan 2026",
       read_time: "3 dk okuma",
-      client:  "Zaytouna Foods",
+      client:  "Ege Gıda Tedarik",
       title:   "350'den Fazla Restorana Sıfır Hatayla Hizmet Veren B2B Toptan Sipariş Uygulaması",
       desc:    "Telefon ve Excel karmaşasını tek bir mobil uygulamayla değiştirdik. Restoran siparişleri canlı stok rezervasyonu ve rota optimizasyonuyla doğrudan depoya düşer.",
       quote:   "\"Dört ayrı SaaS yazılımı yerine bize özel tek bir sistem kurduk. Sipariş hataları sıfırlandı ve haftalık sevkiyat hacmimiz %45 yükseldi.\"",
-      author:  "Omar Al-Khatib · Dağıtım Direktörü, Zaytouna Foods",
+      author:  "Caner Arslan · Dağıtım Direktörü, Ege Gıda Tedarik",
       tech1:   "%45 Daha Fazla Sevkiyat",
       tech2:   "500ms Altı Arama",
       tech3:   "350+ Restoran & Otel",
@@ -373,16 +377,16 @@ export const tr: TranslationDictionary = {
     },
     c7: {
       badge:   "Otomasyon",
-      market:  "Riyad & Amman",
+      market:  "İstanbul & Bursa",
       service: "E-Fatura Entegrasyonu",
       date:    "Şubat 2026",
       read_time: "3 dk okuma",
-      client:  "Horizon Gulf",
-      title:   "Suudi Arabistan ve Ürdün'de Çok Şirketli Otomatik E-Fatura Motoru",
-      desc:    "Bölgesel bir holding için ZATCA Faz 2 ve KDV mevzuatına tam uyumlu otomatik faturalandırma ve muhasebe mutabakat sistemi inşa ettik.",
-      quote:   "\"ZATCA Faz 2 onayını ilk günde sıfır hatayla aldık. Dört farklı ülkedeki şirketlerimizin muhasebesini tek bir hızlı sistemde birleştirdi.\"",
-      author:  "Tariq Al-Ghamdi · Mali İşler Direktörü, Horizon Gulf Holding",
-      tech1:   "%100 ZATCA Faz 2 Uyumlu",
+      client:  "Kuzey Grup Holding",
+      title:   "Türkiye'de Çok Şirketli Otomatik GİB e-Fatura, e-Arşiv ve KDV Motoru",
+      desc:    "İstanbul ve Bursa merkezli bir grup şirketi için GİB e-Fatura, e-Arşiv ve KDV mevzuatına tam uyumlu otomatik faturalandırma ve çoklu para birimi muhasebe mutabakat sistemi inşa ettik.",
+      quote:   "\"GİB e-Fatura ve e-Arşiv entegrasyonu ilk günden sıfır hatayla çalıştı. Dört ayrı iştirakimizin tüm muhasebesini tek bir hızlı sistemde birleştirdi.\"",
+      author:  "Hakan Çelik · Mali İşler Direktörü, Kuzey Grup Holding",
+      tech1:   "%100 GİB e-Fatura Uyumlu",
       tech2:   "Çoklu Para Birimi & KDV",
       tech3:   "Sıfır Mutabakat Hatası",
       tech4:   "PostgreSQL + Node.js"
@@ -391,10 +395,15 @@ export const tr: TranslationDictionary = {
   contact: {
     chips: {
       web: "Web Sitesi veya Uygulama",
+      web_desc: "Özel portallar, yüksek hızlı e-ticaret mağazaları ve SaaS platformları",
       mobile: "Mobil Uygulama",
+      mobile_desc: "Müşterileriniz için özel iOS ve Android mobil uygulamaları",
       automation: "İş Otomasyonu",
+      automation_desc: "Kendi sunucunuzda n8n iş akışları, CRM senkronizasyonu ve WhatsApp tetikleyicileri",
       ai: "Akıllı Asistan",
-      full: "Tam Paket / Hizmet Sözleşmesi"
+      ai_desc: "7/24 WhatsApp yapay zeka asistanı ve kurumsal bilgi tabanı botları",
+      full: "Tam Paket / Hizmet Sözleşmesi",
+      full_desc: "Sürekli geliştirme ve SLA için size özel kıdemli mühendislik ekibi"
     },
     eyebrow: "Proje Başlatın",
     title: "Ne inşa ettiğinizi anlatın.",
@@ -445,22 +454,29 @@ export const tr: TranslationDictionary = {
       lastNamePlaceholder: "Soyadınız",
       namePlaceholder: "Adınız Soyadınız",
       emailPlaceholder: "adiniz@sirketiniz.com",
-      phonePlaceholder: "+90 ... / +966 ... / +971 ...",
+      phonePlaceholder: "+90 5XX XXX XX XX",
       messagePlaceholder: "Sistemin yapması gerekenleri, kullanıcı akışlarını veya bağlanacak araçları anlatın...",
       submit: "Teknik Planı İsteyin",
       success: "Talebiniz alındı! Kıdemli bir mühendis kapsamınızı inceleyip en geç bir iş günü içinde size dönecektir.",
       error: "Bir hata oluştu. Lütfen tekrar deneyin veya doğrudan e-posta gönderin.",
-      rateLimit: "Lütfen başka bir mesaj göndermeden önce biraz bekleyin."
+      rateLimit: "Lütfen başka bir mesaj göndermeden önce biraz bekleyin.",
+      scope_label: "Kapsam:"
     },
     success: {
       title: "Teknik Plan Talebiniz Başarıyla Alındı!",
       sub: "Teşekkürler! Mühendislik ekibimiz proje detaylarınızı aldı ve bir iş günü içinde teknik kapsamı inceleyecektir.",
-      reset: "Yeni Talep Başlat"
+      reset: "Yeni Talep Başlat",
+      client_label: "Müşteri:",
+      focus_label: "Proje Odağı:",
+      delivery_label: "Hedef Teslimat:",
+      contact_label: "E-posta & Telefon:",
+      wa_engineer: "Kıdemli Mühendisle WhatsApp"
     },
     phone: "+90 533 257 0383",
     phone_label: "Doğrudan Arama",
+    email_label: "Doğrudan E-posta",
     whatsapp_label: "WhatsApp Doğrudan",
-    whatsapp_cta: "WhatsApp ile İletişim"
+    whatsapp_cta: "Anında Yanıt →"
   },
   whatsapp: {
     defaultMsg: "Merhaba Levanta, bir proje hakkında görüşmek istiyorum (özel yazılım, web, mobil veya yapay zeka). İletişime geçebilir miyiz?",
@@ -473,7 +489,11 @@ export const tr: TranslationDictionary = {
     whatsapp: "WhatsApp"
   },
   footer: {
-    tagline: "Modern Orta Doğu için Özel Yazılım ve Yapay Zeka.",
+    tagline: "Türkiye Merkezli Özel Yazılım ve Yapay Zeka Çözümleri.",
+    quick_links: "Hızlı Bağlantılar",
+    legal: "Yasal",
+    social: "Sosyal Medya",
+    copy: "© 2026 Levanta. Tüm hakları saklıdır.",
     markets: "Pazarlar",
     terms: "Şartlar ve Koşullar",
     privacy: "Gizlilik Politikası"
@@ -487,13 +507,13 @@ export const tr: TranslationDictionary = {
     hero: {
       eyebrow: "Levanta Hakkında",
       title: "Size ait olan\nyazılımı inşa ediyoruz.",
-      subtitle: "Levanta, İstanbul, Amman ve Körfez genelinde faaliyet gösteren butik bir sistem mühendisliği ve dijital mimari firmasıdır. Yüksek performanslı platformları, otomasyon altyapılarını ve özel yapay zeka sistemlerini sıfırdan inşa ediyoruz — şablonsuz, aylık platform kirası olmadan ve ilk günden %100 kod mülkiyetiyle.",
+      subtitle: "Levanta, İstanbul, Türkiye merkezli butik bir sistem mühendisliği ve dijital mimari firmasıdır. Yüksek performanslı platformları, otomasyon altyapılarını ve özel yapay zeka sistemlerini sıfırdan inşa ediyoruz — şablonsuz, aylık platform kirası olmadan ve ilk günden %100 kod mülkiyetiyle.",
       stat1_val: "%100",
       stat1_lbl: "Müşteri Kod Mülkiyeti",
       stat2_val: "%0",
       stat2_lbl: "Aylık Platform Kirası",
-      stat3_val: "3 Merkez",
-      stat3_lbl: "İstanbul · Amman · Körfez",
+      stat3_val: "İstanbul",
+      stat3_lbl: "Türkiye Merkezli Mühendislik",
       stat4_val: "< 0.8 sn",
       stat4_lbl: "Saniyenin Altında Hız"
     },
@@ -514,7 +534,7 @@ export const tr: TranslationDictionary = {
     insights: {
       eyebrow: "İçgörüler ve Felsefe",
       title: "Yazılıma bakış açımız.",
-      subtitle: "Orta Doğu'da büyüyen işletmeler için özel sistemler geliştirirken öğrendiklerimiz.",
+      subtitle: "Türkiye'de büyüyen işletmeler için özel dijital sistemler geliştirirken öğrendiklerimiz.",
       a1_tag: "Özel Mimari",
       a1_date: "Temel Felsefe",
       a1_title: "Hazır Platformlar Neden Zamanla Size Karşı Çalışır",
@@ -529,27 +549,27 @@ export const tr: TranslationDictionary = {
       a2_intro: "Ekibinizin her gün tekrarladığı görevleri düşünün: sistemler arasında veri kopyalamak, aynı takip mesajlarını göndermek ve ayrı tabloları güncellemek. Birlikte, haftada 20–40 saat harcarlar.",
       a2_p1: "İş otomasyonu, araçlarınızı bağlayarak otomatik çalışmalarını sağlayarak bunu çözer. Müşteri veritabanınız, WhatsApp, e-posta, fatura ve envanter bağlanabilir; böylece bir araçtaki işlem diğer tüm araçlarda doğru işlemleri otomatik tetikler.",
       a2_p2: "Mantık basittir: WhatsApp'tan nitelikli bir talep geldiğinde iletişim bilgileri kaydedilir, kişiselleştirilmiş onay gönderilir ve satış ekibi uyarılır. Bu mantığı kurar, tüm uç durumları test eder ve gece gündüz kusursuz çalışmasını sağlarız.",
-      a2_quote: "Bir Suudi gayrimenkul şirketi için müşteri takibi ile faturalandırma akışlarını bağlamak, haftalık 30 saatin üzerinde manuel işi ortadan kaldırdı ve satış ekibinin aynı kadroyla %40 daha fazla müşteriye hizmet vermesini sağladı.",
+      a2_quote: "Ankara merkezli bir ticari gayrimenkul şirketi için müşteri takibi ile e-Fatura akışlarını bağlamak, haftalık 30 saatin üzerinde manuel işi ortadan kaldırdı ve satış ekibinin aynı kadroyla %40 daha fazla müşteriye hizmet vermesini sağladı.",
       a2_takeaway: "Sonuç sadece kazanılan zaman değil: sıfır veri hatası, anında müşteri takibi ve gerçekten işi büyüten hedeflere odaklanan bir ekip.",
-      a3_tag: "Çift Dilli Yapay Zeka",
+      a3_tag: "Çok Dilli Yapay Zeka",
       a3_date: "Temel Felsefe",
       a3_title: "Bir Yapay Zeka Asistanı İşiniz İçin Gerçekte Ne Yapabilir",
       a3_intro: "Web sitelerinde müşteri hizmetlerini aramadan önce yalnızca beş soruya yanıt verebilen genel sohbet botlarını görmüşsünüzdür. Bizim geliştirdiğimiz sistemler temelde farklıdır.",
-      a3_p1: "Genel bir sohbet botu katı bir senaryoyu takip eder ve senaryo dışına çıkıldığı anda çöker. Özel bir yapay zeka asistanı ise dilin doğallığını anlar. Müşteriler Arapça veya İngilizce aynı soruyu farklı şekillerde sorabilir ve doğru yanıtı alır.",
+      a3_p1: "Genel bir sohbet botu katı bir senaryoyu takip eder ve senaryo dışına çıkıldığı anda çöker. Özel bir yapay zeka asistanı ise dilin doğallığını anlar. Müşteriler Türkçe, İngilizce veya Arapça aynı soruyu farklı şekillerde sorabilir ve doğru yanıtı alır.",
       a3_p2: "Yapay zeka asistanlarımızı güçlü kılan, doğrudan şirket verileriniz üzerinde eğitilmeleridir: ürün kataloğunuz, fiyatlarınız, politikalarınız ve SSS. Soruları yanıtlarlar, randevu ayarlarlar ve gerektiğinde konuşmayı insana devrederler.",
-      a3_quote: "Amman'daki bir lojistik şirketi için geliştirdiğimiz asistan, 7/24 Arapça ve İngilizce müşteri sorularının %92'sini karşılıyor. Destek ekibi ise sadece gerçekten insan gerektiren %8'lik kritik durumlara odaklanıyor.",
-      a3_takeaway: "Bir yapay zeka asistanı WhatsApp ve sitenizde 7/24 çalışır — Cuma sabahı saat 3'te bile anında yanıt verir ve ilk günden somut yatırım getirisi sağlar."
+      a3_quote: "İstanbul'daki bir özel klinik için geliştirdiğimiz asistan, 7/24 Türkçe, İngilizce ve Arapça hasta sorularının %92'sini karşılıyor. Destek ekibi ise sadece gerçekten insan gerektiren %8'lik kritik durumlara odaklanıyor.",
+      a3_takeaway: "Bir yapay zeka asistanı WhatsApp ve sitenizde 7/24 çalışır — gece saat 3'te bile anında yanıt verir ve ilk günden somut yatırım getirisi sağlar."
     },
     hubs: {
-      eyebrow: "Bölgesel Varlık",
-      title: "Üç merkez. Tek mühendislik standardı.",
-      subtitle: "Orta Doğu'nun ticaret merkezlerinde faaliyet gösteriyoruz.",
+      eyebrow: "Türkiye Odağımız",
+      title: "İstanbul merkezli. Türkiye geneli mühendislik.",
+      subtitle: "Türkiye'nin önde gelen iş ve sanayi merkezlerindeki şirketlere uçtan uca yazılım mühendisliği sunuyoruz.",
       h1_city: "İstanbul",
-      h1_desc: "Büyük ölçekli web platformları ve yüksek hacimli ticaret mimarisi.",
-      h2_city: "Amman",
-      h2_desc: "Çift dilli yapay zeka sistemleri ve akıllı operasyonel otomasyon.",
-      h3_city: "Riyad ve Körfez",
-      h3_desc: "Kurumsal entegrasyonlar, ticari hız ve yasal uyumluluk."
+      h1_desc: "Genel merkezimiz. Büyük ölçekli web platformları, yüksek trafikli e-ticaret mimarisi ve sağlam bulut altyapıları.",
+      h2_city: "Ankara",
+      h2_desc: "Kurumsal sistem entegrasyonları, KVKK uyumlu veri mimarisi, GİB e-Fatura ve arka ofis otomasyonu.",
+      h3_city: "İzmir & Türkiye Geneli",
+      h3_desc: "Çok dilli yapay zeka sistemleri (Türkçe, İngilizce, Arapça), mobil uygulamalar ve ihracat odaklı dijital çözümler."
     },
     cta: {
       eyebrow: "Bizimle Çalışın",
@@ -560,8 +580,8 @@ export const tr: TranslationDictionary = {
     }
   },
   about_meta: {
-    title: "Levanta Hakkında — Orta Doğu İçin Özel Yazılım ve Yapay Zeka",
-    description: "İstanbul, Amman ve Körfez genelinde faaliyet gösteren yazılım ve yapay zeka ajansı Levanta hakkında bilgi edinin."
+    title: "Levanta Hakkında — Türkiye Merkezli Özel Yazılım ve Yapay Zeka",
+    description: "İstanbul, Türkiye merkezli yazılım ve yapay zeka mühendisliği ajansı Levanta hakkında bilgi edinin."
   },
   terms_meta: {
     title: "Kullanım Koşulları — Levanta",
@@ -569,7 +589,7 @@ export const tr: TranslationDictionary = {
   },
   privacy_meta: {
     title: "Gizlilik Politikası — Levanta",
-    description: "Levanta Gizlilik Politikası — Kişisel verilerinizin KVKK, GDPR ve Suudi PDPL uyarınca nasıl toplandığı, kullanıldığı ve korunduğu."
+    description: "Levanta Gizlilik Politikası — Kişisel verilerinizin KVKK ve GDPR uyarınca nasıl toplandığı, kullanıldığı ve korunduğu."
   },
   terms: {
     back: "← Ana Sayfaya Dön",
@@ -578,7 +598,7 @@ export const tr: TranslationDictionary = {
     intro1: "levanta-io.com adresinde bulunan web sitesini kullanmadan veya Levanta'nın profesyonel hizmetlerinden yararlanmadan önce lütfen bu Kullanım Koşullarını (\"Koşullar\") dikkatlice okuyunuz. Bu Koşullar, tarafınız ile Levanta Digital Infrastructure Ltd. (\"Levanta\", \"biz\") arasında yasal olarak bağlayıcı bir sözleşme teşkil eder.",
     intro2: "Bu web sitesine erişerek veya Levanta ile bir hizmet ilişkisine girerek, bu Koşulları okuduğunuzu, anladığınızı ve bunlara bağlı kalmayı kabul ettiğinizi onaylamış olursunuz. Kabul etmiyorsanız, bu web sitesini veya hizmetlerimizi kullanmamalısınız.",
     s1_title: "1. Levanta Hakkında",
-    s1_p1: "Levanta; web ve platform geliştirme, CRM entegrasyonu, iş akışı otomasyonu ve sınır ötesi dijital ticaret danışmanlığı dahil hizmetler sunan bir dijital altyapı ajansıdır. Başlıca Türkiye, Ürdün, Birleşik Arap Emirlikleri ve Suudi Arabistan genelinde faaliyet gösteriyoruz.",
+    s1_p1: "Levanta; web ve platform geliştirme, CRM entegrasyonu, iş akışı otomasyonu ve özel yapay zeka sistemleri sunan Türkiye merkezli bir dijital altyapı ve yazılım mühendisliği firmasıdır. İstanbul merkezli ekibimizle Türkiye genelinde ve uluslararası pazarlarda faaliyet gösteriyoruz.",
     s1_p2: "Bu Koşullarla ilgili her türlü sorunuz için lütfen bizimle iletişime geçin: <a href=\"mailto:legal@levanta-io.com\">legal@levanta-io.com</a>.",
     s2_title: "2. Hizmetlerin Kapsamı",
     s2_p1: "Levanta ile müşteri arasındaki tüm profesyonel çalışmalar, taraflar arasında akdedilen ayrı bir yazılı sözleşmeye (\"İş Tanımı\" veya \"Hizmet Sözleşmesi\") tabidir. Bu Koşullar, web sitesinin kullanımını ve ayrı bir sözleşmenin bulunmadığı durumlarda her türlü ön görüşmeyi düzenler.",
@@ -614,7 +634,7 @@ export const tr: TranslationDictionary = {
     s10_p1: "Taraflar en az <strong>30 takvim günü</strong> önceden yazılı bildirimde bulunarak sözleşmeyi feshedebilir.",
     s10_p2: "Fesih durumunda, tamamlanan çalışmaların bedeli ödenir ve Levanta tamamlanan işleri teslim eder.",
     s11_title: "11. Veri Koruma",
-    s11_p1: "Levanta, kişisel verileri <a href=\"privacy.html\">Gizlilik Politikası</a>'na ve başta KVKK (6698 Sayılı Kanun) ve GDPR olmak üzere yürürlükteki mevzuata uygun olarak işler.",
+    s11_p1: "Levanta, kişisel verileri <a href=\"/privacy\">Gizlilik Politikası</a>'na ve başta KVKK (6698 Sayılı Kanun) ve GDPR olmak üzere yürürlükteki mevzuata uygun olarak işler.",
     s12_title: "12. Uygulanacak Hukuk ve Yetki",
     s12_p1: "Bu Koşullar <strong>Türkiye Cumhuriyeti</strong> kanunlarına tabidir.",
     s12_p2: "Uyuşmazlıklarda İstanbul Mahkemeleri ve İcra Daireleri münhasıran yetkilidir.",
@@ -625,19 +645,19 @@ export const tr: TranslationDictionary = {
     s15_title: "15. İletişim",
     s15_intro: "Kullanım Koşulları ile ilgili sorularınız için:",
     s15_email: "<strong>E-posta:</strong> <a href=\"mailto:legal@levanta-io.com\">legal@levanta-io.com</a>",
-    s15_web: "<strong>Web:</strong> <a href=\"index.html#contact\">levanta-io.com</a>",
-    s15_markets: "<strong>Faaliyet Bölgeleri:</strong> İstanbul, Amman, Körfez"
+    s15_web: "<strong>Web:</strong> <a href=\"/#contact\">levanta-io.com</a>",
+    s15_markets: "<strong>Merkez:</strong> İstanbul, Türkiye"
   },
   privacy: {
     back: "← Ana Sayfaya Dön",
     title: "Gizlilik Politikası",
     meta: "Son güncelleme: 14 Eylül 2026 · Yürürlük tarihi: 14 Eylül 2026",
     intro1: "Bu Gizlilik Politikası, Levanta Digital Infrastructure Ltd.'nin (\"Levanta\", \"biz\") <a href=\"https://levanta-io.com\">levanta-io.com</a> web sitesini ziyaret ettiğinizde veya hizmetlerimizi kullandığınızda kişisel verilerinizi nasıl topladığını, işlediğini ve koruduğunu açıklar.",
-    intro2: "Verilerinizin gizliliğini korumaya ve şeffaf bir şekilde işlemeye kararlıyız. Bu politika <strong>6698 Sayılı Kişisel Verilerin Korunması Kanunu (KVKK)</strong>, <strong>AB Genel Veri Koruma Tüzüğü (GDPR)</strong> ve <strong>Suudi Kişisel Verileri Koruma Kanunu (PDPL)</strong> ile tam uyumludur.",
+    intro2: "Verilerinizin gizliliğini korumaya ve şeffaf bir şekilde işlemeye kararlıyız. Bu politika <strong>6698 Sayılı Kişisel Verilerin Korunması Kanunu (KVKK)</strong> ve <strong>AB Genel Veri Koruma Tüzüğü (GDPR)</strong> ile tam uyumludur.",
     s1_title: "1. Veri Sorumlusu",
     s1_p1: "Levanta Digital Infrastructure Ltd., bu web sitesi ve profesyonel hizmetlerimiz kapsamında işlenen kişisel veriler bakımından veri sorumlusudur.",
     s1_email: "<strong>E-posta:</strong> <a href=\"mailto:privacy@levanta-io.com\">privacy@levanta-io.com</a>",
-    s1_markets: "<strong>Faaliyet Bölgeleri:</strong> İstanbul (Türkiye) · Amman (Ürdün) · Körfez (BAE, Suudi Arabistan)",
+    s1_markets: "<strong>Merkez:</strong> İstanbul, Türkiye",
     s2_title: "2. Toplanan Kişisel Veriler",
     s2_intro: "Aşağıdaki kişisel veri kategorilerini toplamaktayız:",
     s2_li1: "<strong>İletişim bilgileri:</strong> Ad, e-posta adresi ve iletişim formunda gönüllü olarak sağladığınız bilgiler.",
@@ -647,7 +667,7 @@ export const tr: TranslationDictionary = {
     s2_p2: "Özel nitelikli kişisel veriler (sağlık verileri, ırk, etnik köken vb.) kesinlikle toplanmamaktadır.",
     s3_title: "3. Kişisel Verilerin İşlenme Amaçları",
     s3_intro: "Kişisel verileriniz aşağıdaki amaçlarla ve hukuki sebeplerle işlenmektedir:",
-    s3_li1: "<strong>Taleplerin ve tekliflerin yanıtlanması</strong> — <em>Hukuki sebep: Meşru menfaat (GDPR Md. 6(1)(f)) ve açık rıza (PDPL).</em>",
+    s3_li1: "<strong>Taleplerin ve tekliflerin yanıtlanması</strong> — <em>Hukuki sebep: Meşru menfaat (KVKK Md. 5/2-f ve GDPR Md. 6(1)(f)).</em>",
     s3_li2: "<strong>Sözleşmenin ifası veya sözleşme öncesi adımlar</strong> — <em>Hukuki sebep: Sözleşme (GDPR Md. 6(1)(b)).</em>",
     s3_li3: "<strong>Web sitesinin yönetimi ve iyileştirilmesi</strong> — <em>Hukuki sebep: Güvenlik ve performans için meşru menfaat.</em>",
     s3_li4: "<strong>Yasal yükümlülüklerin yerine getirilmesi</strong> — <em>Hukuki sebep: Vergi ve muhasebe mevzuatına uyum.</em>",
@@ -664,7 +684,7 @@ export const tr: TranslationDictionary = {
     s5_li2: "<strong>Yasal merciler:</strong> Yürürlükteki mevzuat veya mahkeme kararı gerektirdiğinde yetkili kurumlara.",
     s5_p2: "Yurt dışına veri aktarımı gerektiğinde standart sözleşme maddeleri (SCC) gibi yasal koruma mekanizmaları uygulanır.",
     s6_title: "6. Uluslararası Veri Transferleri",
-    s6_p1: "Levanta; Türkiye, Ürdün ve Körfez bölgesinde faaliyet göstermektedir. Verileriniz bu ülkelerdeki güvenli sunucularda işlenebilir.",
+    s6_p1: "Levanta, İstanbul, Türkiye merkezli olarak faaliyet göstermektedir. Verileriniz Türkiye'deki veya KVKK ve GDPR standartlarına uygun güvenli sunucularda işlenebilir.",
     s7_title: "7. Çerezler",
     s7_p1: "Sitemizde yalnızca web sitesinin çalışması için kesinlikle gerekli olan <strong>temel çerezler</strong> kullanılmaktadır.",
     s7_p2: "Kullanıcı profili oluşturan veya reklam ağlarıyla paylaşılan reklam çerezleri kullanılmaz.",
@@ -693,7 +713,7 @@ export const tr: TranslationDictionary = {
     s13_intro: "Gizlilik Politikamız ile ilgili tüm sorularınız için:",
     s13_email: "<strong>E-posta:</strong> <a href=\"mailto:privacy@levanta-io.com\">privacy@levanta-io.com</a>",
     s13_time: "<strong>Yanıt süresi:</strong> En geç 30 takvim günü içinde",
-    s13_markets: "<strong>Faaliyet Bölgeleri:</strong> İstanbul · Amman · Körfez"
+    s13_markets: "<strong>Merkez:</strong> İstanbul, Türkiye"
   },
   services_page: {
     hero: {
@@ -765,7 +785,7 @@ export const tr: TranslationDictionary = {
       m3_val: "Tek Kod",
       m3_lbl: "Hem iOS Hem Android İçin",
       proof_tag: "Doğrulanmış Üretim Kriteri",
-      proof_client: "Zaytouna Foods Bölgesel Sevkiyat",
+      proof_client: "Ege Gıda Tedarik Sevkiyat",
       proof_metric: "%45 Daha Hızlı Teslimat · 350+ Şube",
       proof_desc: "350'den fazla restoran ortağında kullanılan kurye ve filo yönlendirme uygulaması; sipariş karşılama ve operasyon süresini %45 kısalttı.",
       cta_btn: "Mobil Uygulamanızı Geliştirin →"
@@ -794,9 +814,9 @@ export const tr: TranslationDictionary = {
       m3_val: "< 2 sn",
       m3_lbl: "Uçtan Uca Tetikleme Hızı",
       proof_tag: "Doğrulanmış Üretim Kriteri",
-      proof_client: "Riyad Gayrimenkul ve Varlık Yönetimi",
+      proof_client: "Anadolu Gayrimenkul ve Varlık Yönetimi",
       proof_metric: "Haftada 32+ Saat Tasarruf · Sıfır Kayıp Talep",
-      proof_desc: "WhatsApp, kira sözleşmeleri ve ZATCA 2. Faz e-faturayı birbirine bağlayan özel n8n otomasyonu. Tam veri gizliliğiyle haftada 32+ saat idari iş yükü tasarrufu sağladı.",
+      proof_desc: "WhatsApp, kira sözleşmeleri ve GİB e-Fatura sistemini birbirine bağlayan özel n8n otomasyonu. Tam veri gizliliğiyle haftada 32+ saat idari iş yükü tasarrufu sağladı.",
       cta_btn: "Operasyonlarınızı Otomatikleştirin →"
     },
     s4_ai: {
@@ -823,9 +843,9 @@ export const tr: TranslationDictionary = {
       m3_val: "< 3 sn",
       m3_lbl: "Ortalama Yanıt Süresi",
       proof_tag: "Doğrulanmış Üretim Kriteri",
-      proof_client: "Amman İhtisas Sağlık Ağı",
+      proof_client: "Boğaziçi Özel Klinik Ağı",
       proof_metric: "%92 Otomatik Çözüm · Ayda 410 Randevu",
-      proof_desc: "Çift dilli WhatsApp yapay zeka asistanı ayda 1.800+ hasta sorusunu yanıtladı, 410 randevuyu otomatik oluşturdu ve soruların %92'sini insan müdahalesi olmadan çözdü.",
+      proof_desc: "Çok dilli WhatsApp yapay zeka asistanı ayda 1.800+ hasta sorusunu yanıtladı, 410 randevuyu otomatik oluşturdu ve soruların %92'sini insan müdahalesi olmadan çözdü.",
       cta_btn: "Yapay Zeka Ajanınızı Başlatın →"
     },
     comparison: {
@@ -847,7 +867,7 @@ export const tr: TranslationDictionary = {
       r3_levanta: "< 0.8 sn Küresel Edge TTFB. Şişkin eklentiler yok, modern uç yönlendirme ve hafif optimize kod.",
       r3_saas: "20+ eklenti ve takip kodunun birikmesi nedeniyle 3.0+ saniye hantal açılış süreleri.",
       r4_dim: "Veri Egemenliği ve Gizlilik",
-      r4_levanta: "Seçtiğiniz coğrafi bölgede (KSA, BAE, AB) barındırılan, yerel mevzuata tam uyumlu %100 özel veri tabanı.",
+      r4_levanta: "Türkiye veya AB bölgesinde barındırılan, KVKK ve GDPR'a tam uyumlu %100 özel veri tabanı.",
       r4_saas: "Paylaşımlı çok kiracılı veri tabanı. Müşteri ve ciro verileriniz kontrolünüz dışındaki yabancı sunucularda saklanır.",
       r5_dim: "Özel Mantık ve ERP Entegrasyonu",
       r5_levanta: "Sonsuz esneklik. Tamamen sizin operasyonel iş akışlarınıza, yerel e-fatura ve ERP altyapınıza göre inşa edilir.",
@@ -925,19 +945,22 @@ export const tr: TranslationDictionary = {
     hero: {
       eyebrow: "Üretim Seviyesi Vaka Analizleri",
       title: "Ölçeklenebilirlik ve Somut İş Sonuçları İçin Geliştirilmiş Yazılımlar",
-      subtitle: "İstanbul, Amman, Riyad ve Dubai'de şirketler için geliştirilmiş, canlıya alınmış ve ölçeklendirilmiş web platformlarını, mobil uygulamaları, özel otomasyon sistemlerini ve yapay zeka asistanlarını keşfedin.",
+      subtitle: "İstanbul, Ankara, İzmir ve Türkiye genelindeki şirketler için geliştirilmiş, canlıya alınmış ve ölçeklendirilmiş web platformlarını, mobil uygulamaları, özel otomasyon sistemlerini ve yapay zeka asistanlarını keşfedin.",
       stat1_val: "%100",
       stat1_lbl: "Müşteriye Ait Fikri Mülkiyet",
       stat2_val: "< 0.8s",
       stat2_lbl: "Ortalama Platform Hızı",
       stat3_val: "32+ Saat",
-      stat3_lbl: "Haftalık Tasarruf Edilen Süre"
+      stat3_lbl: "Haftalık Tasarruf Edilen Süre",
+      stat4_val: "%0",
+      stat4_lbl: "Aylık Platform Kirası"
     },
     filter_all: "Tüm Projeler",
     filter_web: "Web Platformları",
     filter_mobile: "Mobil Uygulamalar",
     filter_automation: "İş Otomasyonu",
     filter_ai: "Yapay Zeka Asistanları",
+    start_similar: "Benzer Bir Proje Başlatın",
     cta_banner: {
       title: "Geliştirmek istediğiniz bir proje mi var?",
       desc: "Ne inşa ettiğinizi bize anlatın. Kıdemli bir mühendis gereksinimlerinizi inceleyerek 24 saat içinde mimari yol haritanızı göndersin.",
@@ -964,13 +987,15 @@ export const tr: TranslationDictionary = {
     hero: {
       eyebrow: "Mühendislik & İş Dünyası Blogu",
       title: "Yazılım Mimarisi, Otomasyon ve Dijital Bağımsızlık Üzerine Analizler",
-      subtitle: "Orta Doğu ve Türkiye'de işlerini büyüten kurucular ve teknik yöneticiler için hazırlanmış kapsamlı teknik rehberler, ekonomik analizler ve somut uygulama modelleri.",
+      subtitle: "Türkiye'de işlerini büyüten kurucular ve teknik yöneticiler için hazırlanmış kapsamlı teknik rehberler, ekonomik analizler ve somut uygulama modelleri.",
       stat1_val: "6 Rehber",
       stat1_lbl: "Teknik Analiz",
       stat2_val: "%0 Safsata",
       stat2_lbl: "Gerçek Mimari",
       stat3_val: "%100 Ücretsiz",
-      stat3_lbl: "Açık Bilgi"
+      stat3_lbl: "Açık Bilgi",
+      stat4_val: "Türkiye",
+      stat4_lbl: "İstanbul Merkezli"
     },
     filter_all: "Tüm Yazılar",
     filter_arch: "Mimari & Web",
@@ -982,10 +1007,12 @@ export const tr: TranslationDictionary = {
     key_takeaway_label: "Yönetici Özeti",
     read_full: "Yazının Tamamını Oku",
     close_article: "Yazıyı Kapat",
+    modal_cta_heading: "Bunun kendi operasyonlarınıza nasıl uygulanacağını konuşmak ister misiniz?",
+    modal_cta_text: "İstanbul, Türkiye merkezli kıdemli mühendislik ekibimizle görüşün.",
     cta_banner: {
       eyebrow: "Teknik bir girişim mi planlıyorsunuz?",
       title: "Fikirlerinizi tamamen size ait güçlü yazılımlara dönüştürün.",
-      desc: "İstanbul, Amman, Riyad veya Dubai'deki mühendislik ekibimizle görüşerek mimari yol haritanızı ve teslimat planınızı alın.",
+      desc: "İstanbul, Türkiye merkezli mühendislik ekibimizle görüşerek mimari yol haritanızı ve teslimat planınızı alın.",
       btn: "Bir Mühendisle Görüşün"
     },
     articles: {
@@ -998,8 +1025,8 @@ export const tr: TranslationDictionary = {
         excerpt: "Gelişen şirketler genelde hazır şablon sitelerle yola çıkar, ancak kısa sürede yavaş yükleme süreleri, tırmanan aylık eklenti abonelikleri ve bölünmüş veri tabanlarıyla karşılaşırlar. İşte özel mimarinin uzun vadede neden %300 daha yüksek yatırım getirisi sağladığı.",
         takeaway: "Kendi yazılım altyapınıza sahip olmak, aracı platform kiralarını tamamen sonlandırır, 1 saniyenin altında açılış hızını garanti eder ve tam veri egemenliği sağlar.",
         p1: "Yeni bir girişim başlatırken ya da pazarı test ederken Shopify, WordPress veya Wix gibi hazır platformları tercih etmek anlaşılabilir bir adımdır. Düşük başlangıç yatırımıyla anında sonuç verirler. Ancak işlem hacmi yüzlerden on binlere ulaştığında, ekonomik ve operasyonel formül tamamen tersine döner.",
-        p2: "İlk engel 'Kümülatif Eklenti Vergisi'dir. Aylık 29 dolar ödeyerek başlayan bir işletme; terk edilmiş sepetleri yönetmek, yerel ödeme ağ geçitlerini (Troy, Mada, iyzico) bağlamak, kur farklarını hesaplamak ve kargo entegrasyonu sağlamak için ayda 1.800 ile 3.500 dolar arasında üçüncü taraf abonelik öder hale gelir. Beş yıl içinde bu, önceden haber verilmeden değişebilecek veya bozulabilecek kiralık özellikler için on binlerce dolar harcamak demektir.",
-        p3: "İkinci engel ise arayüz hantallığı ve hız kaybıdır. Kiralanan her eklenti kendi harici JavaScript, izleme pikselleri ve stil dosyalarını sayfaya enjekte eder. Çok geçmeden Google PageSpeed puanları 40'ın altına iner, mobilde siteden çıkma oranları tırmanır ve satış dönüşümleri düşer. İstanbul, Amman ve Riyad'daki kullanıcılar sayfaların 1 saniyenin altında açılmasını bekler.",
+        p2: "İlk engel 'Kümülatif Eklenti Vergisi'dir. Aylık düşük bir ücretle başlayan bir işletme; terk edilmiş sepetleri yönetmek, yerel ödeme ağ geçitlerini (iyzico, Troy, PayTR) bağlamak, kur farklarını hesaplamak ve kargo entegrasyonu sağlamak için her ay binlerce dolar değerinde üçüncü taraf abonelik öder hale gelir. Beş yıl içinde bu, önceden haber verilmeden değişebilecek veya bozulabilecek kiralık özellikler için on binlerce dolar harcamak demektir.",
+        p3: "İkinci engel ise arayüz hantallığı ve hız kaybıdır. Kiralanan her eklenti kendi harici JavaScript, izleme pikselleri ve stil dosyalarını sayfaya enjekte eder. Çok geçmeden Google PageSpeed puanları 40'ın altına iner, mobilde siteden çıkma oranları tırmanır ve satış dönüşümleri düşer. İstanbul, Ankara ve İzmir'deki kullanıcılar sayfaların 1 saniyenin altında açılmasını bekler.",
         p4: "Levanta olarak mimari yaklaşımımız nettir: gereksiz hiçbir bağımlılık içermeyen özel web sistemleri geliştirmek. Next.js veya Astro gibi modern teknolojiler ve optimize edilmiş ilişkisel veri tabanları (PostgreSQL) kullanarak, 800ms altında soğuk açılış hızları, sıfır aylık platform kirası ve doğrudan iş modelinize göre tasarlanmış bir mimari sunuyoruz."
       },
       a2: {
@@ -1007,12 +1034,12 @@ export const tr: TranslationDictionary = {
         tag: "İş Otomasyonu",
         date: "Ağustos 2026",
         read_time: "4 dk okuma",
-        title: "Orta Doğu Şirketleri Otonom İş Akışlarıyla Haftada 20 ila 40 Saati Nasıl Geri Kazanıyor?",
-        excerpt: "WhatsApp müşteri görüşmelerinizi, CRM sisteminizi ve bankacılık API'lerinizi kendi özel sunucularınızda çalışan otomatik akışlara bağlayarak manuel veri girişine ve fatura takibine son verin.",
+        title: "Türkiye'deki Şirketler Otonom İş Akışlarıyla Haftada 20 ila 40 Saati Nasıl Geri Kazanıyor?",
+        excerpt: "WhatsApp müşteri görüşmelerinizi, CRM sisteminizi, GİB e-Fatura ve bankacılık API'lerinizi kendi özel sunucularınızda çalışan otomatik akışlara bağlayarak manuel veri girişine son verin.",
         takeaway: "Kendi sunucunuzda çalışan olay odaklı otomasyon, kırılgan manuel süreçleri hatasız ve anlık işleyen kurumsal bir operasyona dönüştürür.",
-        p1: "Körfez ve Levant bölgesindeki birçok köklü işletmede arka ofis operasyonları hâlâ manuel iş gücüne dayanır: çalışanların WhatsApp mesajlarındaki siparişleri Excel tablolarına kopyalaması, muhasebecilerin banka dekontlarını faturalarla tek tek eşleştirmesi ve sevkiyat görevlilerinin kargo bilgilerini sisteme tekrar girmesi.",
+        p1: "Türkiye'deki birçok köklü işletmede arka ofis operasyonları hâlâ manuel iş gücüne dayanır: çalışanların WhatsApp mesajlarındaki siparişleri Excel tablolarına kopyalaması, muhasebecilerin banka dekontlarını faturalarla tek tek eşleştirmesi ve sevkiyat görevlilerinin kargo bilgilerini sisteme tekrar girmesi.",
         p2: "Bu operasyonel sürtünme sadece yavaş olmakla kalmaz; pahalı insan hatalarına, müşteri takibinde gecikmelere ve ekip tükenmişliğine yol açar. Kendi özel altyapınızda barındırılan n8n gibi kurumsal otomasyon motorları kurarak, tüm yazılım araçlarınızı gerçek zamanlı bir akışa bağlayabilirsiniz.",
-        p3: "Örneğin, bir müşteri WhatsApp üzerinden siparişi onayladığında, sistem otomatik olarak QR kodlu e-arşiv faturayı üretir, ERP'de stok bloke eder, lojistik ekibine bildirim gönderir ve yönetici panelini 3 saniyeden kısa sürede günceller.",
+        p3: "Örneğin, bir müşteri WhatsApp üzerinden siparişi onayladığında, sistem otomatik olarak GİB uyumlu e-Fatura veya e-Arşiv faturayı üretir, ERP'de stok bloke eder, lojistik ekibine bildirim gönderir ve yönetici panelini 3 saniyeden kısa sürede günceller.",
         p4: "Müşterilerimiz her ekip için haftada 20 ila 40 saat tasarruf ederek çalışanlarının vakitlerini Excel tabloları yerine müşteri ilişkileri ve büyümeye ayırmasını sağlıyor."
       },
       a3: {
@@ -1021,11 +1048,11 @@ export const tr: TranslationDictionary = {
         date: "Ağustos 2026",
         read_time: "4 dk okuma",
         title: "Gerçek Yapay Zeka Asistanları ve Klasik Chatbotlar: Satışları Hangisi Artırır?",
-        excerpt: "Sabit menülü kural tabanlı chatbotlar müşterileri uzaklaştırır. Arapça ve İngilizce bağlamı akıcı şekilde anlayan RAG destekli yapay zeka asistanlarının gece yarısı gelen talepleri nasıl satışa dönüştürdüğünü keşfedin.",
+        excerpt: "Sabit menülü kural tabanlı chatbotlar müşterileri uzaklaştırır. Türkçe, İngilizce ve Arapça bağlamı akıcı şekilde anlayan RAG destekli yapay zeka asistanlarının gece yarısı gelen talepleri nasıl satışa dönüştürdüğünü keşfedin.",
         takeaway: "Şirketinizin doğrulanmış bilgi tabanına dayanan üretken yapay zeka, müşteri sorularını anında çözer ve 7/24 randevu veya satış kaydı oluşturur.",
         p1: "Hemen hemen herkes eski nesil chatbotların yarattığı hayal kırıklığını yaşamıştır: satış için '1'e basarsınız, alakasız bir otomatik yanıt alırsınız ve hiçbir zaman gerçek bir yanıta ulaşamadan döngüde sıkışıp kalırsınız. Bu katı sistemler marka güvenine ciddi zarar verir.",
         p2: "Modern yapay zeka asistanları köklü bir paradigma değişimini temsil eder. Geri Almayla Güçlendirilmiş Üretim (RAG) mimarisi ve gelişmiş dil modelleri sayesinde bu asistanlar yalnızca şirketinizin gerçek belgeleri, ürün katalogları, hizmet sözleşmeleri ve fiyat politikalarıyla eğitilir.",
-        p3: "Orta Doğu pazarı için kritik olan nokta; bu asistanların Körfez, Şam ve Mısır lehçelerinin yanı sıra modern standart Arapça, akıcı İngilizce ve Türkçe konuşabilmesidir. Sadece metin üretmekle kalmaz; gerçek zamanlı doktor randevusu uygunluğunu sorgular, kurumsal müşteri taleplerini doğrular ve kayıtları doğrudan veri tabanınıza işler.",
+        p3: "Türkiye'deki ve yurt dışına hizmet veren işletmeler için kritik olan nokta; bu asistanların doğal ve akıcı Türkçe konuşabilmesinin yanı sıra uluslararası müşteriler için İngilizce ve Arapça desteği de sunabilmesidir. Sadece metin üretmekle kalmaz; gerçek zamanlı randevu uygunluğunu sorgular, kurumsal müşteri taleplerini doğrular ve kayıtları doğrudan veri tabanınıza işler.",
         p4: "Gece 23:00'te web sitenizi ziyaret eden veya WhatsApp'tan yazan müşterileri kaybetmek yerine, akıllı asistan soruları saniyeler içinde yanıtlayarak güven tesis eder ve satışı tamamlar."
       },
       a4: {
@@ -1033,12 +1060,12 @@ export const tr: TranslationDictionary = {
         tag: "Mobil Mühendislik",
         date: "Temmuz 2026",
         read_time: "5 dk okuma",
-        title: "Yerel Performans ve Hantal Hibrit Yapılar: Körfez ve Türkiye İçin Mobil Uygulama Geliştirme",
-        excerpt: "Yavaş webview kapsayıcıların kullanıcı kaybına yol açmasının nedenleri ve 400ms altı açılış, 120Hz akıcı kaydırma ve yerel Apple Pay / Troy ödeme entegrasyonu sunan mühendislik yaklaşımları.",
+        title: "Yerel Performans ve Hantal Hibrit Yapılar: Türkiye Pazarı İçin Mobil Uygulama Geliştirme",
+        excerpt: "Yavaş webview kapsayıcıların kullanıcı kaybına yol açmasının nedenleri ve 400ms altı açılış, 120Hz akıcı kaydırma ve yerel Troy / iyzico / Apple Pay ödeme entegrasyonu sunan mühendislik yaklaşımları.",
         takeaway: "Uygulamanın hızlı ve akıcı tepki vermesi, müşteri sadakatini ve sepet tamamlama oranlarını doğrudan yükseltir.",
-        p1: "Akıllı telefonlar Türkiye, Suudi Arabistan, BAE ve Ürdün'de dijital trafiğin ve e-ticaret işlemlerinin %80'inden fazlasını oluşturmaktadır. Buna rağmen birçok işletme, mevcut web sitelerini basit bir webview içine sarıp 'mobil uygulama' olarak marketlere yükleme hatasına düşer.",
+        p1: "Akıllı telefonlar Türkiye'de dijital trafiğin ve e-ticaret işlemlerinin %80'inden fazlasını oluşturmaktadır. Buna rağmen birçok işletme, mevcut web sitelerini basit bir webview içine sarıp 'mobil uygulama' olarak marketlere yükleme hatasına düşer.",
         p2: "Kullanıcılar kalite eksikliğini hemen hisseder: takılan kaydırma hareketleri, geç tepki veren butonlar, internet yavaşladığında çöken ekranlar. Birkaç gün içinde uygulama telefondan kaldırılır.",
-        p3: "Kullanıcıyı elde tutan bir uygulama geliştirmek, performansa odaklı bir mobil mimari gerektirir. React Native veya Flutter ile yerel modüller entegre edilerek geliştirilen uygulamalar gerçek 120Hz akıcılık, anlık çevrimdışı önbellekleme ve FaceID, Apple Pay, Troy veya anlık bildirim gibi donanım özellikleriyle kusursuz uyum sağlar.",
+        p3: "Kullanıcıyı elde tutan bir uygulama geliştirmek, performansa odaklı bir mobil mimari gerektirir. React Native veya Flutter ile yerel modüller entegre edilerek geliştirilen uygulamalar gerçek 120Hz akıcılık, anlık çevrimdışı önbellekleme ve FaceID, Apple Pay, Troy, iyzico veya anlık bildirim gibi donanım özellikleriyle kusursuz uyum sağlar.",
         p4: "Bir uygulama anında açılıp akıcı çalıştığında, kullanıcılar düzenli olarak geri döner ve satın alma işlemlerini güvenle tamamlar."
       },
       a5: {
@@ -1046,12 +1073,12 @@ export const tr: TranslationDictionary = {
         tag: "Mimari & Web",
         date: "Haziran 2026",
         read_time: "4 dk okuma",
-        title: "Veri Egemenliği ve Yasal Uyum: KVKK, PDPL ve DIFC Düzenlemeleri",
-        excerpt: "Bölgesel veri koruma kanunlarının ağır cezalar getirdiği bir dönemde, verileri paylaşımlı yabancı bulutlarda tutmak risk doğurur. Özel sunucuların veri egemenliğini nasıl garanti altına aldığını inceleyin.",
-        takeaway: "Müşteri verilerini onaylı yerel sunucularda barındırmak tam yasal uyum sağlar ve kurumsal itibarınızı korur.",
-        p1: "Veri koruma düzenlemeleri Orta Doğu ve Türkiye'deki dijital işletmeler için artık ikincil bir konu değildir. Türkiye'deki KVKK, Suudi Arabistan'daki PDPL ve Dubai'deki DIFC veri koruma kanunları, kişisel verilerin toplanması, işlenmesi ve sınır ötesi aktarımı konusunda katı kurallar koyar.",
+        title: "Veri Egemenliği ve Yasal Uyum: Türkiye'de KVKK ve AB GDPR Rehberi",
+        excerpt: "6698 Sayılı KVKK ve GDPR yaptırımlarının ciddileştiği bir dönemde, verileri paylaşımlı yabancı bulutlarda tutmak risk doğurur. Özel sunucuların veri egemenliğini nasıl garanti altına aldığını inceleyin.",
+        takeaway: "Müşteri verilerini Türkiye veya onaylı yerel veri merkezlerinde barındırmak tam yasal uyum sağlar ve kurumsal itibarınızı korur.",
+        p1: "Veri koruma düzenlemeleri Türkiye'deki dijital işletmeler için artık ikincil bir konu değildir. 6698 Sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR), kişisel verilerin toplanması, işlenmesi ve aktarımı konusunda katı kurallar koyar.",
         p2: "İşletmeler genel SaaS çözümlerine güvendiğinde, müşteri verileri genellikle yabancı yargı bölgelerindeki paylaşımlı sunucularda tutulur ve bu durum ciddi yasal riskler doğurur.",
-        p3: "Bölgesel veri merkezlerindeki (örneğin AWS Orta Doğu, Google Cloud Dammam/Doha veya yerel egemen bulut sağlayıcıları) tahsisli özel sunucularda çalışan sistemler kurarak şirketler tam veri egemenliği kazanır. Şifreleme anahtarları yalnızca sizin kontrolünüzde kalır ve denetim kayıtları değiştirilemez.",
+        p3: "Türkiye içindeki onaylı veri merkezlerinde veya GDPR uyumlu Avrupa bulut bölgelerinde tahsisli özel sunucular üzerinde çalışan sistemler kurarak şirketler tam veri egemenliği kazanır. Şifreleme anahtarları yalnızca sizin kontrolünüzde kalır ve denetim kayıtları değiştirilemez.",
         p4: "Bu yaklaşım sadece cezai yaptırımlardan korumakla kalmaz, aynı zamanda kurumsal güvenlik kriterleri talep eden büyük ölçekli müşterilerle anlaşırken güçlü bir rekabet avantajı sunar."
       },
       a6: {

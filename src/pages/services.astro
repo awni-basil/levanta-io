@@ -24,100 +24,100 @@ interface ServiceDetail {
 const SERVICES_DATA: ServiceDetail[] = [
   {
     id: "web",
-    title: "Websites & Custom Web Platforms",
-    badge: "Digital Architecture & Web",
-    timeline: "2 to 4 Weeks from Blueprint to Live Launch",
-    summary: "High-performance web applications, customer self-service portals, and headless e-commerce stores engineered with zero monthly platform subscriptions.",
+    title: "Web Siteleri ve Özel Web Platformları",
+    badge: "Dijital Mimari & Web",
+    timeline: "Mimari Plandan Canlı Yayına 2 – 4 Hafta",
+    summary: "Aylık platform kirası olmadan sıfırdan geliştirilen yüksek performanslı web uygulamaları, müşteri portalları ve headless e-ticaret mağazaları.",
     deliverables: [
-      { title: "Custom B2B & B2C Web Applications", desc: "Secure client self-service portals, account dashboards, and interactive web tools." },
-      { title: "Sub-Second Global Edge Latency", desc: "Global edge-rendered pages loading under 0.8s with top-tier Core Web Vitals." },
-      { title: "Headless E-Commerce Engines", desc: "High-converting online stores with direct Stripe and HyperPay payment integrations." },
-      { title: "Internal Operational Dashboards", desc: "Administrative back-office tools, custom ERP panels, and real-time operational analytics." },
-      { title: "100% Source Code & Git Handover", desc: "Complete ownership of private repository, database credentials, and cloud infrastructure." }
+      { title: "Özel B2B ve B2C Web Uygulamaları", desc: "Güvenli müşteri self-servis portalları, hesap panelleri ve etkileşimli web araçları." },
+      { title: "Saniyenin Altında Yükleme Hızı", desc: "Üst düzey Core Web Vitals performansıyla 0.8 saniyenin altında açılan sayfalar." },
+      { title: "Headless E-Ticaret Altyapıları", desc: "Doğrudan iyzico, PayTR, Troy ve Stripe ödeme entegrasyonlu yüksek dönüşümlü mağazalar." },
+      { title: "Dahili Operasyon ve ERP Panelleri", desc: "Yönetim arka ofis araçları, özel ERP panelleri ve gerçek zamanlı operasyonel analizler." },
+      { title: "%100 Kaynak Kodu ve Git Devri", desc: "Özel kod deposu, veritabanı yetkileri ve bulut altyapısının tam mülkiyeti." }
     ],
     tech: ["Next.js", "Astro", "TypeScript", "PostgreSQL", "Cloudflare Workers", "Tailwind / CSS", "Docker"],
-    problemTitle: "The Problem with Generic Platforms (Shopify, WordPress)",
-    problemDesc: "SaaS builders charge perpetual monthly fees, lock your data in proprietary silos, slow down from 20+ plugins, and shut down your business if subscriptions lapse.",
+    problemTitle: "Hazır Platformların Yarattığı Sorunlar (Shopify, WordPress)",
+    problemDesc: "Hazır SaaS araçları sürekli aylık ücretler alır, verilerinizi kapalı sistemlere hapseder, 20'den fazla eklentiyle sitenizi yavaşlatır ve aboneliği bıraktığınızda işinizi durdurur.",
     contactKey: "web"
   },
   {
     id: "mobile",
-    title: "Native iOS & Android Mobile Apps",
-    badge: "Mobile Engineering",
-    timeline: "3 to 5 Weeks from Blueprint to Store Submission",
-    summary: "Fluid, gesture-rich mobile applications built for the App Store & Google Play with offline-first synchronization and biometric security.",
+    title: "Yerel iOS ve Android Mobil Uygulamalar",
+    badge: "Mobil Mühendislik",
+    timeline: "Mimari Plandan Mağaza Yayınına 3 – 5 Hafta",
+    summary: "Çevrimdışı senkronizasyon ve biyometrik güvenlik ile App Store ve Google Play için geliştirilmiş akıcı, yüksek performanslı mobil uygulamalar.",
     deliverables: [
-      { title: "Unified Native iOS & Android Codebase", desc: "Single robust codebase compiling directly to native machine code on both platforms." },
-      { title: "Offline-First Synchronization Engine", desc: "Local database cache ensuring seamless performance even without active internet access." },
-      { title: "Biometric & Mobile Pay Integration", desc: "FaceID, TouchID, Apple Pay, Google Pay, and regional digital wallet gateways." },
-      { title: "Push Notification Infrastructure", desc: "High-reliability event triggers via Apple APNs and Firebase Cloud Messaging (FCM)." },
-      { title: "End-to-End App Store Publishing", desc: "Full management of Apple App Store and Google Play compliance review and launch." }
+      { title: "Birleşik Yerel iOS ve Android Kod Tabanı", desc: "Her iki platformda doğrudan yerel makine koduna derlenen tek sağlam kod tabanı." },
+      { title: "Çevrimdışı Çalışma (Offline-First) Motoru", desc: "İnternet bağlantısı olmadan bile kesintisiz performans sağlayan yerel veritabanı önbelleği." },
+      { title: "Biyometrik Giriş ve Ödeme Entegrasyonu", desc: "FaceID, TouchID, Apple Pay, Google Pay, Troy ve iyzico ödeme ağ geçitleri." },
+      { title: "Anlık Bildirim (Push) Altyapısı", desc: "Apple APNs ve Firebase Cloud Messaging (FCM) ile yüksek güvenilirlikli tetikleyiciler." },
+      { title: "Uçtan Uca Mağaza Yayınlama", desc: "Apple App Store ve Google Play inceleme ve yayın süreçlerinin eksiksiz yönetimi." }
     ],
     tech: ["React Native", "Flutter", "Swift / Kotlin", "WatermelonDB", "SQLite", "Firebase Cloud Messaging", "Mapbox"],
-    problemTitle: "The Pitfall of Sluggish Hybrid Webwrappers",
-    problemDesc: "Cheap webviews crash frequently, feel laggy to touch, fail App Store review guidelines, and struggle with real offline device hardware.",
+    problemTitle: "Hantal Webview Uygulamalarının Riskleri",
+    problemDesc: "Ucuz webview sarmalayıcılar sıkça çöker, dokunmatik tepkisi yavaştır, App Store incelemesinden geçemez ve çevrimdışı cihaz donanımıyla sorun yaşar.",
     contactKey: "mobile"
   },
   {
     id: "automation",
-    title: "Autonomous Business Automation",
-    badge: "Workflow Integration & n8n",
-    timeline: "1 to 2 Weeks from Setup to Production Execution",
-    summary: "Private, self-hosted workflow engines connecting your CRM, WhatsApp, e-invoicing, and inventory to eliminate 20+ hours of manual grind weekly.",
+    title: "Otonom İş Akışı Otomasyonu",
+    badge: "Sistem Entegrasyonu & n8n",
+    timeline: "Kurulumdan Canlı Çalışmaya 1 – 2 Hafta",
+    summary: "CRM, WhatsApp, GİB e-Fatura ve stok sistemlerinizi birbirine bağlayarak haftada 20+ saat manuel işi ortadan kaldıran özel sunucu tabanlı otomasyon.",
     deliverables: [
-      { title: "Private Self-Hosted n8n Hub", desc: "Dedicated automation server deployed in your private cloud with $0 per-task SaaS fees." },
-      { title: "Event-Driven WhatsApp & Email Triggers", desc: "Instant customer confirmations, dispatch alerts, and automated multi-channel lead routing." },
-      { title: "ZATCA Phase-2 Electronic Invoicing", desc: "Automated e-invoice XML generation, QR signing, and VAT compliance for KSA and Jordan." },
-      { title: "Real-Time Inventory Synchronization", desc: "Live stock synchronization between physical warehouses, Odoo/Zoho ERP, and online stores." },
-      { title: "24/7 Automated System Health Monitoring", desc: "Automated database backups, self-healing queues, and instant error alerts." }
+      { title: "Özel Sunucuda Barındırılan n8n Merkezi", desc: "Kendi özel bulutunuzda çalışan, görev başına 0 TL ücretli tahsisli otomasyon sunucusu." },
+      { title: "Olay Odaklı WhatsApp ve E-posta Tetikleyicileri", desc: "Anında müşteri onayları, sevkiyat bildirimleri ve çok kanallı talep yönlendirme." },
+      { title: "GİB e-Fatura & e-Arşiv Otomasyonu", desc: "Türkiye mevzuatına tam uyumlu otomatik e-Fatura/e-Arşiv üretimi ve muhasebe mutabakatı." },
+      { title: "Gerçek Zamanlı Stok Senkronizasyonu", desc: "Fiziksel depolar, ERP (Logo, Mikro, Odoo) ve online mağazalar arasında canlı stok eşitleme." },
+      { title: "7/24 Otomatik Sistem Sağlık İzleme", desc: "Otomatik veritabanı yedeklemeleri, kendini onaran kuyruklar ve anlık hata uyarıları." }
     ],
-    tech: ["n8n Self-Hosted", "Webhooks", "WhatsApp Cloud API", "HubSpot", "Odoo ERP", "Zoho", "ZATCA XML", "PostgreSQL"],
-    problemTitle: "The Drain of Disconnected Systems",
-    problemDesc: "Manually copying customer and sales data between WhatsApp, emails, spreadsheets, and accounting tools causes lost orders, delayed responses, and hundreds of wasted hours.",
+    tech: ["n8n Self-Hosted", "Webhooks", "WhatsApp Cloud API", "GİB e-Fatura", "HubSpot", "Odoo / Logo ERP", "PostgreSQL"],
+    problemTitle: "Kopuk Sistemlerin Yarattığı Zaman Kaybı",
+    problemDesc: "WhatsApp, e-posta, Excel ve muhasebe programları arasında manuel veri kopyalamak; kayıp siparişlere, geciken yanıtlara ve yüzlerce saatlik iş kaybına yol açar.",
     contactKey: "automation"
   },
   {
     id: "ai",
-    title: "WhatsApp AI Concierges & Agents",
-    badge: "Intelligent Agents & LLMs",
-    timeline: "1 to 2 Weeks from Document Training to Live Chat",
-    summary: "Context-aware AI assistants trained on your internal documentation, products, and FAQs — qualifying leads and booking appointments 24/7 in Arabic and English.",
+    title: "WhatsApp Yapay Zeka Asistanları ve Ajanları",
+    badge: "Akıllı Ajanlar & LLM",
+    timeline: "Veri Eğitiminden Canlı Sohbete 1 – 2 Hafta",
+    summary: "Şirket belgeleriniz, ürünleriniz ve SSS'lerinizle eğitilmiş; 7/24 Türkçe, İngilizce ve Arapça talepleri niteleyen ve randevu oluşturan yapay zeka asistanları.",
     deliverables: [
-      { title: "Official Meta Cloud API Verification", desc: "Official WhatsApp Business Cloud API green badge setup, direct number verification, and hosting." },
-      { title: "Bilingual Arabic & English Intelligence", desc: "Trained on regional dialects (Levantine, Gulf, Modern Standard) and fluent English." },
-      { title: "Automated Scheduling & Lead Qualification", desc: "Live booking directly into Google Calendar or CRM with smart customer qualification." },
-      { title: "Instant Human Staff Handover", desc: "Smooth transition to human agents for VIP accounts with complete conversational history." },
-      { title: "Strict Enterprise Data Privacy", desc: "Zero public model data leakage; customer conversations remain encrypted on private servers." }
+      { title: "Resmi Meta Cloud API Kurulumu", desc: "Resmi WhatsApp Business Cloud API doğrulaması, doğrudan numara entegrasyonu ve barındırma." },
+      { title: "Çok Dilli Türkçe, İngilizce ve Arapça Zeka", desc: "Doğal ve akıcı Türkçe ile birlikte uluslararası müşterileriniz için İngilizce ve Arapça desteği." },
+      { title: "Otomatik Randevu ve Müşteri Niteleme", desc: "Akıllı müşteri ön değerlendirmesi ile doğrudan Google Takvim veya CRM'e canlı kayıt." },
+      { title: "Canlı Temsilciye Anında Devir", desc: "VIP müşteriler ve özel durumlar için tüm sohbet geçmişiyle birlikte ekibinize sorunsuz devir." },
+      { title: "KVKK Uyumlu Kurumsal Veri Gizliliği", desc: "Genel modellere veri sızdırmazlık; müşteri konuşmaları özel sunucularda şifreli kalır." }
     ],
-    tech: ["Official Meta API", "Claude 3.5 Sonnet", "GPT-4o", "pgvector RAG", "Supabase", "LangChain", "Calendar API"],
-    problemTitle: "The Failure of Rigid Decision-Tree Chatbots",
-    problemDesc: "Old-fashioned chatbots with rigid buttons frustrate customers with 'Sorry, I didn't get that', while human teams cannot affordably answer inquiries at 2 AM.",
+    tech: ["Resmi Meta API", "Claude 3.5 Sonnet", "GPT-4o", "pgvector RAG", "Supabase", "LangChain", "Calendar API"],
+    problemTitle: "Katı Menülü Klasik Chatbotların Başarısızlığı",
+    problemDesc: "Sabit butonlu eski chatbotlar 'Üzgünüm, anlayamadım' diyerek müşteriyi kaçırır; insan ekipleri ise gece 02:00'de sürdürülebilir maliyetle anında yanıt veremez.",
     contactKey: "ai"
   },
   {
     id: "suite",
-    title: "Complete Digital Architecture (Web + Mobile + Automation)",
-    badge: "Full Digital Platform",
-    timeline: "4 to 8 Weeks Complete Phased Delivery",
-    summary: "The all-inclusive digital transformation package: custom web platform, native companion iOS/Android mobile apps, and autonomous backend operational pipelines engineered under a unified architecture.",
+    title: "Tam Dijital Mimari (Web + Mobil + Otomasyon)",
+    badge: "Uçtan Uca Dijital Platform",
+    timeline: "4 – 8 Hafta Aşamalı Tam Teslimat",
+    summary: "Kapsamlı dijital dönüşüm paketi: özel web platformu, iOS/Android mobil uygulamalar ve otonom arka ofis otomasyonunun tek bir mimaride geliştirilmesi.",
     deliverables: [
-      { title: "Full-Stack Web Platform Architecture", desc: "Modern public digital flagship and multi-role administrative back-office system." },
-      { title: "Companion iOS & Android Native Mobile Apps", desc: "Customer or staff mobile applications deployed to the official App Store and Google Play." },
-      { title: "Automated Backend Operational Pipelines", desc: "Self-hosted n8n workflows linking web, mobile, CRM, and accounting into one engine." },
-      { title: "Unified PostgreSQL Database & APIs", desc: "Scalable database schema, edge caching, and unified REST/GraphQL API contracts." },
-      { title: "Complete IP Handover & 30-Day SLA", desc: "100% intellectual property transfer, deployment to your cloud, and 30-day warranty." }
+      { title: "Tam Yığın Web Platform Mimarisi", desc: "Modern kurumsal vitrin ve çok rollü idari yönetim arka ofis sistemi." },
+      { title: "Yardımcı iOS ve Android Yerel Mobil Uygulamalar", desc: "Resmi App Store ve Google Play'de yayınlanan müşteri veya personel uygulamaları." },
+      { title: "Otonom Arka Ofis Otomasyon Hatları", desc: "Web, mobil, CRM, WhatsApp ve e-Fatura süreçlerini tek merkezde birleştiren n8n akışları." },
+      { title: "Birleşik PostgreSQL Veritabanı ve API'ler", desc: "Ölçeklenebilir veritabanı şeması, edge önbellekleme ve birleşik REST/GraphQL API yapısı." },
+      { title: "%100 Fikri Mülkiyet Devri ve 30 Gün SLA", desc: "Tam fikri mülkiyet transferi, kendi bulutunuza kurulum ve 30 gün garanti desteği." }
     ],
-    tech: ["Next.js / Astro", "React Native", "PostgreSQL", "n8n Cloud", "Cloudflare Workers", "Docker", "Stripe"],
-    problemTitle: "The Friction of Hiring Multiple Disconnected Agencies",
-    problemDesc: "Splitting web, mobile, and backend between multiple vendors creates integration chaos, finger-pointing, ballooning costs, and fragile software that doesn't talk to each other.",
+    tech: ["Next.js / Astro", "React Native", "PostgreSQL", "n8n Cloud", "Cloudflare Workers", "Docker", "iyzico / Stripe"],
+    problemTitle: "Birden Fazla Kopuk Ajansla Çalışmanın Maliyeti",
+    problemDesc: "Web, mobil ve arka plan sistemlerini farklı ekiplere bölmek; entegrasyon kaosuna, artan maliyetlere ve birbiriyle konuşmayan kırılgan yazılımlara yol açar.",
     contactKey: "web"
   }
 ];
 ---
 
 <BaseLayout
-  title="Our Services — Custom Web, Mobile, Automation & AI | Levanta"
-  description="Explore Levanta's core capabilities: custom web platforms, native iOS/Android mobile apps, business automation, and WhatsApp AI concierges. 100% IP ownership."
+  title="Hizmetlerimiz — Özel Yazılım, Mobil Uygulama & Yapay Zeka | Levanta"
+  description="Levanta'nın mühendislik yeteneklerini keşfedin: özel web platformları, yerel iOS/Android mobil uygulamaları, n8n iş akışı otomasyonu ve kurumsal WhatsApp yapay zeka ajanları. %100 kod mülkiyeti."
   canonical="https://levanta-io.com/services"
   activePath="/services"
 >
@@ -127,18 +127,18 @@ const SERVICES_DATA: ServiceDetail[] = [
     <header class="services-hero-section" aria-labelledby="services-hero-title">
       <div class="container text-center">
         <span class="eyebrow" data-i18n="services_page.hero.eyebrow">
-          Engineering Capabilities &amp; Core Services
+          Mühendislik Yetenekleri ve Hizmetler
         </span>
         <h1 id="services-hero-title" class="services-headline" data-i18n="services_page.hero.title">
-          We Don’t Rent Software.<br />We Architect Systems You Own Forever.
+          Ölçeklenebilirlik, hız ve %100 kod mülkiyeti için geliştirilmiş sistemler.
         </h1>
         <p class="services-hero-sub" data-i18n="services_page.hero.subtitle">
-          From high-throughput web platforms and native mobile apps to autonomous business automation and WhatsApp AI agents. Every solution is custom-engineered with zero monthly platform rent.
+          Yüksek performanslı web platformları ve yerel mobil uygulamalardan otonom iş akışı otomasyonuna ve WhatsApp yapay zeka ajanlarına kadar. Tüm çözümler sıfır aylık platform kirasıyla işletmenize özel geliştirilir.
         </p>
 
         <div class="services-hero-actions">
           <button type="button" class="btn btn-primary btn-lg js-magnetic" data-open-contact>
-            <span data-i18n="services_page.hero.cta_discuss">Start a Conversation</span>
+            <span data-i18n="services_page.hero.cta_discuss">Bir Mühendisle Görüşün</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
@@ -154,7 +154,7 @@ const SERVICES_DATA: ServiceDetail[] = [
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
             </svg>
-            <span data-i18n="services_page.cta_banner.btn_whatsapp">Chat on WhatsApp Direct</span>
+            <span data-i18n="services_page.cta_banner.btn_whatsapp">WhatsApp'tan Doğrudan Yazın</span>
           </a>
         </div>
       </div>
@@ -165,20 +165,20 @@ const SERVICES_DATA: ServiceDetail[] = [
       <div class="container max-w-5xl">
 
         <!-- Progress Indicator -->
-        <div class="wizard-stepper" role="navigation" aria-label="Service Selection Progress">
+        <div class="wizard-stepper" role="navigation" aria-label="Hizmet Seçim Adımları">
           <button type="button" class="step-indicator-btn active" data-step-nav="1">
             <span class="step-num">1</span>
-            <span class="step-text">Choose Service</span>
+            <span class="step-text">Hizmet Seçin</span>
           </button>
           <div class="step-line"></div>
           <button type="button" class="step-indicator-btn" data-step-nav="2">
             <span class="step-num">2</span>
-            <span class="step-text">Deliverables &amp; Details</span>
+            <span class="step-text">Teslimatlar &amp; Detaylar</span>
           </button>
           <div class="step-line"></div>
           <button type="button" class="step-indicator-btn" data-step-nav="3">
             <span class="step-num">3</span>
-            <span class="step-text">Timeline &amp; Action</span>
+            <span class="step-text">Takvim &amp; Başlangıç</span>
           </button>
         </div>
 
@@ -187,33 +187,33 @@ const SERVICES_DATA: ServiceDetail[] = [
              ═══════════════════════════════════════════════════════════════ -->
         <div class="wizard-pane active" id="pane-step-1">
           <div class="wizard-pane-header text-center">
-            <span class="eyebrow">Step 1 of 3</span>
-            <h2 class="pane-headline">Select What You Want to Build</h2>
-            <p class="pane-sub">Choose a service option below to explore exact deliverables, technical specifications, and delivery timelines.</p>
+            <span class="eyebrow">Adım 1 / 3</span>
+            <h2 class="pane-headline">Ne İnşa Etmek İstediğinizi Seçin</h2>
+            <p class="pane-sub">Tam teslimat kapsamını, teknik özellikleri ve teslimat sürelerini görmek için aşağıdan bir hizmet seçin.</p>
           </div>
 
-          <div class="service-options-grid" role="radiogroup" aria-label="Available Services">
+          <div class="service-options-grid" role="radiogroup" aria-label="Mevcut Hizmetler">
             
             <!-- Option 1: Web Platforms -->
             <div class="service-select-card active" data-service-id="web" role="radio" aria-checked="true" tabindex="0">
               <div class="select-card-header">
                 <div class="select-card-meta">
                   <span class="select-card-num">01</span>
-                  <span class="select-card-pill">2 – 4 Weeks</span>
+                  <span class="select-card-pill">2 – 4 Hafta</span>
                 </div>
                 <div class="select-check-indicator">
-                  <span class="check-status-label">Selected</span>
+                  <span class="check-status-label">Seçildi</span>
                   <div class="select-radio-check">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </div>
                 </div>
               </div>
-              <h3 class="select-card-title">Websites &amp; Web Platforms</h3>
-              <p class="select-card-desc">Custom client portals, high-speed SaaS web applications, and headless e-commerce with zero monthly platform rent.</p>
+              <h3 class="select-card-title">Web Siteleri &amp; Web Platformları</h3>
+              <p class="select-card-desc">Aylık platform kirası olmadan özel müşteri portalları, yüksek hızlı SaaS uygulamaları ve headless e-ticaret altyapıları.</p>
               <div class="select-card-tags">
                 <span class="mini-tag">Next.js / Astro</span>
-                <span class="mini-tag">&lt; 0.8s Speed</span>
-                <span class="mini-tag">100% Code Ownership</span>
+                <span class="mini-tag">&lt; 0.8s Hız</span>
+                <span class="mini-tag">%100 Kod Mülkiyeti</span>
               </div>
             </div>
 
@@ -222,21 +222,21 @@ const SERVICES_DATA: ServiceDetail[] = [
               <div class="select-card-header">
                 <div class="select-card-meta">
                   <span class="select-card-num">02</span>
-                  <span class="select-card-pill">3 – 5 Weeks</span>
+                  <span class="select-card-pill">3 – 5 Hafta</span>
                 </div>
                 <div class="select-check-indicator">
-                  <span class="check-status-label">Select</span>
+                  <span class="check-status-label">Seç</span>
                   <div class="select-radio-check">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </div>
                 </div>
               </div>
-              <h3 class="select-card-title">Mobile Apps (iOS &amp; Android)</h3>
-              <p class="select-card-desc">Smooth, gesture-rich mobile applications built for the App Store and Google Play with offline sync and biometric login.</p>
+              <h3 class="select-card-title">Mobil Uygulamalar (iOS &amp; Android)</h3>
+              <p class="select-card-desc">Çevrimdışı senkronizasyon ve biyometrik giriş özellikleriyle App Store ve Google Play için akıcı mobil uygulamalar.</p>
               <div class="select-card-tags">
                 <span class="mini-tag">React Native / Flutter</span>
-                <span class="mini-tag">60 FPS Native</span>
-                <span class="mini-tag">Apple / Google Pay</span>
+                <span class="mini-tag">60 FPS Yerel</span>
+                <span class="mini-tag">iyzico / Apple Pay</span>
               </div>
             </div>
 
@@ -245,21 +245,21 @@ const SERVICES_DATA: ServiceDetail[] = [
               <div class="select-card-header">
                 <div class="select-card-meta">
                   <span class="select-card-num">03</span>
-                  <span class="select-card-pill">1 – 2 Weeks</span>
+                  <span class="select-card-pill">1 – 2 Hafta</span>
                 </div>
                 <div class="select-check-indicator">
-                  <span class="check-status-label">Select</span>
+                  <span class="check-status-label">Seç</span>
                   <div class="select-radio-check">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </div>
                 </div>
               </div>
-              <h3 class="select-card-title">Autonomous Business Automation</h3>
-              <p class="select-card-desc">Self-hosted n8n workflows connecting your CRM, WhatsApp, ZATCA e-invoicing, and inventory with $0 per-task fees.</p>
+              <h3 class="select-card-title">Otonom İş Akışı Otomasyonu</h3>
+              <p class="select-card-desc">CRM, WhatsApp, GİB e-Fatura ve stok sistemlerinizi görev başına 0 TL ücretle bağlayan özel sunucu n8n otomasyonları.</p>
               <div class="select-card-tags">
-                <span class="mini-tag">n8n Cloud</span>
-                <span class="mini-tag">20–40 Hrs Saved / Wk</span>
-                <span class="mini-tag">Private Data</span>
+                <span class="mini-tag">n8n Self-Hosted</span>
+                <span class="mini-tag">Haftada 20–40 Saat Tasarruf</span>
+                <span class="mini-tag">KVKK Uyumlu</span>
               </div>
             </div>
 
@@ -268,21 +268,21 @@ const SERVICES_DATA: ServiceDetail[] = [
               <div class="select-card-header">
                 <div class="select-card-meta">
                   <span class="select-card-num">04</span>
-                  <span class="select-card-pill">1 – 2 Weeks</span>
+                  <span class="select-card-pill">1 – 2 Hafta</span>
                 </div>
                 <div class="select-check-indicator">
-                  <span class="check-status-label">Select</span>
+                  <span class="check-status-label">Seç</span>
                   <div class="select-radio-check">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </div>
                 </div>
               </div>
-              <h3 class="select-card-title">WhatsApp AI Concierges &amp; Agents</h3>
-              <p class="select-card-desc">Domain-trained bilingual Arabic &amp; English AI agents that qualify leads, answer product questions, and book meetings 24/7.</p>
+              <h3 class="select-card-title">WhatsApp Yapay Zeka Asistanları</h3>
+              <p class="select-card-desc">7/24 Türkçe, İngilizce ve Arapça müşteri sorularını yanıtlayan, talepleri niteleyen ve randevu oluşturan yapay zeka ajanları.</p>
               <div class="select-card-tags">
-                <span class="mini-tag">Official Meta API</span>
+                <span class="mini-tag">Resmi Meta API</span>
                 <span class="mini-tag">Claude / GPT-4o</span>
-                <span class="mini-tag">24/7 Lead Capture</span>
+                <span class="mini-tag">7/24 Talep Yakalama</span>
               </div>
             </div>
 
@@ -291,21 +291,21 @@ const SERVICES_DATA: ServiceDetail[] = [
               <div class="select-card-header">
                 <div class="select-card-meta">
                   <span class="select-card-num">05</span>
-                  <span class="select-card-pill pill-gold">4 – 8 Weeks · Full Architecture</span>
+                  <span class="select-card-pill pill-gold">4 – 8 Hafta · Tam Mimari</span>
                 </div>
                 <div class="select-check-indicator">
-                  <span class="check-status-label">Select</span>
+                  <span class="check-status-label">Seç</span>
                   <div class="select-radio-check">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </div>
                 </div>
               </div>
-              <h3 class="select-card-title">Complete Digital Architecture (Web + Mobile + Automation)</h3>
-              <p class="select-card-desc">An all-inclusive digital transformation package. We engineer your high-speed web platform, companion iOS/Android mobile apps, and automated backend operational hub simultaneously.</p>
+              <h3 class="select-card-title">Tam Dijital Mimari (Web + Mobil + Otomasyon)</h3>
+              <p class="select-card-desc">Kapsamlı dijital dönüşüm paketi: yüksek hızlı web platformu, iOS/Android mobil uygulamalar ve otonom arka ofis otomasyonunun tek mimaride geliştirilmesi.</p>
               <div class="select-card-tags">
-                <span class="mini-tag">End-to-End Delivery</span>
-                <span class="mini-tag">Unified Database &amp; APIs</span>
-                <span class="mini-tag">100% Intellectual Property Handover</span>
+                <span class="mini-tag">Uçtan Uca Teslimat</span>
+                <span class="mini-tag">Birleşik Veritabanı &amp; API</span>
+                <span class="mini-tag">%100 Fikri Mülkiyet Devri</span>
               </div>
             </div>
 
@@ -313,7 +313,7 @@ const SERVICES_DATA: ServiceDetail[] = [
 
           <div class="wizard-pane-footer">
             <button type="button" class="btn btn-primary btn-lg js-magnetic" id="btn-next-step-1">
-              <span>Continue to Deliverables &amp; Details</span>
+              <span>Teslimatlar ve Detaylara Devam Et</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </button>
           </div>
@@ -324,9 +324,9 @@ const SERVICES_DATA: ServiceDetail[] = [
              ═══════════════════════════════════════════════════════════════ -->
         <div class="wizard-pane" id="pane-step-2" hidden>
           <div class="wizard-pane-header text-center">
-            <span class="eyebrow">Step 2 of 3</span>
-            <h2 class="pane-headline" id="step-2-title">Service Details &amp; Deliverables</h2>
-            <p class="pane-sub" id="step-2-sub">Everything included in this solution, technical architecture, and problems eliminated.</p>
+            <span class="eyebrow">Adım 2 / 3</span>
+            <h2 class="pane-headline" id="step-2-title">Hizmet Detayları ve Teslimatlar</h2>
+            <p class="pane-sub" id="step-2-sub">Bu çözüme dahil tüm teslimatlar, teknik mimari ve ortadan kaldırılan sorunlar.</p>
           </div>
 
           <div class="details-display-card">
@@ -344,7 +344,7 @@ const SERVICES_DATA: ServiceDetail[] = [
                       <span class="badge-accent">{service.badge}</span>
                       <span class="badge-timeline">{service.timeline}</span>
                     </div>
-                    <h3 class="details-section-heading">What We Deliver For Your Business:</h3>
+                    <h3 class="details-section-heading">İşletmeniz İçin Teslim Ettiklerimiz:</h3>
                     <ul class="clean-check-list">
                       {service.deliverables.map((item, idx) => (
                         <li
@@ -366,7 +366,7 @@ const SERVICES_DATA: ServiceDetail[] = [
                   <!-- Right: Tech Stack & Problem Solved -->
                   <div class="details-block side-block">
                     <div class="tech-box">
-                      <h4 class="mini-box-title">Core Technologies &amp; Architecture:</h4>
+                      <h4 class="mini-box-title">Temel Teknolojiler &amp; Mimari:</h4>
                       <div class="tech-tags-wrap">
                         {service.tech.map(t => (
                           <span class="tech-pill-tag">{t}</span>
@@ -390,10 +390,10 @@ const SERVICES_DATA: ServiceDetail[] = [
           <div class="wizard-pane-footer dual-actions">
             <button type="button" class="btn btn-outline" id="btn-back-step-2">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
-              <span>Change Service</span>
+              <span>Hizmeti Değiştir</span>
             </button>
             <button type="button" class="btn btn-primary js-magnetic" id="btn-next-step-2">
-              <span>Next: Timeline &amp; Action</span>
+              <span>İleri: Takvim ve Başlangıç</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </button>
           </div>
@@ -404,9 +404,9 @@ const SERVICES_DATA: ServiceDetail[] = [
              ═══════════════════════════════════════════════════════════════ -->
         <div class="wizard-pane" id="pane-step-3" hidden>
           <div class="wizard-pane-header text-center">
-            <span class="eyebrow">Step 3 of 3</span>
-            <h2 class="pane-headline">Realistic Timeline &amp; Handover</h2>
-            <p class="pane-sub">Guaranteed delivery milestones, code ownership terms, and direct consultation.</p>
+            <span class="eyebrow">Adım 3 / 3</span>
+            <h2 class="pane-headline">Gerçekçi Takvim ve Tam Teslimat</h2>
+            <p class="pane-sub">Garantili teslimat kilometre taşları, kod mülkiyeti koşulları ve doğrudan mühendis görüşmesi.</p>
           </div>
 
           <div class="timeline-display-card">
@@ -420,11 +420,11 @@ const SERVICES_DATA: ServiceDetail[] = [
                   </svg>
                 </span>
                 <div>
-                  <span class="timeline-label">Estimated Delivery Schedule</span>
-                  <h3 class="timeline-value" id="step-3-timeline-val">2 to 4 Weeks from Blueprint to Launch</h3>
+                  <span class="timeline-label">Tahmini Teslimat Takvimi</span>
+                  <h3 class="timeline-value" id="step-3-timeline-val">Mimari Plandan Canlı Yayına 2 – 4 Hafta</h3>
                 </div>
               </div>
-              <span class="timeline-guarantee-pill">Fixed Milestone Guarantee</span>
+              <span class="timeline-guarantee-pill">Sabit Aşama Garantisi</span>
             </div>
 
             <div class="guarantees-grid">
@@ -433,8 +433,8 @@ const SERVICES_DATA: ServiceDetail[] = [
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </div>
                 <div class="guarantee-text-content" style="flex: 1;">
-                  <h4 class="guarantee-title">100% Source Code Transfer</h4>
-                  <p class="guarantee-desc">Full Git repository, cloud accounts, and database credentials transferred directly to you. Zero vendor lock-in.</p>
+                  <h4 class="guarantee-title">%100 Kaynak Kodu Devri</h4>
+                  <p class="guarantee-desc">Tüm Git deposu, bulut hesapları ve veritabanı yetkileri doğrudan size devredilir. Sıfır bağımlılık.</p>
                 </div>
               </div>
 
@@ -443,8 +443,8 @@ const SERVICES_DATA: ServiceDetail[] = [
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </div>
                 <div class="guarantee-text-content" style="flex: 1;">
-                  <h4 class="guarantee-title">Zero Monthly Platform Rent</h4>
-                  <p class="guarantee-desc">No recurring SaaS seat taxes or transaction fees. Host on modern cloud servers at bare hosting cost (~$15–$50/mo).</p>
+                  <h4 class="guarantee-title">Sıfır Aylık Platform Kirası</h4>
+                  <p class="guarantee-desc">Tekrarlayan SaaS kullanıcı lisansları veya komisyonlar yok. Yalnızca yalın bulut sunucu maliyetini ödersiniz (~$15–$50/ay).</p>
                 </div>
               </div>
 
@@ -453,8 +453,8 @@ const SERVICES_DATA: ServiceDetail[] = [
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </div>
                 <div class="guarantee-text-content" style="flex: 1;">
-                  <h4 class="guarantee-title">Sub-Second Speed Standard</h4>
-                  <p class="guarantee-desc">Clean, lightweight engineering optimized for Core Web Vitals and global edge CDN distribution with zero plugin bloat.</p>
+                  <h4 class="guarantee-title">Saniyenin Altında Hız Standardı</h4>
+                  <p class="guarantee-desc">Core Web Vitals ve küresel edge CDN için optimize edilmiş, eklenti şişkinliği olmayan temiz mühendislik.</p>
                 </div>
               </div>
 
@@ -463,8 +463,8 @@ const SERVICES_DATA: ServiceDetail[] = [
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 </div>
                 <div class="guarantee-text-content" style="flex: 1;">
-                  <h4 class="guarantee-title">30-Day Post-Launch SLA</h4>
-                  <p class="guarantee-desc">Free post-launch warranty, bug-fix SLA, and team training included with every project handover.</p>
+                  <h4 class="guarantee-title">30 Gün Lansman Sonrası SLA</h4>
+                  <p class="guarantee-desc">Her proje tesliminde ücretsiz lansman sonrası garanti, hata düzeltme SLA ve ekip eğitimi dahildir.</p>
                 </div>
               </div>
             </div>
@@ -472,12 +472,12 @@ const SERVICES_DATA: ServiceDetail[] = [
             <!-- Action Box -->
             <div class="step-3-action-box">
               <div class="action-box-content">
-                <h4 class="action-box-title">Ready to bring this project to life?</h4>
-                <p class="action-box-desc">Submit your project details to receive a fixed architectural blueprint and scoped timeline within 24 hours.</p>
+                <h4 class="action-box-title">Bu projeyi hayata geçirmeye hazır mısınız?</h4>
+                <p class="action-box-desc">Proje detaylarınızı paylaşın; 24 saat içinde sabit mimari planınızı ve teslimat takviminizi alın.</p>
               </div>
               <div class="action-box-buttons">
                 <button type="button" class="btn btn-primary btn-lg js-magnetic" id="btn-start-project" data-open-contact>
-                  <span>Start Project Blueprint</span>
+                  <span>Teknik Planı Başlat</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
                 </button>
                 <a
@@ -491,7 +491,7 @@ const SERVICES_DATA: ServiceDetail[] = [
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
                   </svg>
-                  <span>Chat on WhatsApp Direct</span>
+                  <span data-i18n="services_page.cta_banner.btn_whatsapp">WhatsApp'tan Doğrudan Yazın</span>
                 </a>
               </div>
             </div>
@@ -501,10 +501,10 @@ const SERVICES_DATA: ServiceDetail[] = [
           <div class="wizard-pane-footer dual-actions">
             <button type="button" class="btn btn-outline" id="btn-back-step-3">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
-              <span>Back to Deliverables</span>
+              <span>Teslimatlara Dön</span>
             </button>
             <button type="button" class="btn btn-primary js-magnetic" data-open-contact>
-              <span>Start a Conversation</span>
+              <span data-i18n="services_page.hero.cta_discuss">Bir Mühendisle Görüşün</span>
             </button>
           </div>
         </div>
@@ -516,14 +516,14 @@ const SERVICES_DATA: ServiceDetail[] = [
     <section class="services-fast-cta">
       <div class="container text-center reveal">
         <h3 class="display-m" data-i18n="services_page.cta_banner.title">
-          Ready to build a software asset your business truly owns?
+          Şirketinizin gerçekten sahibi olacağı bir yazılım geliştirmeye hazır mısınız?
         </h3>
         <p class="body-m cta-sub" data-i18n="services_page.cta_banner.desc">
-          Speak directly with a senior engineer today. Receive an architectural blueprint, realistic timeline, and transparent investment scope within 24 hours.
+          Bugün doğrudan bir kıdemli mühendisle görüşün. 24 saat içinde mimari plan, net takvim ve şeffaf yatırım kapsamınızı alın.
         </p>
         <div class="cta-actions">
           <button type="button" class="btn btn-primary btn-lg js-magnetic" data-open-contact>
-            <span data-i18n="services_page.cta_banner.btn_contact">Start a Conversation</span>
+            <span data-i18n="services_page.cta_banner.btn_contact">Bir Mühendisle Görüşün</span>
           </button>
           <a
             href={`https://wa.me/${phoneRaw}`}
@@ -535,7 +535,7 @@ const SERVICES_DATA: ServiceDetail[] = [
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
             </svg>
-            <span data-i18n="services_page.cta_banner.btn_whatsapp">Chat on WhatsApp Direct</span>
+            <span data-i18n="services_page.cta_banner.btn_whatsapp">WhatsApp'tan Doğrudan Yazın</span>
           </a>
         </div>
       </div>
@@ -557,33 +557,33 @@ const SERVICES_DATA: ServiceDetail[] = [
 
   const SERVICE_INFO: Record<string, ServiceSummary> = {
     web: {
-      title: "Websites & Custom Web Platforms",
-      summary: "High-performance web applications, customer self-service portals, and headless e-commerce stores engineered with zero monthly platform subscriptions.",
-      timeline: "2 to 4 Weeks from Blueprint to Live Launch",
+      title: "Web Siteleri ve Özel Web Platformları",
+      summary: "Aylık platform kirası olmadan sıfırdan geliştirilen yüksek performanslı web uygulamaları, müşteri portalları ve headless e-ticaret mağazaları.",
+      timeline: "Mimari Plandan Canlı Yayına 2 – 4 Hafta",
       contactKey: "web"
     },
     mobile: {
-      title: "Native iOS & Android Mobile Apps",
-      summary: "Fluid, gesture-rich mobile applications built for the App Store & Google Play with offline-first synchronization and biometric security.",
-      timeline: "3 to 5 Weeks from Blueprint to Store Submission",
+      title: "Yerel iOS ve Android Mobil Uygulamalar",
+      summary: "Çevrimdışı senkronizasyon ve biyometrik güvenlik ile App Store ve Google Play için geliştirilmiş akıcı, yüksek performanslı mobil uygulamalar.",
+      timeline: "Mimari Plandan Mağaza Yayınına 3 – 5 Hafta",
       contactKey: "mobile"
     },
     automation: {
-      title: "Autonomous Business Automation",
-      summary: "Private, self-hosted workflow engines connecting your CRM, WhatsApp, e-invoicing, and inventory to eliminate 20+ hours of manual grind weekly.",
-      timeline: "1 to 2 Weeks from Setup to Production Execution",
+      title: "Otonom İş Akışı Otomasyonu",
+      summary: "CRM, WhatsApp, GİB e-Fatura ve stok sistemlerinizi birbirine bağlayarak haftada 20+ saat manuel işi ortadan kaldıran özel sunucu tabanlı otomasyon.",
+      timeline: "Kurulumdan Canlı Çalışmaya 1 – 2 Hafta",
       contactKey: "automation"
     },
     ai: {
-      title: "WhatsApp AI Concierges & Agents",
-      summary: "Context-aware AI assistants trained on your internal documentation, products, and FAQs — qualifying leads and booking appointments 24/7 in Arabic and English.",
-      timeline: "1 to 2 Weeks from Document Training to Live Chat",
+      title: "WhatsApp Yapay Zeka Asistanları ve Ajanları",
+      summary: "Şirket belgeleriniz, ürünleriniz ve SSS'lerinizle eğitilmiş; 7/24 Türkçe, İngilizce ve Arapça talepleri niteleyen ve randevu oluşturan yapay zeka asistanları.",
+      timeline: "Veri Eğitiminden Canlı Sohbete 1 – 2 Hafta",
       contactKey: "ai"
     },
     suite: {
-      title: "Complete Digital Architecture (Web + Mobile + Automation)",
-      summary: "The all-inclusive digital transformation package: custom web platform, native companion iOS/Android mobile apps, and autonomous backend operational pipelines engineered under a unified architecture.",
-      timeline: "4 to 8 Weeks Complete Phased Delivery",
+      title: "Tam Dijital Mimari (Web + Mobil + Otomasyon)",
+      summary: "Kapsamlı dijital dönüşüm paketi: özel web platformu, iOS/Android mobil uygulamalar ve otonom arka ofis otomasyonunun tek bir mimaride geliştirilmesi.",
+      timeline: "4 – 8 Hafta Aşamalı Tam Teslimat",
       contactKey: "web"
     }
   };
@@ -631,7 +631,7 @@ const SERVICES_DATA: ServiceDetail[] = [
         btnStart.setAttribute('data-service', data.contactKey);
       }
       if (btnWa) {
-        const text = encodeURIComponent(`Hello Levanta, I would like to discuss scoping and delivery for: ${data.title}`);
+        const text = encodeURIComponent(`Merhaba Levanta, şu hizmet için kapsam ve teslimat hakkında görüşmek istiyorum: ${data.title}`);
         btnWa.href = `https://wa.me/905332570383?text=${text}`;
       }
     }
@@ -687,7 +687,7 @@ const SERVICES_DATA: ServiceDetail[] = [
           c.setAttribute('aria-checked', isSelected ? 'true' : 'false');
           const label = c.querySelector('.check-status-label');
           if (label) {
-            label.textContent = isSelected ? 'Selected' : 'Select';
+            label.textContent = isSelected ? 'Seçildi' : 'Seç';
           }
         });
 
@@ -742,7 +742,7 @@ const SERVICES_DATA: ServiceDetail[] = [
         c.setAttribute('aria-checked', isMatch ? 'true' : 'false');
         const label = c.querySelector('.check-status-label');
         if (label) {
-          label.textContent = isMatch ? 'Selected' : 'Select';
+          label.textContent = isMatch ? 'Seçildi' : 'Seç';
         }
       });
       goToStep(2);

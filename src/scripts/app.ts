@@ -61,8 +61,8 @@ export function initApp(): void {
     tr: "Merhaba Levanta, bir proje hakkında görüşmek istiyorum (özel yazılım, web, mobil veya yapay zeka). İletişime geçebilir miyiz?"
   };
 
-  const updateWhatsAppLinks = (lang: string = 'en') => {
-    const text = WHATSAPP_MESSAGES[lang] || WHATSAPP_MESSAGES['en'];
+  const updateWhatsAppLinks = (lang: string = 'tr') => {
+    const text = WHATSAPP_MESSAGES[lang] || WHATSAPP_MESSAGES['tr'];
     const encoded = encodeURIComponent(text);
     const targetUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encoded}`;
 
@@ -83,7 +83,7 @@ export function initApp(): void {
   window.addEventListener('localechange', (e: Event) => {
     const customEv = e as CustomEvent<{ lang?: string; dict: TranslationDictionary }>;
     currentI18nDict = customEv.detail?.dict || null;
-    const activeLang = customEv.detail?.lang || document.documentElement.lang || 'en';
+    const activeLang = customEv.detail?.lang || document.documentElement.lang || 'tr';
     updateWhatsAppLinks(activeLang);
     if (document.getElementById('estimator-features')) {
       updateEstimatorUI();
@@ -211,26 +211,32 @@ export function initApp(): void {
     }
 
     if (stepPill) {
-      const lang = document.documentElement.lang || 'en';
+      const lang = document.documentElement.lang || 'tr';
       if (currentStep === 5) {
-        stepPill.textContent = lang === 'ar' ? 'تم الإرسال' : lang === 'tr' ? 'Tamamlandı' : 'Complete';
+        stepPill.textContent = lang === 'ar' ? 'تم الإرسال' : lang === 'en' ? 'Complete' : 'Tamamlandı';
       } else {
         if (lang === 'ar') {
           stepPill.textContent = 'الخطوة';
-        } else if (lang === 'tr') {
-          stepPill.textContent = 'Adım';
-        } else {
+        } else if (lang === 'en') {
           stepPill.textContent = 'Step';
+        } else {
+          stepPill.textContent = 'Adım';
         }
       }
     }
 
     if (currentStep === 4) {
       if (summaryServiceVal && serviceInput) {
-        summaryServiceVal.textContent = serviceInput.value || 'Website or Web App';
+        const activeServiceChip = document.querySelector<HTMLElement>('[data-service-chip].active .option-name');
+        const label = activeServiceChip?.textContent?.trim() || serviceInput.value || 'Web Sitesi veya Uygulama';
+        serviceInput.value = label;
+        summaryServiceVal.textContent = label;
       }
       if (summaryTimelineVal && timelineInput) {
-        summaryTimelineVal.textContent = timelineInput.value || 'Standard Delivery';
+        const activeTimelineChip = document.querySelector<HTMLElement>('[data-timeline-chip].active .option-name');
+        const label = activeTimelineChip?.textContent?.trim() || timelineInput.value || 'Standart Aşamalı Teslimat (1 – 2 Ay)';
+        timelineInput.value = label;
+        summaryTimelineVal.textContent = label;
       }
     }
   };
@@ -342,8 +348,17 @@ export function initApp(): void {
 
       if (security.isHoneypotTriggered(contactForm)) return;
 
+      const lang = document.documentElement.lang || 'tr';
       if (!security.tryConsume().allowed) {
-        showFeedback(contactFeedback, 'Please wait before sending another message.', 'error');
+        showFeedback(
+          contactFeedback,
+          lang === 'ar'
+            ? 'يرجى الانتظار قليلاً قبل إرسال رسالة أخرى.'
+            : lang === 'en'
+            ? 'Please wait before sending another message.'
+            : 'Lütfen başka bir mesaj göndermeden önce biraz bekleyin.',
+          'error'
+        );
         return;
       }
 
@@ -360,32 +375,61 @@ export function initApp(): void {
       const honeypot = hpEl?.value.trim() || '';
 
       if (!firstName) {
-        showFeedback(contactFeedback, 'Please enter your first name.', 'error');
+        showFeedback(
+          contactFeedback,
+          lang === 'ar' ? 'يرجى إدخال الاسم الأول.' : lang === 'en' ? 'Please enter your first name.' : 'Lütfen adınızı girin.',
+          'error'
+        );
         firstNameEl?.focus();
         return;
       }
 
       if (!lastName) {
-        showFeedback(contactFeedback, 'Please enter your last name.', 'error');
+        showFeedback(
+          contactFeedback,
+          lang === 'ar' ? 'يرجى إدخال اسم العائلة.' : lang === 'en' ? 'Please enter your last name.' : 'Lütfen soyadınızı girin.',
+          'error'
+        );
         lastNameEl?.focus();
         return;
       }
 
       if (!email || !security.validateEmail(email)) {
-        showFeedback(contactFeedback, 'Please enter a valid business email address.', 'error');
+        showFeedback(
+          contactFeedback,
+          lang === 'ar'
+            ? 'يرجى إدخال بريد إلكتروني صالح للعمل.'
+            : lang === 'en'
+            ? 'Please enter a valid business email address.'
+            : 'Lütfen geçerli bir iş e-posta adresi girin.',
+          'error'
+        );
         emailEl?.focus();
         return;
       }
 
       if (!phone || phone.length < 6) {
-        showFeedback(contactFeedback, 'Please provide a valid phone or WhatsApp number so our engineers can contact you.', 'error');
+        showFeedback(
+          contactFeedback,
+          lang === 'ar'
+            ? 'يرجى إدخال رقم هاتف أو واتساب صالح للتواصل معك.'
+            : lang === 'en'
+            ? 'Please provide a valid phone or WhatsApp number so our engineers can contact you.'
+            : 'Mühendislerimizin size ulaşabilmesi için lütfen geçerli bir telefon veya WhatsApp numarası girin.',
+          'error'
+        );
         phoneEl?.focus();
         return;
       }
 
       if (contactSubmit) {
         contactSubmit.disabled = true;
-        contactSubmit.textContent = 'Submitting Blueprint Request...';
+        contactSubmit.textContent =
+          lang === 'ar'
+            ? 'جارٍ إرسال الطلب...'
+            : lang === 'en'
+            ? 'Submitting Blueprint Request...'
+            : 'Teknik Plan Talebi Gönderiliyor...';
       }
 
       try {
@@ -431,11 +475,24 @@ export function initApp(): void {
           showFeedback(contactFeedback, 'Opening your mail client. We will respond with your blueprint within one business day.', 'success');
         }
       } catch {
-        showFeedback(contactFeedback, `Something went wrong. You can also chat with us directly via WhatsApp.`, 'error');
+        showFeedback(
+          contactFeedback,
+          lang === 'ar'
+            ? 'حدث خطأ ما. يمكنك أيضاً التواصل معنا مباشرة عبر واتساب.'
+            : lang === 'en'
+            ? 'Something went wrong. You can also chat with us directly via WhatsApp.'
+            : 'Bir hata oluştu. Bizimle doğrudan WhatsApp üzerinden de iletişime geçebilirsiniz.',
+          'error'
+        );
       } finally {
         if (contactSubmit) {
           contactSubmit.disabled = false;
-          contactSubmit.textContent = 'Request Technical Blueprint';
+          contactSubmit.textContent =
+            lang === 'ar'
+              ? 'طلب المخطط الهندسي للمشروع'
+              : lang === 'en'
+              ? 'Request Technical Blueprint'
+              : 'Teknik Mimari Planı İste';
         }
       }
     });
@@ -454,7 +511,13 @@ export function initApp(): void {
     const successWaDirectBtn = document.getElementById('success-wa-direct-btn');
     if (successWaDirectBtn) {
       successWaDirectBtn.addEventListener('click', () => {
-        const msg = "Hello Levanta, I just submitted a project blueprint request on your website and would like to chat directly with a senior engineer.";
+        const lang = document.documentElement.lang || 'tr';
+        const msg =
+          lang === 'ar'
+            ? 'مرحباً ليفانتا، لقد أرسلت للتو طلب مخطط مشروع عبر موقعكم وأود التحدث مباشرة مع مهندس أول.'
+            : lang === 'en'
+            ? 'Hello Levanta, I just submitted a project blueprint request on your website and would like to chat directly with a senior engineer.'
+            : 'Merhaba Levanta, web sitenizden proje teknik planı talebi gönderdim ve kıdemli bir mühendisle doğrudan görüşmek istiyorum.';
         window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`, '_blank');
       });
     }
@@ -466,19 +529,19 @@ export function initApp(): void {
         const firstName = (document.getElementById('contact-first-name') as HTMLInputElement)?.value.trim() || '';
         const lastName = (document.getElementById('contact-last-name') as HTMLInputElement)?.value.trim() || '';
         const name = `${firstName} ${lastName}`.trim();
-        const service = serviceInput?.value || 'Website or Web App';
-        const timeline = timelineInput?.value || 'Standard Delivery';
+        const service = serviceInput?.value || 'Web Sitesi veya Uygulama';
+        const timeline = timelineInput?.value || 'Standart Aşamalı Teslimat';
         const phoneVal = (document.getElementById('contact-phone') as HTMLInputElement)?.value.trim() || '';
         const message = messageInput?.value.trim() || '';
-        const lang = document.documentElement.lang || 'en';
+        const lang = document.documentElement.lang || 'tr';
 
         let msg = '';
         if (lang === 'ar') {
           msg = `مرحباً ليفانتا، أود طلب مخطط هندسي لمشروعي:\n\n• نوع المشروع: ${service}\n• الجدول الزمني المستهدف: ${timeline}\n• الاسم: ${name || 'غير محدد'}\n• الهاتف: ${phoneVal || 'غير محدد'}\n\nتفاصيل المشروع:\n${message || 'أود مناقشة متطلبات المشروع وبدء العمل.'}`;
-        } else if (lang === 'tr') {
-          msg = `Merhaba Levanta, projem için teknik mimari plan ve teklif almak istiyorum:\n\n• Proje Türü: ${service}\n• Hedef Takvim: ${timeline}\n• İsim: ${name || 'Belirtilmedi'}\n• Telefon: ${phoneVal || 'Belirtilmedi'}\n\nProje Detayları:\n${message || 'Proje gereksinimlerini görüşmek istiyorum.'}`;
-        } else {
+        } else if (lang === 'en') {
           msg = `Hello Levanta, I would like to request a technical blueprint for my project:\n\n• Project Focus: ${service}\n• Target Timeline: ${timeline}\n• Name: ${name || 'Not provided'}\n• Phone: ${phoneVal || 'Not provided'}\n\nProject Scope:\n${message || 'I would like to discuss my project requirements.'}`;
+        } else {
+          msg = `Merhaba Levanta, projem için teknik mimari plan ve teklif almak istiyorum:\n\n• Proje Türü: ${service}\n• Hedef Takvim: ${timeline}\n• İsim: ${name || 'Belirtilmedi'}\n• Telefon: ${phoneVal || 'Belirtilmedi'}\n\nProje Detayları:\n${message || 'Proje gereksinimlerini görüşmek istiyorum.'}`;
         }
 
         window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`, '_blank');
@@ -666,7 +729,7 @@ export function initApp(): void {
 
       const tier = summaryTierName?.textContent || 'Custom Scope';
       const time = summaryTimeline?.textContent || 'Agile Sprint';
-      const lang = document.documentElement.lang || 'en';
+      const lang = document.documentElement.lang || 'tr';
 
       let prepopulatedMsg = '';
       if (lang === 'ar') {

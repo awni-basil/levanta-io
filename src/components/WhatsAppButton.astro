@@ -1,18 +1,18 @@
 ---
 // Floating WhatsApp Button Component
 const phoneRaw = "905332570383";
-const defaultEnText = encodeURIComponent("Hello Levanta, I'm interested in discussing a project (custom software, web, mobile, or AI). Could we connect?");
+const defaultTrText = encodeURIComponent("Merhaba Levanta, bir proje hakkında görüşmek istiyorum (özel yazılım, web, mobil veya yapay zeka). İletişime geçebilir miyiz?");
 ---
 
-<aside class="whatsapp-float-container" aria-label="WhatsApp Quick Contact">
+<aside class="whatsapp-float-container" aria-label="WhatsApp Hızlı İletişim">
   <a
-    href={`https://wa.me/${phoneRaw}?text=${defaultEnText}`}
+    href={`https://wa.me/${phoneRaw}?text=${defaultTrText}`}
     target="_blank"
     rel="noopener noreferrer"
     class="whatsapp-float-btn js-magnetic"
     id="floating-whatsapp-btn"
     data-whatsapp-link
-    aria-label="Chat on WhatsApp (+90 533 257 0383)"
+    aria-label="WhatsApp ile Yazın (+90 533 257 0383)"
   >
     <div class="whatsapp-icon-wrap">
       <!-- Official SVG WhatsApp Icon -->
@@ -22,7 +22,7 @@ const defaultEnText = encodeURIComponent("Hello Levanta, I'm interested in discu
       <span class="whatsapp-pulse-dot" aria-hidden="true"></span>
     </div>
     <div class="whatsapp-text-box">
-      <span class="whatsapp-label" data-i18n="whatsapp.cta">Chat on WhatsApp</span>
+      <span class="whatsapp-label" data-i18n="whatsapp.cta">WhatsApp ile Yazın</span>
       <span class="whatsapp-sub">+90 533 257 0383</span>
     </div>
   </a>
